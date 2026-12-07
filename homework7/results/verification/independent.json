@@ -1,0 +1,53 @@
+{
+  "all_checks_passed": true,
+  "months": 205,
+  "benchmark_months_reconstructed": 217,
+  "dates_verified": {
+    "first": "2009-06-30",
+    "last": "2026-06-30"
+  },
+  "method": "Direct adjusted-price ratios, centered cross-products, damped Newton solve with analytic Hessian, and independent performance accounting.",
+  "scalar_comparisons": 47310,
+  "groups": {
+    "HW5 benchmark weights": {
+      "comparisons": 1953,
+      "max_absolute_error": 0.0
+    },
+    "HW5 benchmark returns": {
+      "comparisons": 217,
+      "max_absolute_error": 0.0
+    },
+    "Trailing covariance entries": {
+      "comparisons": 16605,
+      "max_absolute_error": 6.938893903907228e-18
+    },
+    "Fully invested weights": {
+      "comparisons": 1025,
+      "max_absolute_error": 3.3306690738754696e-16
+    },
+    "Backtest weights": {
+      "comparisons": 9225,
+      "max_absolute_error": 8.985034938291392e-13
+    },
+    "Full covariance risk shares": {
+      "comparisons": 9225,
+      "max_absolute_error": 1.0408757189495077e-12
+    },
+    "Equal risk budgets under sizing model": {
+      "comparisons": 6970,
+      "max_absolute_error": 1.0409034745251233e-12
+    },
+    "Strategy returns": {
+      "comparisons": 1025,
+      "max_absolute_error": 4.472464065763404e-14
+    },
+    "Drift-adjusted turnover": {
+      "comparisons": 1025,
+      "max_absolute_error": 1.9984291999008974e-12
+    },
+    "Full-period reported statistics": {
+      "comparisons": 40,
+      "max_absolute_error": 1.4974688156144111e-12
+    }
+  }
+}

@@ -1,0 +1,4 @@
+strategy,peak,trough,recovery,worst_month
+Inverse vol,2021-12-31,2022-09-30,2024-08-31,2020-03-31
+Full risk parity,2021-12-31,2022-09-30,2024-08-31,2020-03-31
+Dual Momentum,2021-12-31,2023-10-31,2024-08-31,2011-09-30

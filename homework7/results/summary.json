@@ -1,0 +1,21 @@
+{
+  "first_level": "2007-05-31",
+  "first_window_month": "2007-06-30",
+  "first_decision_month": "2009-05-31",
+  "first_holding_month": "2009-06-30",
+  "last_holding_month": "2026-06-30",
+  "months": 205,
+  "max_erc_error_eight": 9.401923684038138e-13,
+  "max_erc_error_nine": 1.0408757189495077e-12,
+  "max_sweeps_eight": 30,
+  "max_sweeps_nine": 31,
+  "python_version": "3.12.14",
+  "python_executable": "/Users/lysanzh/.venvs/sys-inv/bin/python",
+  "dependencies": {
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "pypdf": "6.20.1"
+  }
+}

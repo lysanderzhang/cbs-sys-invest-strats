@@ -1,0 +1,21 @@
+{
+  "data_vintage": "Homework 5 frozen Yahoo Finance adjusted-close histories, retrieved 2026-11-07 UTC, through 2026-06-30",
+  "files": {
+    "hw7.pdf": {
+      "source": "Original Homework 7 handout supplied by the user",
+      "sha256": "a49e3f062459fa42e6e01a1b17a142c77ac10d1e8c5eb9c80e738a03dcc9b5f2"
+    },
+    "data/monthly_adjusted_close.csv": {
+      "source": "homework5/data/processed/monthly_adjusted_close.csv",
+      "sha256": "9464fe18ab07c70b1c01e6386b00a364f555cf60d7d5e1e1d5a871faae3b40ca"
+    },
+    "data/portfolio_returns.csv": {
+      "source": "homework5/results/timeseries/portfolio_returns.csv (Dual column)",
+      "sha256": "cb1559f6d19cff70a5b2ae6818563c89694171f87397c482949cd6789776dec0"
+    },
+    "data/weights_dual.csv": {
+      "source": "homework5/results/timeseries/weights_dual.csv",
+      "sha256": "0e1dd86e2895aec519d8dc07ecfc2921de263fd7459a616053db34647c189011"
+    }
+  }
+}

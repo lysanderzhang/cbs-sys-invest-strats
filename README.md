@@ -12,6 +12,7 @@ This repository collects the course homework in numbered `homeworkN/` folders. E
 | [Homework 4](homework4/) | Inverse FX returns, doubling-time approximations and crash-neutral carry | [README](homework4/README.md) · [Complete report](homework4/submission/HW4_Hanyu_Zhang_FINCB9339.pdf) |
 | [Homework 5](homework5/) | Four-module dual momentum through June 2026 | [README](homework5/README.md) · [Complete report with figure appendix](homework5/submission/HW5_Hanyu_Zhang_FINCB9339.pdf) |
 | [Homework 6](homework6/) | Sharpe ratio enhancement bounds and growth-optimal (Kelly) allocation | [README](homework6/README.md) · [Complete report](homework6/submission/HW6_Hanyu_Zhang_FINCB9339.pdf) |
+| [Homework 7](homework7/) | Monthly long-only risk parity versus Homework 5 Dual Momentum | [README](homework7/README.md) · [Complete report](homework7/submission/HW7_Hanyu_Zhang_FINCB9339.pdf) |
 
 ## Working with the projects
 

@@ -1,0 +1,382 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=0.82in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,graphicx,microtype}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue,pdftitle={FINCB9339 Homework 7 -- Risk Parity},pdfauthor={Hanyu Zhang}}
+\pagestyle{plain}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{2em}
+\newcommand{\tabnote}[1]{\par\smallskip{\footnotesize #1}\par}
+\newcommand{\chart}[3]{\par\smallskip{\centering\includegraphics[width=#1\linewidth]{../results/figures/#2.pdf}
+\par\smallskip\parbox{0.94\linewidth}{\footnotesize #3}\par}}
+\newcommand{\covmat}{\widehat\Sigma}
+\newcommand{\med}{\operatorname{median}}
+\newcommand{\sd}{\operatorname{sd}}
+\begin{document}
+\begin{center}
+{\Large\bfseries FINCB9339 Systematic Investment Strategies\\[3pt]
+Homework 7 -- Risk Parity}\\[8pt]
+Hanyu Zhang (hz3069)
+\end{center}
+
+\section*{Summary of answers}
+
+I form two monthly, long-only portfolios from the eight risky Homework 5 ETFs. Inverse vol equalizes risk under a diagonal covariance matrix. Full risk parity equalizes risk under the full matrix. Both use 24 completed monthly returns. The comparison with Homework 5 Dual Momentum covers 205 months, June 2009--June 2026.
+
+\subsection*{1(a) How stable are the estimates?}
+\begin{itemize}\setlength{\itemsep}{2pt}
+\item \textbf{Variances.} Lag-one autocorrelations of annualized volatilities range from 0.97172 to 0.99137. Consecutive windows share 23 returns. VTI volatility still ranges from 6.99017\% to 25.31653\%.
+\item \textbf{Covariances.} Median relative matrix changes are 6.84154\% over one month and 49.59200\% over 12 months. VTI/TLT correlation ranges from -0.82612 to 0.82877, so TLT's estimated hedging role changes sign.
+\end{itemize}
+
+\subsection*{1(b) How do the portfolios compare?}
+\begin{center}
+\begin{tabular}{lrrrr}\toprule
+Strategy & CAGR (\%) & Ann.\ vol.\ (\%) & Sharpe vs.\ SHV & Max.\ DD (\%)\\ \midrule
+Inverse vol & 7.65567 & 8.94036 & 0.72434 & -22.72730 \\
+Full risk parity & 7.82110 & 8.67063 & 0.76387 & -22.85486 \\
+Dual Momentum & 6.59610 & 8.37683 & 0.64616 & -14.05541 \\
+\bottomrule
+\end{tabular}
+\end{center}
+Full risk parity has the highest CAGR and Sharpe. Its Sharpe lead over Inverse vol is 0.03953, and the paired 95\% interval includes zero. Dual Momentum limits drawdowns and tail losses most, while trading more than six times as much as Full risk parity.
+
+\subsection*{1(c) Which is the better permanent portfolio?}
+\textbf{Full risk parity} is my choice for a long-term core. It holds all eight ETFs and assigns each two-ETF sleeve 25.00000\% of estimated risk. It trades 69.56539\% of NAV per year versus 442.76004\% for Dual Momentum. The choice assumes tolerance for a roughly 23\% drawdown. If drawdown control takes priority, Dual Momentum has the stronger record.
+
+\clearpage
+\section*{1. Portfolio construction}
+
+\textbf{Inputs and timing.} Homework 5 month-end USD adjusted closes cover VTI/EFA (equities), HYG/LQD (credit), VNQ/REM (real estate), GLD/TLT (economic stress), and SHV (short Treasuries). Both risk-parity portfolios use the eight risky ETFs. Compute $r_{i,t}=P_{i,t}/P_{i,t-1}-1$ and
+\[
+ \bar r_t=\frac{1}{24}\sum_{u=t-23}^{t}r_u,\qquad
+ \covmat_t=\frac{1}{23}\sum_{u=t-23}^{t}(r_u-\bar r_t)(r_u-\bar r_t)' .
+\]
+Form $\mathbf1'w_t=1$, $w_t\ge0$ at month-end $t$. Then $r_{p,t+1}=w_t'r_{t+1}$. The first window (June 2007--May 2009) sets the June 2009 holdings. June 2026 is the last holding month.
+
+\subsection*{Risk contributions and inverse-volatility weights}
+
+Let $s_i=\sqrt{\covmat_{ii}}$. For $\sigma_p=\sqrt{w'\covmat w}$, differentiate with respect to $w_i$ to obtain the marginal contribution. Multiplying by $w_i$ and dividing by total volatility gives the risk share.
+\[
+ \frac{\partial\sigma_p}{\partial w_i}=\frac{(\covmat w)_i}{\sigma_p},
+ \qquad
+ q_i=\frac{w_i}{\sigma_p}\frac{\partial\sigma_p}{\partial w_i}
+     =\frac{w_i(\covmat w)_i}{w'\covmat w},\qquad \sum_i q_i=1 .
+\]
+With a diagonal matrix, $q_i=(w_i s_i)^2/\sum_j(w_js_j)^2$. Equal shares and long-only weights therefore imply
+\[
+ w_i s_i=k,\qquad
+ 1=k\sum_j\frac1{s_j},
+ \qquad
+ \boxed{w_i^{\rm IV}=\frac{1/s_i}{\sum_j1/s_j}} .
+\]
+Using annualized $s_i$ multiplies all inverse volatilities by a common factor that cancels.
+
+\subsection*{Full covariance risk parity}
+
+Set $D=\operatorname{diag}(s_1,\ldots,s_n)$ and $C=D^{-1}\covmat D^{-1}$ for $n=8$. Minimize a strictly convex objective in positive $x$.
+\begin{align*}
+ f(x)&=\tfrac12x'Cx-\tfrac1n\sum_{i=1}^n\log x_i,\qquad
+ \nabla^2 f(x)=C+\operatorname{diag}\bigl(1/(nx_i^2)\bigr),\\
+ \frac{\partial f}{\partial x_i}&=(Cx)_i-\frac1{nx_i}=0
+ \quad\Longrightarrow\quad x_i(Cx)_i=\tfrac1n,\quad x'Cx=1.
+\end{align*}
+With $K=\mathbf1'D^{-1}x$, set $w=D^{-1}x/K$. Then $w_i(\covmat w)_i=x_i(Cx)_i/K^2$ and $w'\covmat w=x'Cx/K^2$, giving $q_i=1/n$.
+
+Start at $x_i=1/\sqrt n$. Hold the other coordinates fixed and put $b_i=\sum_{j\ne i}C_{ij}x_j$. Each update takes the positive root
+\[
+ C_{ii}x_i^2+b_ix_i-\tfrac1n=0
+ \quad\Longrightarrow\quad x_i=\frac{-b_i+\sqrt{b_i^2+4C_{ii}/n}}{2C_{ii}}.
+\]
+Sweep until $\max_i|x_i(Cx)_i-1/n|<10^{-12}$. All sample matrices are positive definite. The eight-asset solution takes at most 30 sweeps.
+
+\clearpage
+\section*{Worked example for the first rebalance}
+
+\textbf{May 2009 inputs.} In percentage-point units, the 24 centered TLT returns have squared sum 715.94826. The sum of centered VTI/TLT products is -54.32874.
+\begin{align*}
+ \covmat_{\rm TLT,TLT} &= 715.94826/23
+ = 31.12819\ \mathrm{pp}^2,\qquad
+ s_{\rm TLT,ann}=\sqrt{12\times 31.12819}=19.32714\%,\\
+ \covmat_{\rm VTI,TLT} &= (-54.32874)/23
+ = -2.36212\ \mathrm{pp}^2,\qquad
+ C_{\rm VTI,TLT}=\frac{\covmat_{\rm VTI,TLT}}{s_{\rm VTI}s_{\rm TLT}}=-0.06474 .
+\end{align*}
+
+\textbf{TLT weights and risk shares.} Using the annualized volatility column in Table 1, $\sum_i 1/s_{i,\mathrm{ann}}=0.34129993$ in reciprocal percentage points, so $100w^{\rm IV}_{\rm TLT}=100(1/19.32714)/0.34129993=15.15990\%$. Under the \emph{full} matrix, TLT's shares at the two sets of weights are
+\begin{align*}
+ 100q_{\rm TLT}^{\rm IV}
+ &=\frac{15.15990\times 8.22536}{21.51654}
+ =5.79534\%,\\
+ 100q_{\rm TLT}^{\rm RP}
+ &=\frac{22.42238\times 10.35440}{18.57362}
+ =12.50000\%.
+\end{align*}
+In each numerator the second factor is $(\covmat w)_{\rm TLT}$ in monthly $\mathrm{pp}^2$. The denominator is $w'\covmat w$ in the same units.
+
+\textbf{Dual Momentum.} Compute $m_{i,t}=P_{i,t}/P_{i,t-12}-1$. Each sleeve puts $1/4$ into its highest-scoring ETF if it strictly beats SHV, and otherwise into SHV. Risky ties follow the listed order. At the first rebalance, GLD's 10.00572\% beats both TLT's 8.52960\% and SHV's 1.51132\%. The three other sleeves go to SHV. All 217 original Homework 5 holding months were matched before slicing to the common sample.
+
+\begin{center}
+\small
+\begin{tabular}{lrrrrr}\toprule
+ & Ann.\ vol.\ (\%) & June return (\%) & \multicolumn{3}{c}{Target weights (\%)}\\
+\cmidrule(l){4-6}
+Asset & to May 2009 & June 2009 & Inverse vol & Full risk parity & Dual Momentum\\ \midrule
+VTI & 22.65563 & 0.36735 & 12.93265 & 11.02694 & 0.00000 \\
+EFA & 28.59915 & -1.40490 & 10.24497 & 7.88421 & 0.00000 \\
+HYG & 22.47936 & 3.35168 & 13.03406 & 10.19947 & 0.00000 \\
+LQD & 14.25242 & 2.89135 & 20.55774 & 17.25277 & 0.00000 \\
+VNQ & 45.23684 & -3.19706 & 6.47696 & 5.63100 & 0.00000 \\
+REM & 31.42568 & 4.11783 & 9.32350 & 9.57381 & 0.00000 \\
+GLD & 23.87876 & -5.21829 & 12.27021 & 16.00942 & 25.00000 \\
+TLT & 19.32714 & 0.75115 & 15.15990 & 22.42238 & 0.00000 \\
+SHV & 0.74383 & 0.06002 & 0.00000 & 0.00000 & 75.00000 \\
+\midrule
+\multicolumn{3}{l}{Portfolio return (\%)} & 0.58526 & 0.31765 & -1.25956 \\
+\bottomrule
+\end{tabular}
+\tabnote{Table 1. Weights set at May month-end. The last row gives the June portfolio returns from $w_{\rm May}'r_{\rm June}$.}
+\end{center}
+
+\textbf{June returns.} Use weights as fractions and returns in percent.
+\begin{align*}
+ r^{\rm RP}_{\rm June}(\%)&=\underbrace{\tfrac{22.42238}{100}(0.75115)}_{\text{TLT }0.16843\ \mathrm{pp}}
+ +\underbrace{0.14922}_{\text{other ETFs, pp}}=0.31765\%,\\
+ r^{\rm DM}_{\rm June}(\%)&=0.25(-5.21829)+0.75(0.06002)=-1.25956\%.
+\end{align*}
+All calculations use unrounded inputs.
+
+\clearpage
+\section*{1(a) Stability of the diagonal estimates}
+
+Let $v_{i,t}=100\sqrt{12\,\covmat_{ii,t}}$. I use the range of $v_{i,t}$, its coefficient of variation and autocorrelation, and an absolute change measure:
+\[
+ \mathrm{CV}_i=\frac{\sd_t(v_{i,t})}{\overline v_i},\qquad
+ \rho_i(1)=\operatorname{Corr}_t(v_{i,t},v_{i,t-1}),\qquad
+ M_i(k)=\med_t|v_{i,t}-v_{i,t-k}|.
+\]
+
+\begin{center}
+\small
+\begin{tabular}{lrrrrrr}\toprule
+ & \multicolumn{3}{c}{Annualized volatility (\%)} & & Lag-one & Median 12m\\
+\cmidrule(lr){2-4}
+Asset & Min. & Median & Max. & CV & autocorr. & change (pp)\\ \midrule
+VTI & 6.99017 & 14.66718 & 25.31653 & 0.31199 & 0.98631 & 2.53942 \\
+EFA & 7.88845 & 16.38743 & 31.24311 & 0.33944 & 0.98929 & 2.79327 \\
+HYG & 2.49666 & 8.11841 & 23.26624 & 0.57794 & 0.99137 & 1.61505 \\
+LQD & 3.56220 & 5.90754 & 14.74438 & 0.41645 & 0.98692 & 0.92426 \\
+VNQ & 10.33473 & 18.11100 & 47.67377 & 0.45144 & 0.99064 & 2.65001 \\
+REM & 8.66881 & 15.56881 & 46.22834 & 0.54384 & 0.97260 & 3.70252 \\
+GLD & 8.06851 & 16.14163 & 25.12636 & 0.23899 & 0.98107 & 2.17850 \\
+TLT & 6.93852 & 13.46662 & 21.27298 & 0.22113 & 0.97172 & 2.14912 \\
+SHV & 0.03949 & 0.19579 & 0.74896 & 0.80191 & 0.98589 & 0.05278 \\
+\bottomrule
+\end{tabular}
+\tabnote{Table 2. Statistics across 205 rolling windows. SHV is included for the nine-asset sensitivity.}
+\end{center}
+
+Lag-one persistence partly reflects $23/24$ window overlap. The eight risky ETFs' median 12-month changes span 0.92426--3.70252 pp. HYG has the largest risky-asset CV (0.57794), and TLT the smallest (0.22113). The sizing implication follows by differentiating the normalized inverse-volatility weight:
+\[
+ d\log w_i^{\rm IV}=-d\log s_i+\sum_j w_j^{\rm IV}\,d\log s_j .
+\]
+A rise in an ETF's volatility relative to the weighted average lowers its weight. A common proportional rise across ETFs leaves the weights unchanged.
+
+\chart{0.90}{rolling_volatility}{Figure 1. Rolling annualized volatility. Dates label the subsequent holding months.}
+
+\clearpage
+\section*{1(a) Stability of the off-diagonal estimates}
+
+The full matrix uses $\binom{8}{2}=28$ off-diagonal estimates in addition to the eight variances. Write $\covmat_{ij,t}=\rho_{ij,t}s_{i,t}s_{j,t}$ for $i\ne j$. I summarize typical pair and matrix changes by
+\[
+ A(k)=\med_{i<j}\med_t|\rho_{ij,t}-\rho_{ij,t-k}|,\qquad
+ B(k)=100\med_t\frac{\|\covmat_t-\covmat_{t-k}\|_F}{\|\covmat_{t-k}\|_F}.
+\]
+Here $\|M\|_F=\sqrt{\sum_{ij} M_{ij}^2}$. The two measures give $A(1)=0.01851$, $A(12)=0.11529$, $B(1)=6.84154\%$, and $B(12)=49.59200\%$.
+
+\begin{center}
+\small
+\begin{tabular}{lrrrrrr}\toprule
+ &\multicolumn{3}{c}{Annualized covariance (pp$^2$)} & \multicolumn{2}{c}{Correlation} & Positive\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-6}
+Pair & Min. & Median & Max. & Min. & Max. & windows (\%)\\ \midrule
+VTI/EFA & 26.37314 & 224.52738 & 738.59147 & 0.38740 & 0.94982 & 100.00000 \\
+VTI/TLT & -248.53830 & -28.64252 & 261.25535 & -0.82612 & 0.82877 & 25.36585 \\
+HYG/LQD & 4.56030 & 27.21964 & 260.39672 & 0.17293 & 0.97118 & 100.00000 \\
+VNQ/REM & 53.64263 & 192.67329 & 882.16750 & 0.43753 & 0.92438 & 100.00000 \\
+GLD/TLT & -126.37489 & 65.99205 & 173.90375 & -0.39176 & 0.75738 & 86.82927 \\
+\bottomrule
+\end{tabular}
+\tabnote{Table 3. Selected pairs. Annualized covariance in pp$^2$ is $12\times100^2$ times the monthly estimate in decimal units.}
+\end{center}
+
+VTI/EFA, HYG/LQD, and VNQ/REM are positively correlated in all 205 windows. VTI/TLT's estimate changes from -0.27640 to 0.47175 between the January and December 2022 holding months. The median pair correlation across assets ranges from 0.16398 to 0.83980 over time. The correlation matrix's condition number $\lambda_{\max}/\lambda_{\min}$ has a median of 140.58137 and a maximum of 1238.78929. Short windows and near-collinear returns make the full risk inputs sensitive to changing observations.
+
+\chart{0.92}{rolling_covariance}{Figure 2. Selected correlations and relative matrix changes before each holding month.}
+
+\clearpage
+\section*{1(b) Performance and downside}
+
+Let $N=205$, $e_t=r_{p,t}-r_{\rm SHV,t}$ and $W_0=1$. The report uses sample standard deviations.
+\begin{align*}
+ W_t&=\prod_{u=1}^{t}(1+r_{p,u}),&
+ \mathrm{CAGR}&=W_N^{12/N}-1,&
+ \sigma_{\rm ann}&=\sqrt{12}\,\sd(r_p),\\
+ \mathrm{Sharpe}&=\sqrt{12}\,\bar e/\sd(e),&
+ \mathrm{MDD}&=\min_t\left(\frac{W_t}{\max_{0\le u\le t}W_u}-1\right).
+\end{align*}
+For Full risk parity, the corresponding substitutions are
+\begin{align*}
+ \mathrm{CAGR}&=3.61983619^{12/205}-1=7.82110\%,&
+ \mathrm{Sharpe}&=\sqrt{12}\,\frac{0.54924989}{2.49081990}=0.76387,\\
+ \mathrm{MDD}&=\frac{2.17457307}{2.81880772}-1=-22.85486\%
+ &&\text{(December 2021 peak, September 2022 trough).}
+\end{align*}
+
+\begin{center}
+\small
+\begin{tabular}{lrrrrr}\toprule
+Strategy & Ann.\ mean (\%) & Worst mo.\ (\%) & ES$_{5\%}$ (\%) & Positive (\%) & Final \$1\\ \midrule
+Inverse vol & 7.79961 & -11.64185 & -5.51549 & 64.87805 & 3.52612 \\
+Full risk parity & 7.92971 & -10.38755 & -5.40286 & 65.85366 & 3.61984 \\
+Dual Momentum & 6.75499 & -8.69443 & -5.03170 & 62.92683 & 2.97793 \\
+\bottomrule
+\end{tabular}
+\tabnote{Table 4. Annualized mean is $12\bar r_p$. ES$_{5\%}$ averages the returns at or below the empirical 5th percentile, with a linearly interpolated cutoff.}
+\end{center}
+
+Full risk parity improves the worst month and expected shortfall relative to Inverse vol, with a slightly deeper maximum drawdown. Both end with more wealth than Dual Momentum, which has the smallest realized losses by all three downside measures.
+
+\chart{0.81}{wealth_drawdown}{Figure 3. Wealth and month-end drawdowns. Both risk-parity portfolios reached their deepest drawdown in September 2022. Dual Momentum reached its deepest drawdown in October 2023. All three recovered to their December 2021 peaks by August 2024.}
+
+\clearpage
+\section*{1(b) Allocations and performance across regimes}
+
+\begin{center}
+\small
+\begin{tabular}{lrrrrr}\toprule
+ & \multicolumn{3}{c}{Mean capital weight (\%)} & \multicolumn{2}{c}{Mean risk share (\%)}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-6}
+Asset & Inverse vol & Full risk parity & Dual Momentum & Inverse vol & Full risk parity\\ \midrule
+VTI & 10.46101 & 10.79097 & 16.95122 & 13.45416 & 12.50000 \\
+EFA & 9.65273 & 9.23442 & 4.51220 & 13.99472 & 12.50000 \\
+HYG & 20.19008 & 16.97847 & 14.14634 & 15.40729 & 12.50000 \\
+LQD & 21.64478 & 16.44078 & 7.68293 & 14.50001 & 12.50000 \\
+VNQ & 8.11818 & 6.80569 & 12.19512 & 15.19243 & 12.50000 \\
+REM & 8.67441 & 7.93113 & 7.19512 & 14.02033 & 12.50000 \\
+GLD & 10.04532 & 13.66730 & 13.29268 & 7.48630 & 12.50000 \\
+TLT & 11.21349 & 18.15124 & 6.21951 & 5.94475 & 12.50000 \\
+SHV & 0.00000 & 0.00000 & 17.80488 & 0.00000 & 0.00000 \\
+\bottomrule
+\end{tabular}
+\tabnote{Table 5. Both methods' risk shares use the full trailing covariance matrix.}
+\end{center}
+
+At inverse-volatility weights, TLT and GLD carry lower mean risk shares than the other risky ETFs. Full risk parity increases their weights. A positive weight can still have $q_i<0$ if $(\covmat w)_i<0$. This occurs for at least one Inverse vol holding in 42 months.
+
+\begin{center}
+\small
+\begin{tabular}{lrrr}\toprule
+Measure & Inverse vol & Full risk parity & Dual Momentum\\ \midrule
+Mean effective holdings & 6.67230 & 6.62493 & 3.69106 \\
+Median largest risk share (\%) & 15.95311 & 12.50000 & 46.59445 \\
+Mean forecast volatility (\%) & 9.07231 & 8.37482 & 9.14109 \\
+\bottomrule
+\end{tabular}
+\tabnote{Table 6. Effective holdings are $1/\sum_i w_i^2$. Forecast volatility is $100\sqrt{12w'\covmat w}$ in percent. Both risk measures use full covariances, including SHV for Dual Momentum.}
+\end{center}
+
+The two risk-parity series correlate at 0.98137. Dual Momentum correlates at 0.73986 with Inverse vol and 0.72152 with Full risk parity.
+
+\begin{center}
+\small
+\begin{tabular}{lrrr}\toprule
+Period or metric & Inverse vol & Full risk parity & Dual Momentum\\ \midrule
+Through 2011 CAGR (\%) & 15.00072 & 16.33590 & 14.44734 \\
+2012 onward CAGR (\%) & 6.39719 & 6.37085 & 5.25494 \\
+2012 onward Sharpe & 0.56409 & 0.57069 & 0.51158 \\
+Feb.--Mar. 2020 total (\%) & -13.68026 & -12.03918 & -9.97842 \\
+Calendar 2020 total (\%) & 7.81463 & 6.67929 & 2.10463 \\
+Calendar 2022 total (\%) & -17.77320 & -18.01094 & -10.54528 \\
+2026 H1 total (\%) & 3.78708 & 3.98032 & 1.96392 \\
+\bottomrule
+\end{tabular}
+\tabnote{Table 7. The split is 31 months through 2011 and 174 from 2012. Stress totals are $\prod_t(1+r_{p,t})-1$. For example, Full risk parity in Feb.--Mar.\ 2020 earns $(1-0.01843075)(1-0.10387551)-1=-12.03918\%$.}
+\end{center}
+
+\begin{itemize}\setlength{\itemsep}{2pt}
+\item \textbf{Feb.--Mar.\ 2020.} Dual Momentum held 25\% in TLT and zero REM in both months. It lost less during the selloff and gained less over the full year.
+\item \textbf{2022.} TLT returned -31.23454\%. Dual Momentum held no TLT and averaged 64.58333\% in SHV, limiting its losses relative to both risk-parity portfolios.
+\item \textbf{Subperiods.} Full risk parity led Inverse vol through 2011. Inverse vol narrowly led on CAGR from 2012 onward, while Full risk parity retained a small Sharpe lead.
+\end{itemize}
+
+\clearpage
+\section*{1(b) Trading costs, precision, and SHV sensitivity}
+
+At the end of $t$, before rebalancing, asset $i$ has value proportional to $w_{i,t-1}(1+r_{i,t})$ and the portfolio is worth $1+r_{p,t}$. Thus
+\[
+ \tilde w_{i,t}=\frac{w_{i,t-1}(1+r_{i,t})}{1+r_{p,t}},\qquad
+ T_t=\sum_i|w_{i,t}-\tilde w_{i,t}|,\qquad
+ 1+r_{p,t+1}^{\rm net}=(1-cT_t)(1+r_{p,t+1}) .
+\]
+$T_t$ counts both buys and sells and starts from SHV. Annual traded dollars per dollar of NAV are $12\bar T$. For Full risk parity, at the June 2009 rebalance TLT drifts to 22.51927\% and is reset to 22.48931\%. Summing across assets gives $T_t=0.02838133$. July's return after a 10 bp charge per dollar traded is $100[(1-0.001\times 0.02838133)(1+0.05098170)-1]=5.09519\%$.
+
+\begin{center}
+\small
+\begin{tabular}{lrrrr}\toprule
+ & Annual traded & \multicolumn{3}{c}{Net CAGR (\%)}\\ \cmidrule(l){3-5}
+Strategy & (\% of NAV) & 0 bp & 10 bp & 25 bp\\ \midrule
+Inverse vol & 54.28679 & 7.65567 & 7.59723 & 7.50958 \\
+Full risk parity & 69.56539 & 7.82110 & 7.74610 & 7.63365 \\
+Dual Momentum & 442.76004 & 6.59610 & 6.12500 & 5.42158 \\
+\bottomrule
+\end{tabular}
+\tabnote{Table 8. Full risk parity leads at all three cost levels. Dual Momentum trades 6.36466 times as much as Full risk parity.}
+\end{center}
+
+\textbf{Sharpe differences.} Resample common circular 12-month blocks of excess returns and truncate to 205 observations. For each of 4,000 samples (seed 9339), calculate $\mathrm{Sharpe}_i-\mathrm{Sharpe}_j$. All three 95\% percentile intervals include zero.
+
+\begin{center}
+\small
+\begin{tabular}{lrrr}\toprule
+Sharpe difference & Observed & 2.5th pctile & 97.5th pctile\\ \midrule
+Full risk parity $-$ Inverse vol & 0.03953 & -0.06774 & 0.15919 \\
+Dual Momentum $-$ Inverse vol & -0.07818 & -0.38615 & 0.17691 \\
+Dual Momentum $-$ Full risk parity & -0.11771 & -0.45795 & 0.15919 \\
+\bottomrule
+\end{tabular}
+\tabnote{Table 9. The paired bootstrap preserves contemporaneous co-movement.}
+\end{center}
+
+\textbf{Including SHV in risk budgets.} Repeat the same calculations with $n=9$ and $q_i=1/9$ under each sizing model. In Full risk parity, SHV ranges from 80.40999\% to 97.89335\% of NAV. Its low volatility requires a large capital weight to receive an equal risk share.
+
+\begin{center}
+\small
+\begin{tabular}{lrrrrr}\toprule
+Sensitivity & Mean SHV (\%) & CAGR (\%) & Ann.\ vol.\ (\%) & Sharpe & Max.\ DD (\%)\\ \midrule
+Inverse vol + SHV & 88.15132 & 2.20096 & 1.41053 & 0.66828 & -2.15237 \\
+Full risk parity + SHV & 92.11288 & 1.89775 & 1.06993 & 0.62874 & -1.20826 \\
+\bottomrule
+\end{tabular}
+\tabnote{Table 10. The nine-asset rules deliver substantially lower volatility and CAGR.}
+\end{center}
+
+\clearpage
+\section*{1(c) Permanent portfolio choice}
+
+\textbf{Choose the eight-asset Full risk parity portfolio} for a long-term core, if a drawdown of 22.85486\% is tolerable.
+\begin{itemize}\setlength{\itemsep}{4pt}
+\item \textbf{Diversification.} Each two-ETF sleeve receives $2(1/8)=25.00000\%$ of estimated risk every month. This accounts for correlations within and between sleeves.
+\item \textbf{Compared with Inverse vol.} Full risk parity adds 0.16542 pp of gross CAGR and 0.03953 of Sharpe. The Sharpe interval includes zero. Inverse vol trades less and relies on fewer estimates. My choice rests on how Full risk parity allocates risk across correlated holdings.
+\item \textbf{Compared with Dual Momentum.} Full risk parity trades far less and earns 7.63365\% net CAGR at 25 bp per dollar traded. Dual Momentum's drawdown is 8.79945 pp smaller. In 2022 the two returned -18.01094\% and -10.54528\%, respectively. Dual Momentum is the better candidate if limiting drawdowns outweighs the case for keeping every sleeve invested.
+\end{itemize}
+
+\chart{0.91}{weights}{Figure 4. The risk-parity rules retain all eight risky ETFs. Dual Momentum allocates in 25 percentage-point steps and can consolidate sleeves in SHV.}
+
+\textbf{Limits.} Acute 2008 returns enter the initial covariance windows. The matched holding sample begins in June 2009. Month-end drawdowns exclude intramonth losses. Gross results assume month-end execution at the closing levels, and the cost calculation uses a constant rate per dollar traded.
+
+\textbf{Sources and reproduction.} FINCB9339 Homework 7 handout and the frozen Homework 5 adjusted-close panel and Dual Momentum outputs. The companion archive includes the data, dated matrices and weights, calculation code, and an independent reconstruction using a Newton solve.
+
+\end{document}

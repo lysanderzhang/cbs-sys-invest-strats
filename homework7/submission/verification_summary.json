@@ -1,0 +1,11 @@
+{
+  "report_pages": 9,
+  "common_holding_months": 205,
+  "hw5_dual_benchmark_months_reconstructed": 217,
+  "independent_scalar_comparisons": 47310,
+  "all_subquestions_answered": true,
+  "frozen_input_hashes_verified": true,
+  "final_pdf_sha256": "7450e684bcfbceb02f20f5c62031b34266b8f842fa0dbba6caf278fb9b3ef526",
+  "primary_risk_parity_universe": "Eight risky Homework 5 ETFs. Nine-asset SHV sensitivity included.",
+  "capital_and_timing": "Unlevered, long-only, same 205 months, signal through prior month-end."
+}
