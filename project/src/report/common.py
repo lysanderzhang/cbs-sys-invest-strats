@@ -32,8 +32,8 @@ def set_results_root(root) -> None:
     global RES, D2, D2X, D1B
     RES = Path(root).expanduser().resolve()
     D2, D2X, D1B = RES / "D2", RES / "D2x", RES / "D1b"
-ACCENT = "#1F4E79"
-ALT = "#B5651D"
+ACCENT = "#234F9D"  # matches the pitch accent
+ALT = "#9DB4DC"  # light tint of the accent
 MONO = False
 _COLOUR = (ACCENT, ALT)
 

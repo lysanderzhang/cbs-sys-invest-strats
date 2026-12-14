@@ -60,10 +60,8 @@ homework3/report/main.pdf
 homework3/submission/*.tex
 homework3/submission/*.bib
 
-# Agent harness local state (shared definitions are tracked in .claude/, .github/agents/ and agents/)
-.claude/settings.local.json
-.codex/
-.claude/scheduled_tasks.lock
+# Editor settings
+.vscode/
 
 # Final project: superseded editions stay local; canonical PDFs live in project/submission/
 project/_archive/
@@ -75,3 +73,20 @@ project/submission/*.tex
 project/submission/figures/
 project/submission/generated/
 project/submission/report_assets/
+# Final project: working notes, smoke tests and generated build outputs stay local
+project/IDEAS.md
+project/PROGRESS.md
+project/report/OUTLINE.md
+project/report/visual_review.json
+project/results/D2a_smoke/
+project/report/main.tex
+project/report/figures/
+project/report/number_map.csv
+project/report/pitch/figures/
+project/report/pitch/generated/
+project/report/pitch/Presenter_Notes.md
+project/submission/CONTENTS.md
+project/submission/number_map.csv
+project/submission/research_manifest.json
+project/submission/verification_summary.json
+project/research/D5_review/frozen_hashes_*.txt

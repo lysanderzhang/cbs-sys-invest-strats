@@ -1,6 +1,6 @@
 # FINCB9339 final project specification
 
-[Assignment](project.pdf) · [Provided workbook](project.data.xlsx) · [Progress](PROGRESS.md) · [Shared agent workflow](../WORKFLOW.md)
+[Assignment](project.pdf) · [Provided workbook](project.data.xlsx)
 
 The assignment PDF is authoritative. Record methodological decisions here before evaluating the affected strategy. The coordinator owns this file.
 

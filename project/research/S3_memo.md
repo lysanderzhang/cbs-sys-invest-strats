@@ -187,7 +187,7 @@ Blank days follow a large day-t move in the would-be direction. The next 1–3 d
 
 - **Interpreter:** `$HOME/.venvs/sys-inv/bin/python`. The logged `sys.executable` was `/Users/lysanzh/.venvs/sys-inv/bin/python`, running pandas 3.0.6, numpy 2.5.4, scikit-learn 1.9.1 and scipy. **No packages were installed.**
 - **Input:** `project/project.data.xlsx`, SHA-256 `0dab75317bd5e8554a492f3171dd35bb98f1a6cf2c3cc428d7c2345a099f109e`, verified at run time and logged.
-- **Scratch directory (outside the repository; it may be cleared on reboot):** `/private/tmp/claude-501/s/275076730498/scratchpad/S3.tms2zl/`.
+- **Scratch directory:** a temporary directory outside the repository, since cleared.
 - **Scripts:**
 
   | Script | What it does | SHA-256 |

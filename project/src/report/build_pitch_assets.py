@@ -82,6 +82,7 @@ def diagnostic_rows(registry):
 
 
 def main():
+    C.set_mono(True)  # pitch is black and white, matching the report
     ap = argparse.ArgumentParser()
     ap.add_argument("--results-root", default=None, help="results directory to read (default: archived project/results)")
     args = ap.parse_args()

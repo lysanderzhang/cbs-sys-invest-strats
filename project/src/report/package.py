@@ -126,7 +126,7 @@ def main():
     checks["primary_intervals_and_delay_direction"] = True
     checks["required_labels_present"] = True
     for claim in ("The inversion gate failed", "The calendar spread improved Sharpe",
-                  "The delay hypothesis failed", "Parameter sensitivity", "OpenAI Codex"):
+                  "The delay hypothesis failed", "Parameter sensitivity", "Disclosure of AI assistance"):
         assert claim in rt, claim
     subperiods = pd.read_csv(C.RES / "D4_retro/subperiod_metrics.csv").set_index("window")
     for window in ("ex_2020", "2022-01_2024-05"):

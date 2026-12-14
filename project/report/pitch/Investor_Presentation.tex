@@ -6,9 +6,9 @@
 \usepackage{lmodern,amsmath,booktabs,tabularx,array,colortbl,graphicx,microtype}
 \usefonttheme{serif}
 
-\definecolor{ink}{HTML}{142340}
-\definecolor{accent}{HTML}{234F9D}
-\definecolor{muted}{HTML}{465774}
+\definecolor{ink}{HTML}{000000}
+\definecolor{accent}{HTML}{000000}
+\definecolor{muted}{HTML}{555555}
 \setbeamertemplate{navigation symbols}{}
 \setbeamercolor{normal text}{fg=ink,bg=white}
 \setbeamercolor{frametitle}{fg=ink,bg=white}
@@ -20,7 +20,7 @@
   \vskip0.30cm
   {\scriptsize\bfseries\color{accent}\insertsectionhead\par}\vskip0.06cm
   \usebeamerfont{frametitle}\usebeamercolor[fg]{frametitle}\insertframetitle\par
-  \vskip0.14cm{\color{accent!25}\hrule height 0.4pt}\vskip0.10cm}
+  \vskip0.24cm}
 \setbeamertemplate{footline}{%
   \hbox to \paperwidth{\hskip0.95cm{\scriptsize\color{muted}Hanyu Zhang\enspace$\cdot$\enspace Historical simulation}%
   \hfill{\scriptsize\color{muted}\insertframenumber\enspace/\enspace\inserttotalframenumber}\hskip0.95cm}\vskip0.27cm}
@@ -50,7 +50,7 @@
 {\resizebox{0.99\linewidth}{!}{\Large\bfseries VIX Futures Calendar-Spread Carry}\par}
 \vspace{0.13cm}
 {\large An equity-hedged volatility spread for institutional alternatives portfolios\par}
-\vspace{0.86cm}{\color{accent!40!ink}\hrule}\vspace{0.53cm}
+\vspace{1.2cm}
 \noindent\kpi{\CoverReturn}{Annualized arithmetic return}%
 \hfill\kpi{\PxHoPtwoSh}{Sharpe ratio}%
 \hfill\kpi{\CoverDrawdown}{Maximum drawdown}\par
@@ -68,7 +68,7 @@
 \hfill\kpis{+\PxAnPtwoTwentytwo}{Return in 2022\\(SPY \PxAnSpyTwentytwo)}%
 \hfill\kpis{\PxExShock}{Sharpe excluding 2020}%
 \hfill\kpis{\PxRecent}{Sharpe from January 2022 through May 2024}\par
-\vspace{0.42cm}{\color{accent!25}\hrule height 0.4pt}\vspace{0.30cm}
+\vspace{0.6cm}
 \begin{columns}[T,onlytextwidth]
 \begin{column}{0.47\textwidth}
 \subhead{Portfolio application}
@@ -206,7 +206,7 @@ $\underbrace{-k_t r^{30}}_{\text{front short}}\quad+\quad
 \hfill\kpis{\PxCapResets}{Actual refreshes at the front cap}%
 \hfill\kpis{\PxVolTarget}{Nominal annual volatility target}%
 \hfill\kpis{\PxHoPtwoVol}{Held-out realized annual volatility}\par
-\vspace{0.31cm}{\color{accent!25}\hrule height 0.4pt}\vspace{0.29cm}
+\vspace{0.5cm}
 \begin{columns}[T,onlytextwidth]
 \begin{column}{0.47\textwidth}
 \subhead{Size the spread}
