@@ -1,0 +1,5 @@
+Review the assigned task against its spec criteria and evidence paths. Leave repository files unchanged, including the ledger and generated outputs. If a rerun writes files, point it at a temporary directory outside the repository. Follow the repository environment policy in `AGENTS.md` for Python execution.
+
+Independently derive expected values for a small example or dated slice from the selected assignment's inputs and formulas, then compare them with the implementation. For backtests, check the applicable date alignment, weights, instruments, return series and missing-value treatment. Check information timing, the evaluation protocol and turnover when the spec requires it.
+
+Return the task ID and PASS, FAIL or BLOCKED for each delegated criterion. For each material issue, give the exact workbook row/date or file location, the expected and observed values or behavior, and the smallest useful follow-up. Limit the review to the assigned surface unless a finding warrants expanding it. Let the developer make fixes, then do a focused recheck.
