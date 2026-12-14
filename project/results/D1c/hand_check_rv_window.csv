@@ -1,0 +1,23 @@
+date,SPY_close,log_ret,in_trailing_window_for,note
+2010-04-13,92.2201156600,0.0007513903,prior close only,RVtr21 = 100*sqrt(252/21*sum(log_ret^2 over the 21 flagged rows)) = 26.41308745
+2010-04-14,93.2667465200,0.0112853488,RVtr21 at 2010-05-12,RVtr21 = 100*sqrt(252/21*sum(log_ret^2 over the 21 flagged rows)) = 26.41308745
+2010-04-15,93.3436813400,0.0008245501,RVtr21 at 2010-05-12,RVtr21 = 100*sqrt(252/21*sum(log_ret^2 over the 21 flagged rows)) = 26.41308745
+2010-04-16,91.8583984400,-0.0160399359,RVtr21 at 2010-05-12,RVtr21 = 100*sqrt(252/21*sum(log_ret^2 over the 21 flagged rows)) = 26.41308745
+2010-04-19,92.2047119100,0.0037629906,RVtr21 at 2010-05-12,RVtr21 = 100*sqrt(252/21*sum(log_ret^2 over the 21 flagged rows)) = 26.41308745
+2010-04-20,93.0281982400,0.0088914195,RVtr21 at 2010-05-12,RVtr21 = 100*sqrt(252/21*sum(log_ret^2 over the 21 flagged rows)) = 26.41308745
+2010-04-21,92.8588485700,-0.0018220712,RVtr21 at 2010-05-12,RVtr21 = 100*sqrt(252/21*sum(log_ret^2 over the 21 flagged rows)) = 26.41308745
+2010-04-22,93.1359329200,0.0029794874,RVtr21 at 2010-05-12,RVtr21 = 100*sqrt(252/21*sum(log_ret^2 over the 21 flagged rows)) = 26.41308745
+2010-04-23,93.7438659700,0.0065061628,RVtr21 at 2010-05-12,RVtr21 = 100*sqrt(252/21*sum(log_ret^2 over the 21 flagged rows)) = 26.41308745
+2010-04-26,93.3898849500,-0.0037831919,RVtr21 at 2010-05-12,RVtr21 = 100*sqrt(252/21*sum(log_ret^2 over the 21 flagged rows)) = 26.41308745
+2010-04-27,91.1811523400,-0.0239348284,RVtr21 at 2010-05-12,RVtr21 = 100*sqrt(252/21*sum(log_ret^2 over the 21 flagged rows)) = 26.41308745
+2010-04-28,91.8737716700,0.0075673751,RVtr21 at 2010-05-12,RVtr21 = 100*sqrt(252/21*sum(log_ret^2 over the 21 flagged rows)) = 26.41308745
+2010-04-29,93.0127639800,0.0123211430,RVtr21 at 2010-05-12,RVtr21 = 100*sqrt(252/21*sum(log_ret^2 over the 21 flagged rows)) = 26.41308745
+2010-04-30,91.4351272600,-0.0171070017,RVtr21 at 2010-05-12,RVtr21 = 100*sqrt(252/21*sum(log_ret^2 over the 21 flagged rows)) = 26.41308745
+2010-05-03,92.6202774000,0.0128783669,RVtr21 at 2010-05-12,RVtr21 = 100*sqrt(252/21*sum(log_ret^2 over the 21 flagged rows)) = 26.41308745
+2010-05-04,90.4423141500,-0.0237958613,RVtr21 at 2010-05-12,RVtr21 = 100*sqrt(252/21*sum(log_ret^2 over the 21 flagged rows)) = 26.41308745
+2010-05-05,89.9036331200,-0.0059738812,RVtr21 at 2010-05-12,RVtr21 = 100*sqrt(252/21*sum(log_ret^2 over the 21 flagged rows)) = 26.41308745
+2010-05-06,86.9176178000,-0.0337776054,RVtr21 at 2010-05-12,RVtr21 = 100*sqrt(252/21*sum(log_ret^2 over the 21 flagged rows)) = 26.41308745
+2010-05-07,85.6247100800,-0.0149868376,RVtr21 at 2010-05-12,RVtr21 = 100*sqrt(252/21*sum(log_ret^2 over the 21 flagged rows)) = 26.41308745
+2010-05-10,89.3956756600,0.0430983997,RVtr21 at 2010-05-12,RVtr21 = 100*sqrt(252/21*sum(log_ret^2 over the 21 flagged rows)) = 26.41308745
+2010-05-11,89.1417388900,-0.0028446356,RVtr21 at 2010-05-12,RVtr21 = 100*sqrt(252/21*sum(log_ret^2 over the 21 flagged rows)) = 26.41308745
+2010-05-12,90.3884658800,0.0138889947,RVtr21 at 2010-05-12,RVtr21 = 100*sqrt(252/21*sum(log_ret^2 over the 21 flagged rows)) = 26.41308745

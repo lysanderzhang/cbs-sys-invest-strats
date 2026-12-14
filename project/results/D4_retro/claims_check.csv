@@ -1,0 +1,8 @@
+claim,preliminary_value,recomputed_value,abs_diff,verdict,label
+"(a) front-leg |w_f30|=25% cap, share of held-out trading days",0.9501,0.9501100513573001,1.0051357300144836e-05,confirmed,"retrospective, descriptive"
+(b) ex-2020 ann. return,0.0471,0.04707270353837838,2.729646162162591e-05,confirmed,"retrospective, descriptive"
+(b) ex-2020 ann. vol,0.0407,0.040655893499155,4.410650084499951e-05,confirmed,"retrospective, descriptive"
+(b) ex-2020 Sharpe,1.15783,1.1578322227589648,2.222758964887106e-06,confirmed,"retrospective, descriptive"
+(c) 2022-01..2024-05 ann. return,0.0081,0.008105845473267325,5.845473267325485e-06,confirmed,"retrospective, descriptive"
+(c) 2022-01..2024-05 ann. vol,0.037,0.036974694134713854,2.530586528614459e-05,confirmed,"retrospective, descriptive"
+(c) 2022-01..2024-05 Sharpe,0.21923,0.21922684319536037,3.1568046396368565e-06,confirmed,"retrospective, descriptive"

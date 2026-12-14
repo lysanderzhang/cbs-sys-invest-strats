@@ -1,0 +1,12 @@
+run_utc: 2026-12-13T20:22:05+00:00
+python: /Users/lysanzh/.venvs/sys-inv/bin/python
+pandas: 3.0.6, openpyxl: 3.1.5
+input: project/project.data.xlsx
+input_sha256: 0dab75317bd5e8554a492f3171dd35bb98f1a6cf2c3cc428d7c2345a099f109e
+workbook convention note: ['Convention: allocations get applied at the end of the day and are held through the end of the next day']
+sampleStrategy vs project.data max abs diff: {'SPY': np.float64(0.0), 'f30': np.float64(0.0), 'f30w_ret': np.float64(0.0)}; NA pattern identical: True
+SPY_ret recomputed vs workbook cached SPY_ret, max abs diff: 1.110e-16
+first allocation row: xl_row 254 (2008-01-03); return window 2008-01-04..2024-05-31 (4131 days)
+reconciliation next-row: max abs diff 8.121e-17 over 2868 rows; blank pattern identical to held flag: True
+reconciliation same-row: max abs diff 8.619e-02
+terminal NAV (compounded, held days) workbook 10.9417193078 vs ours 10.9417193078

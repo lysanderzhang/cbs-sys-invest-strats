@@ -59,3 +59,19 @@ homework3/report/main.pdf
 # Convenience submission sources; canonical sources remain tracked under report/
 homework3/submission/*.tex
 homework3/submission/*.bib
+
+# Agent harness local state (shared definitions are tracked in .claude/, .github/agents/ and agents/)
+.claude/settings.local.json
+.codex/
+.claude/scheduled_tasks.lock
+
+# Final project: superseded editions stay local; canonical PDFs live in project/submission/
+project/_archive/
+project/**/*.log
+project/report/main.pdf
+project/report/pitch/Investor_Presentation.pdf
+# Convenience submission copies, duplicated from project/report/ (canonical sources stay tracked there)
+project/submission/*.tex
+project/submission/figures/
+project/submission/generated/
+project/submission/report_assets/

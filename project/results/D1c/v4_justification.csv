@@ -1,0 +1,4 @@
+window,forecast,first_forecast_date,last_forecast_date,last_target_end_date,n,rmse_volpts,bias_mean_forecast_minus_realized,mae_volpts,mean_forecast,mean_realized_RV21,basis
+design_common,GL RVhat walk-forward (P4),2010-01-04,2016-11-30,2016-12-30,1741,6.30096558,2.53690765,4.83836800,16.52506281,13.98815517,design-window forecast targets only (target end <= 2016-12-30); no return-based statistic
+design_common,trailing 21-day RV (V4),2010-01-04,2016-11-30,2016-12-30,1741,6.73175564,0.05499583,4.86792939,14.04315100,13.98815517,design-window forecast targets only (target end <= 2016-12-30); no return-based statistic
+design_common,difference: trailing RV21 (V4) minus GL RVhat (P4),2010-01-04,2016-11-30,2016-12-30,1741,0.43079005,-2.48191181,0.02956139,-2.48191181,0.00000000,design-window forecast targets only (target end <= 2016-12-30); no return-based statistic

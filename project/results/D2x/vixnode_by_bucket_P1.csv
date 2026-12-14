@@ -1,0 +1,22 @@
+window,bucket,vixnode,n_days_P1,P1_sum_ret,P1_closed_days,P1_exits
+design,0-2,VIX-node,135,0.06330862,28,4
+design,0-2,no VIX node,207,0.0953256,36,4
+design,11-15,no VIX node,569,-0.021605234,99,14
+design,16+,VIX-node,79,0.10135958,15,2
+design,16+,no VIX node,490,-0.016806105,93,14
+design,3-5,no VIX node,342,0.063330243,67,4
+design,6-10,no VIX node,569,0.16602791,116,11
+validation,0-2,VIX-node,26,-0.053650724,5,0
+validation,0-2,no VIX node,46,0.016580701,5,2
+validation,11-15,no VIX node,120,-0.016993641,22,2
+validation,16+,VIX-node,16,0.037809739,4,1
+validation,16+,no VIX node,103,-0.076452902,19,5
+validation,3-5,no VIX node,72,0.027684229,15,2
+validation,6-10,no VIX node,120,-0.075190702,16,3
+"held-out (post-run, descriptive)",0-2,VIX-node,78,0.012295801,12,2
+"held-out (post-run, descriptive)",0-2,no VIX node,109,-0.076627891,10,3
+"held-out (post-run, descriptive)",11-15,no VIX node,323,0.018740025,57,12
+"held-out (post-run, descriptive)",16+,VIX-node,55,-0.024310905,14,2
+"held-out (post-run, descriptive)",16+,no VIX node,286,0.048826894,42,11
+"held-out (post-run, descriptive)",3-5,no VIX node,192,0.059415166,27,5
+"held-out (post-run, descriptive)",6-10,no VIX node,320,-0.029059765,43,9

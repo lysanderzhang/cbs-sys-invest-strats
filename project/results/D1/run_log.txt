@@ -1,0 +1,36 @@
+run_utc: 2026-12-13T20:52:40+00:00
+mode: d1; data truncated at 2018-12-31 before computation
+python: /Users/lysanzh/.venvs/sys-inv/bin/python (3.12.14); numpy 2.5.4; pandas 3.0.6
+command: $HOME/.venvs/sys-inv/bin/python project/src/strategy/run_d1.py
+input: project/project.data.xlsx sheet project.data
+input_sha256: 0dab75317bd5e8554a492f3171dd35bb98f1a6cf2c3cc428d7c2345a099f109e (expected 0dab75317bd5e8554a492f3171dd35bb98f1a6cf2c3cc428d7c2345a099f109e: MATCH)
+config: {"beta_window": 126, "vol_window": 63, "vol_target": 0.1, "cap_f30": 0.25, "cap_gross": 2.0, "band": 0.1, "warmup_returns": 126, "costs_bp": [0.0, 5.0, 10.0], "sample_turnover_ref": 66.8, "tenors": {"f30": 30, "f60": 60, "f90": 90}, "f1_drop_tdte": 2, "tol_zero": 0.0}
+rows used: 3021 (2007-01-03..2018-12-31)
+warm-up: first decision row 126 (2007-07-05), first return row 127 (2007-07-06); delay variant first return 2007-07-09
+data treatment f30: {"leg": "f30", "n_rows": 3021, "flagged": 23, "flag_na": 1, "flag_zero": 22, "zero_basket_moved": 2, "reconstructed": 2, "kept": 21, "vixnode_days": 267, "identity_rows_checked": 2735, "identity_max_abs_err": 3.623188401768161e-08, "identity_share_within_1e-6": 1.0, "vixnode_rows_checked": 263, "vixnode_share_within_1e-6": 1.0}
+data treatment f90: {"leg": "f90", "n_rows": 3021, "flagged": 42, "flag_na": 1, "flag_zero": 41, "zero_basket_moved": 0, "reconstructed": 0, "kept": 42, "vixnode_days": 0, "identity_rows_checked": 2979, "identity_max_abs_err": 4.66640005774145e-08, "identity_share_within_1e-6": 1.0, "vixnode_rows_checked": 0, "vixnode_share_within_1e-6": NaN}
+unit checks: 22/22 passed
+  [PASS] lookahead: perturb rows > 2007-07-12 (row 131): decisions/estimates on rows <= t identical for all P x data variants: True; later weights changed (perturbation effective): True
+  [PASS] lookahead: perturb rows > 2007-07-24 (row 139): decisions/estimates on rows <= t identical for all P x data variants: True; later weights changed (perturbation effective): True
+  [PASS] lookahead: perturb rows > 2007-07-25 (row 140): decisions/estimates on rows <= t identical for all P x data variants: True; later weights changed (perturbation effective): True
+  [PASS] lookahead: perturb rows > 2016-12-30 (row 2517): decisions/estimates on rows <= t identical for all P x data variants: True; later weights changed (perturbation effective): True
+  [PASS] lookahead: perturb rows > 2018-11-02 (row 2981): decisions/estimates on rows <= t identical for all P x data variants: True; later weights changed (perturbation effective): True
+  [PASS] lookahead positive control: perturb row 2007-07-12 only: W[t] changes where not band-held/gated: True; W[<t] unchanged: True
+  [PASS] caps: |w_f30| <= 0.25 and gross <= 2 (held and target, all P x data): max |w_f30| 0.2500000000; max gross 2.0000000000; decision-days f30-cap binding 13078, gross-cap binding 124 (summed over 6 runs)
+  [PASS] hedge identity: target w_spy = beta*w_f30 (= -beta x unit weight), w_f90 = -h*w_f30: max abs deviation 0.00e+00
+  [PASS] P1 gate (recon): weights exactly 0 on every row after f60<f30, nonzero otherwise: closed decision days 541, all W==0: True; held over t+1 ==0: True; open days 2354, all w_f30!=0: True
+  [PASS] P1 gate transitions bypass band (recon): exits 68 all W=0: True; re-entries 67 all W==full target: True; re-entries where the pre-exit weight was within the 10% band (band would have held): 58
+  [PASS] P1 gate (pub): weights exactly 0 on every row after f60<f30, nonzero otherwise: closed decision days 541, all W==0: True; held over t+1 ==0: True; open days 2354, all w_f30!=0: True
+  [PASS] P1 gate transitions bypass band (pub): exits 68 all W=0: True; re-entries 67 all W==full target: True; re-entries where the pre-exit weight was within the 10% band (band would have held): 58
+  [PASS] band: held days keep all legs, |target-held| <= 10%|held|; resize days > 10% and W==target: band_hold 16030, resize 118 decision-days over 6 runs; violations 0
+  [PASS] estimates: beta, h, sigma, k recomputed independently (np.polyfit/pandas) at slice rows: max relative deviation 1.67e-15 over 5 rows x 3 P x 2 data
+  [PASS] P&L: portfolio return = W[t-lag] . R[t] recomputed via pandas shift (base lag 1, delay lag 2): max abs diff 0.00e+00 across 9 series; dates 2007-01-03..2018-12-31
+  [PASS] f-point level identity (basket rule) on all rows of the D1 sample: f30: max err 5.3e-09, rows >1e-6: 0; f60: max err 4.8e-09, rows >1e-6: 0; f90: max err 4.8e-09, rows >1e-6: 0
+  [PASS] f30w_ret return identity on unflagged non-VIX-node rows: rows 2735, share within 1e-6 1.00000, max abs err 3.6e-08; VIX-node formula share 1.0
+  [PASS] f90w_ret return identity on unflagged non-VIX-node rows: rows 2979, share within 1e-6 1.00000, max abs err 4.7e-08; VIX-node formula share nan
+  [PASS] held-out lock: refuses without --unlock-heldout, and refuses results/D1 or missing --outdir: exit codes [2, 2, 2] (2 = refused); output dir unchanged: True
+  [PASS] D1 inputs truncated before computation: last input row used 2018-12-31; all returns/weights computed only on these rows
+  [PASS] input workbook unchanged by the run: sha256 after run 0dab75317bd5e8554a492f3171dd35bb98f1a6cf2c3cc428d7c2345a099f109e
+  [PASS] no row dated on or after the held-out start in any results/D1 CSV (all row-date columns): scanned 17 CSV files, 72798 row-date values; offending columns: []; cells with later contract-expiry identifiers only (e.g. Jan contract in a Dec basket): 2
+runtime_seconds: 3.1
+outputs: NOTES.md, annual_returns.csv, band_cap_diagnostics.csv, comparisons.csv, config.json, daily_returns_weights_design.csv, daily_returns_weights_validation.csv, data_treatment_log.csv, data_treatment_summary.csv, decisions_design.csv, decisions_validation.csv, hand_check_slice.csv, hand_check_window.csv, inputs_design.csv, inputs_validation.csv, metrics.csv, run_log.txt, turnover_costs.csv, unit_checks.csv, windows_warmup.csv

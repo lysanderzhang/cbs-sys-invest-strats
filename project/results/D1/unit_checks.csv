@@ -1,0 +1,23 @@
+check,passed,detail
+lookahead: perturb rows > 2007-07-12 (row 131),True,decisions/estimates on rows <= t identical for all P x data variants: True; later weights changed (perturbation effective): True
+lookahead: perturb rows > 2007-07-24 (row 139),True,decisions/estimates on rows <= t identical for all P x data variants: True; later weights changed (perturbation effective): True
+lookahead: perturb rows > 2007-07-25 (row 140),True,decisions/estimates on rows <= t identical for all P x data variants: True; later weights changed (perturbation effective): True
+lookahead: perturb rows > 2016-12-30 (row 2517),True,decisions/estimates on rows <= t identical for all P x data variants: True; later weights changed (perturbation effective): True
+lookahead: perturb rows > 2018-11-02 (row 2981),True,decisions/estimates on rows <= t identical for all P x data variants: True; later weights changed (perturbation effective): True
+lookahead positive control: perturb row 2007-07-12 only,True,W[t] changes where not band-held/gated: True; W[<t] unchanged: True
+"caps: |w_f30| <= 0.25 and gross <= 2 (held and target, all P x data)",True,"max |w_f30| 0.2500000000; max gross 2.0000000000; decision-days f30-cap binding 13078, gross-cap binding 124 (summed over 6 runs)"
+"hedge identity: target w_spy = beta*w_f30 (= -beta x unit weight), w_f90 = -h*w_f30",True,max abs deviation 0.00e+00
+"P1 gate (recon): weights exactly 0 on every row after f60<f30, nonzero otherwise",True,"closed decision days 541, all W==0: True; held over t+1 ==0: True; open days 2354, all w_f30!=0: True"
+P1 gate transitions bypass band (recon),True,exits 68 all W=0: True; re-entries 67 all W==full target: True; re-entries where the pre-exit weight was within the 10% band (band would have held): 58
+"P1 gate (pub): weights exactly 0 on every row after f60<f30, nonzero otherwise",True,"closed decision days 541, all W==0: True; held over t+1 ==0: True; open days 2354, all w_f30!=0: True"
+P1 gate transitions bypass band (pub),True,exits 68 all W=0: True; re-entries 67 all W==full target: True; re-entries where the pre-exit weight was within the 10% band (band would have held): 58
+"band: held days keep all legs, |target-held| <= 10%|held|; resize days > 10% and W==target",True,"band_hold 16030, resize 118 decision-days over 6 runs; violations 0"
+"estimates: beta, h, sigma, k recomputed independently (np.polyfit/pandas) at slice rows",True,max relative deviation 1.67e-15 over 5 rows x 3 P x 2 data
+"P&L: portfolio return = W[t-lag] . R[t] recomputed via pandas shift (base lag 1, delay lag 2)",True,max abs diff 0.00e+00 across 9 series; dates 2007-01-03..2018-12-31
+f-point level identity (basket rule) on all rows of the D1 sample,True,"f30: max err 5.3e-09, rows >1e-6: 0; f60: max err 4.8e-09, rows >1e-6: 0; f90: max err 4.8e-09, rows >1e-6: 0"
+f30w_ret return identity on unflagged non-VIX-node rows,True,"rows 2735, share within 1e-6 1.00000, max abs err 3.6e-08; VIX-node formula share 1.0"
+f90w_ret return identity on unflagged non-VIX-node rows,True,"rows 2979, share within 1e-6 1.00000, max abs err 4.7e-08; VIX-node formula share nan"
+"held-out lock: refuses without --unlock-heldout, and refuses results/D1 or missing --outdir",True,"exit codes [2, 2, 2] (2 = refused); output dir unchanged: True"
+D1 inputs truncated before computation,True,last input row used 2018-12-31; all returns/weights computed only on these rows
+input workbook unchanged by the run,True,sha256 after run 0dab75317bd5e8554a492f3171dd35bb98f1a6cf2c3cc428d7c2345a099f109e
+no row dated on or after the held-out start in any results/D1 CSV (all row-date columns),True,"scanned 17 CSV files, 72798 row-date values; offending columns: []; cells with later contract-expiry identifiers only (e.g. Jan contract in a Dec basket): 2"

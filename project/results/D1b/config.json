@@ -1,0 +1,47 @@
+{
+  "config": {
+    "beta_window": 126,
+    "vol_window": 63,
+    "vol_target": 0.1,
+    "cap_f30": 0.25,
+    "cap_gross": 2.0,
+    "band": null,
+    "warmup_returns": 126,
+    "costs_bp": [
+      0.0,
+      5.0,
+      10.0
+    ],
+    "sample_turnover_ref": 66.8,
+    "tenors": {
+      "f30": 30,
+      "f60": 60,
+      "f90": 90
+    },
+    "f1_drop_tdte": 2,
+    "tol_zero": 0.0,
+    "rebalance": "weekly",
+    "expiry_skip_tdays": 3
+  },
+  "windows": {
+    "design": [
+      "2007-01-01",
+      "2016-12-31"
+    ],
+    "validation": [
+      "2017-01-01",
+      "2018-12-31"
+    ],
+    "design_common_S1": [
+      "2008-01-04",
+      "2016-12-31"
+    ]
+  },
+  "data_end": "2018-12-31",
+  "input": "project/project.data.xlsx",
+  "sheet": "project.data",
+  "input_sha256": "0dab75317bd5e8554a492f3171dd35bb98f1a6cf2c3cc428d7c2345a099f109e",
+  "command": "$HOME/.venvs/sys-inv/bin/python project/src/strategy/run_d1b.py",
+  "amendment": "SPEC.md Amendment D1b (2026-12-13)",
+  "turnover_basis": "synthetic-leg turnover proxy (excludes basket rolls)"
+}

@@ -1,0 +1,1469 @@
+token,shown,raw,source,selector,used_in
+BetaWin,126,126,results/D2/config.json,config.beta_window,report+pitch
+VolWin,63,63,results/D2/config.json,config.vol_window,report+pitch
+VolTarget,0.10,0.1,results/D2/config.json,config.vol_target,report
+CapFthirty,0.25,0.25,results/D2/config.json,config.cap_f30,report
+CapGross,2,2.0,results/D2/config.json,config.cap_gross,report+pitch
+WarmUp,126,126,results/D2/config.json,config.warmup_returns,report+pitch
+ExpirySkip,3,3,results/D2/config.json,config.expiry_skip_tdays,report+pitch
+BootBlock,21,21.0,results/D2/config.json,bootstrap.mean_block,report+pitch
+BootN,"10{,}000",10000,results/D2/config.json,bootstrap.n_resamples,report+pitch
+BootSeed,20261213,20261213,results/D2/config.json,bootstrap.seed,report
+BootCI,95,0.95,results/D2/config.json,bootstrap.ci,report
+SampleRef,66.8,66.8,results/D2/config.json,config.sample_turnover_ref,
+TenorA,30,30,results/D2/config.json,config.tenors.f30,
+TenorB,90,90,results/D2/config.json,config.tenors.f90,
+AoneHi,6.0,6.0,results/D2/config.json,pdv_config.a1_bounds[1],report
+AoneLo,0.5,0.5,results/D2/config.json,pdv_config.a1_bounds[0],report
+AtwoHi,6.0,6.0,results/D2/config.json,pdv_config.a2_bounds[1],report
+InputSha,0dab7531\ldots{},0dab7531\ldots{},results/D2/run_log.txt,line input_sha256 (first 8 hex),report
+HoPzeroRet,0.01771,0.01770808,results/D2/metrics.csv,series=P0 base; window=heldout; col=ann_return_arith,
+HoPzeroGeo,0.01207,0.01206781,results/D2/metrics.csv,series=P0 base; window=heldout; col=ann_return_geom,
+HoPzeroVol,0.10661,0.10660899,results/D2/metrics.csv,series=P0 base; window=heldout; col=ann_vol,
+HoPzeroSh,0.16610,0.16610309,results/D2/metrics.csv,series=P0 base; window=heldout; col=sharpe_rf0,report
+HoPzeroMdd,$-$0.23444,-0.23444263,results/D2/metrics.csv,series=P0 base; window=heldout; col=max_drawdown,
+HoPzeroInv,1.00000,1.0,results/D2/metrics.csv,series=P0 base; window=heldout; col=share_days_invested,
+HoPzeroTurnD,4.96100,4.96099551,results/D2/metrics.csv,series=P0 base; window=heldout; col=turnover_proxy_drift_adj_annual,report
+HoPzeroTurnT,1.60191,1.60191208,results/D2/metrics.csv,series=P0 base; window=heldout; col=turnover_proxy_target_annual,
+HoPzeroSkew,$-$1.27591,-1.27590755,results/D2/metrics.csv,series=P0 base; window=heldout; col=skew,
+HoPzeroKurt,10.27534,10.27534224,results/D2/metrics.csv,series=P0 base; window=heldout; col=excess_kurt,
+HoPzeroBest,0.04388,0.04387572,results/D2/metrics.csv,series=P0 base; window=heldout; col=best_day,
+HoPzeroWorst,$-$0.04921,-0.04921248,results/D2/metrics.csv,series=P0 base; window=heldout; col=worst_day,
+HoPzeroBeta,$-$0.10447,-0.10446948,results/D2/metrics.csv,series=P0 base; window=heldout; col=beta_spy,
+HoPzeroCorr,$-$0.19994,-0.19994378,results/D2/metrics.csv,series=P0 base; window=heldout; col=corr_spy,
+HoPzeroNav,1.06703,1.06703185,results/D2/metrics.csv,series=P0 base; window=heldout; col=terminal_nav,
+HoPoneRet,0.00172,0.00171562,results/D2/metrics.csv,series=P1 base; window=heldout; col=ann_return_arith,
+HoPoneGeo,$-$0.00198,-0.00197517,results/D2/metrics.csv,series=P1 base; window=heldout; col=ann_return_geom,
+HoPoneVol,0.08577,0.08577386,results/D2/metrics.csv,series=P1 base; window=heldout; col=ann_vol,
+HoPoneSh,0.02000,0.02000166,results/D2/metrics.csv,series=P1 base; window=heldout; col=sharpe_rf0,report
+HoPoneMdd,$-$0.19984,-0.19983589,results/D2/metrics.csv,series=P1 base; window=heldout; col=max_drawdown,
+HoPoneInv,0.84960,0.84959648,results/D2/metrics.csv,series=P1 base; window=heldout; col=share_days_invested,
+HoPoneTurnD,18.83091,18.83091486,results/D2/metrics.csv,series=P1 base; window=heldout; col=turnover_proxy_drift_adj_annual,report
+HoPoneTurnT,16.37832,16.37832175,results/D2/metrics.csv,series=P1 base; window=heldout; col=turnover_proxy_target_annual,
+HoPoneSkew,$-$1.23543,-1.23543494,results/D2/metrics.csv,series=P1 base; window=heldout; col=skew,
+HoPoneKurt,7.42452,7.42451585,results/D2/metrics.csv,series=P1 base; window=heldout; col=excess_kurt,
+HoPoneBest,0.01848,0.01848469,results/D2/metrics.csv,series=P1 base; window=heldout; col=best_day,
+HoPoneWorst,$-$0.04717,-0.04716583,results/D2/metrics.csv,series=P1 base; window=heldout; col=worst_day,
+HoPoneBeta,0.01491,0.01490599,results/D2/metrics.csv,series=P1 base; window=heldout; col=beta_spy,
+HoPoneCorr,0.03546,0.03545831,results/D2/metrics.csv,series=P1 base; window=heldout; col=corr_spy,
+HoPoneNav,0.98936,0.98936327,results/D2/metrics.csv,series=P1 base; window=heldout; col=terminal_nav,
+HoPoneDRet,0.02710,0.02709868,results/D2/metrics.csv,series=P1 delay1; window=heldout; col=ann_return_arith,
+HoPoneDGeo,0.02371,0.02371331,results/D2/metrics.csv,series=P1 delay1; window=heldout; col=ann_return_geom,
+HoPoneDVol,0.08543,0.08543094,results/D2/metrics.csv,series=P1 delay1; window=heldout; col=ann_vol,
+HoPoneDSh,0.31720,0.31719978,results/D2/metrics.csv,series=P1 delay1; window=heldout; col=sharpe_rf0,report
+HoPoneDMdd,$-$0.17227,-0.17226797,results/D2/metrics.csv,series=P1 delay1; window=heldout; col=max_drawdown,
+HoPoneDInv,0.84886,0.8488628,results/D2/metrics.csv,series=P1 delay1; window=heldout; col=share_days_invested,
+HoPoneDTurnD,18.77512,18.77511624,results/D2/metrics.csv,series=P1 delay1; window=heldout; col=turnover_proxy_drift_adj_annual,
+HoPoneDTurnT,16.37832,16.37832175,results/D2/metrics.csv,series=P1 delay1; window=heldout; col=turnover_proxy_target_annual,
+HoPoneDSkew,$-$1.10039,-1.10038679,results/D2/metrics.csv,series=P1 delay1; window=heldout; col=skew,
+HoPoneDKurt,7.60306,7.60305536,results/D2/metrics.csv,series=P1 delay1; window=heldout; col=excess_kurt,
+HoPoneDBest,0.02449,0.02449009,results/D2/metrics.csv,series=P1 delay1; window=heldout; col=best_day,
+HoPoneDWorst,$-$0.04717,-0.04716583,results/D2/metrics.csv,series=P1 delay1; window=heldout; col=worst_day,
+HoPoneDBeta,0.01433,0.01433307,results/D2/metrics.csv,series=P1 delay1; window=heldout; col=beta_spy,
+HoPoneDCorr,0.03423,0.03423232,results/D2/metrics.csv,series=P1 delay1; window=heldout; col=corr_spy,
+HoPoneDNav,1.13515,1.13514658,results/D2/metrics.csv,series=P1 delay1; window=heldout; col=terminal_nav,
+HoPtwoRet,0.08756,0.08756003,results/D2/metrics.csv,series=P2 base; window=heldout; col=ann_return_arith,report
+HoPtwoGeo,0.08955,0.08954558,results/D2/metrics.csv,series=P2 base; window=heldout; col=ann_return_geom,report
+HoPtwoVol,0.06004,0.06004432,results/D2/metrics.csv,series=P2 base; window=heldout; col=ann_vol,report
+HoPtwoSh,1.45826,1.4582567,results/D2/metrics.csv,series=P2 base; window=heldout; col=sharpe_rf0,
+HoPtwoMdd,$-$0.03683,-0.0368291,results/D2/metrics.csv,series=P2 base; window=heldout; col=max_drawdown,
+HoPtwoInv,1.00000,1.0,results/D2/metrics.csv,series=P2 base; window=heldout; col=share_days_invested,
+HoPtwoTurnD,4.36202,4.36202394,results/D2/metrics.csv,series=P2 base; window=heldout; col=turnover_proxy_drift_adj_annual,report
+HoPtwoTurnT,0.44079,0.44079316,results/D2/metrics.csv,series=P2 base; window=heldout; col=turnover_proxy_target_annual,
+HoPtwoSkew,3.72508,3.72508028,results/D2/metrics.csv,series=P2 base; window=heldout; col=skew,report
+HoPtwoKurt,70.84376,70.8437578,results/D2/metrics.csv,series=P2 base; window=heldout; col=excess_kurt,report
+HoPtwoBest,0.06371,0.06370732,results/D2/metrics.csv,series=P2 base; window=heldout; col=best_day,report
+HoPtwoWorst,$-$0.02668,-0.02667672,results/D2/metrics.csv,series=P2 base; window=heldout; col=worst_day,report
+HoPtwoBeta,$-$0.04963,-0.04963383,results/D2/metrics.csv,series=P2 base; window=heldout; col=beta_spy,report
+HoPtwoCorr,$-$0.16866,-0.16866236,results/D2/metrics.csv,series=P2 base; window=heldout; col=corr_spy,report
+HoPtwoNav,1.59019,1.59019479,results/D2/metrics.csv,series=P2 base; window=heldout; col=terminal_nav,
+HoPtwoPeak,2020-03-20,2020-03-20,results/D2/metrics.csv,series=P2 base; window=heldout; col=mdd_peak,
+HoPtwoTrough,2020-03-24,2020-03-24,results/D2/metrics.csv,series=P2 base; window=heldout; col=mdd_trough,
+HoPtwoRecov,2020-05-11,2020-05-11,results/D2/metrics.csv,series=P2 base; window=heldout; col=mdd_recovery,
+HoPtwoDRet,0.08356,0.08356354,results/D2/metrics.csv,series=P2 delay1; window=heldout; col=ann_return_arith,
+HoPtwoDGeo,0.08509,0.08508808,results/D2/metrics.csv,series=P2 delay1; window=heldout; col=ann_return_geom,
+HoPtwoDVol,0.06172,0.06172282,results/D2/metrics.csv,series=P2 delay1; window=heldout; col=ann_vol,
+HoPtwoDSh,1.35385,1.35385159,results/D2/metrics.csv,series=P2 delay1; window=heldout; col=sharpe_rf0,report
+HoPtwoDMdd,$-$0.05951,-0.05951076,results/D2/metrics.csv,series=P2 delay1; window=heldout; col=max_drawdown,
+HoPtwoDInv,1.00000,1.0,results/D2/metrics.csv,series=P2 delay1; window=heldout; col=share_days_invested,
+HoPtwoDTurnD,4.35616,4.35615579,results/D2/metrics.csv,series=P2 delay1; window=heldout; col=turnover_proxy_drift_adj_annual,
+HoPtwoDTurnT,0.44418,0.4441823,results/D2/metrics.csv,series=P2 delay1; window=heldout; col=turnover_proxy_target_annual,
+HoPtwoDSkew,2.97494,2.97493512,results/D2/metrics.csv,series=P2 delay1; window=heldout; col=skew,
+HoPtwoDKurt,67.52249,67.52248629,results/D2/metrics.csv,series=P2 delay1; window=heldout; col=excess_kurt,
+HoPtwoDBest,0.06371,0.06370732,results/D2/metrics.csv,series=P2 delay1; window=heldout; col=best_day,
+HoPtwoDWorst,$-$0.03373,-0.03373395,results/D2/metrics.csv,series=P2 delay1; window=heldout; col=worst_day,
+HoPtwoDBeta,$-$0.04750,-0.04750212,results/D2/metrics.csv,series=P2 delay1; window=heldout; col=beta_spy,
+HoPtwoDCorr,$-$0.15703,-0.15702889,results/D2/metrics.csv,series=P2 delay1; window=heldout; col=corr_spy,
+HoPtwoDNav,1.55532,1.55532291,results/D2/metrics.csv,series=P2 delay1; window=heldout; col=terminal_nav,
+HoPtwoDPeak,2020-03-20,2020-03-20,results/D2/metrics.csv,series=P2 delay1; window=heldout; col=mdd_peak,
+HoPtwoDTrough,2020-03-24,2020-03-24,results/D2/metrics.csv,series=P2 delay1; window=heldout; col=mdd_trough,
+HoPtwoDRecov,2020-07-29,2020-07-29,results/D2/metrics.csv,series=P2 delay1; window=heldout; col=mdd_recovery,
+HoSpyRet,0.17470,0.17469955,results/D2/metrics.csv,series=SPY buy-and-hold; window=heldout; col=ann_return_arith,report
+HoSpyGeo,0.16619,0.16618893,results/D2/metrics.csv,series=SPY buy-and-hold; window=heldout; col=ann_return_geom,
+HoSpyVol,0.20404,0.20403858,results/D2/metrics.csv,series=SPY buy-and-hold; window=heldout; col=ann_vol,report
+HoSpySh,0.85621,0.85620846,results/D2/metrics.csv,series=SPY buy-and-hold; window=heldout; col=sharpe_rf0,
+HoSpyMdd,$-$0.33717,-0.33717244,results/D2/metrics.csv,series=SPY buy-and-hold; window=heldout; col=max_drawdown,
+HoSpyInv,1.00000,1.0,results/D2/metrics.csv,series=SPY buy-and-hold; window=heldout; col=share_days_invested,
+HoSpySkew,$-$0.56123,-0.56123372,results/D2/metrics.csv,series=SPY buy-and-hold; window=heldout; col=skew,
+HoSpyKurt,12.06681,12.06681301,results/D2/metrics.csv,series=SPY buy-and-hold; window=heldout; col=excess_kurt,
+HoSpyBest,0.09060,0.09060305,results/D2/metrics.csv,series=SPY buy-and-hold; window=heldout; col=best_day,
+HoSpyWorst,$-$0.10942,-0.10942372,results/D2/metrics.csv,series=SPY buy-and-hold; window=heldout; col=worst_day,
+HoSpyBeta,1.00000,1.0,results/D2/metrics.csv,series=SPY buy-and-hold; window=heldout; col=beta_spy,
+HoSpyCorr,1.00000,1.0,results/D2/metrics.csv,series=SPY buy-and-hold; window=heldout; col=corr_spy,
+HoSpyNav,2.29686,2.29686271,results/D2/metrics.csv,series=SPY buy-and-hold; window=heldout; col=terminal_nav,
+HoSoneRet,0.05832,0.05831646,results/D2/metrics.csv,series=S1 sample (flat days = 0); window=heldout; col=ann_return_arith,report
+HoSoneGeo,0.05489,0.05489369,results/D2/metrics.csv,series=S1 sample (flat days = 0); window=heldout; col=ann_return_geom,
+HoSoneVol,0.10046,0.10045997,results/D2/metrics.csv,series=S1 sample (flat days = 0); window=heldout; col=ann_vol,
+HoSoneSh,0.58049,0.58049445,results/D2/metrics.csv,series=S1 sample (flat days = 0); window=heldout; col=sharpe_rf0,report
+HoSoneMdd,$-$0.14940,-0.14939505,results/D2/metrics.csv,series=S1 sample (flat days = 0); window=heldout; col=max_drawdown,
+HoSoneInv,0.65444,0.65443874,results/D2/metrics.csv,series=S1 sample (flat days = 0); window=heldout; col=share_days_invested,report
+HoSoneTurnD,55.72176,55.72176189,results/D2/metrics.csv,series=S1 sample (flat days = 0); window=heldout; col=turnover_proxy_drift_adj_annual,report
+HoSoneTurnT,55.53828,55.5382811,results/D2/metrics.csv,series=S1 sample (flat days = 0); window=heldout; col=turnover_proxy_target_annual,
+HoSoneSkew,8.84850,8.84850272,results/D2/metrics.csv,series=S1 sample (flat days = 0); window=heldout; col=skew,
+HoSoneKurt,188.78686,188.78685591,results/D2/metrics.csv,series=S1 sample (flat days = 0); window=heldout; col=excess_kurt,
+HoSoneBest,0.13914,0.13913873,results/D2/metrics.csv,series=S1 sample (flat days = 0); window=heldout; col=best_day,
+HoSoneWorst,$-$0.04534,-0.04534007,results/D2/metrics.csv,series=S1 sample (flat days = 0); window=heldout; col=worst_day,
+HoSoneBeta,0.02582,0.02582414,results/D2/metrics.csv,series=S1 sample (flat days = 0); window=heldout; col=beta_spy,
+HoSoneCorr,0.05245,0.05244996,results/D2/metrics.csv,series=S1 sample (flat days = 0); window=heldout; col=corr_spy,
+HoSoneNav,1.33515,1.33514846,results/D2/metrics.csv,series=S1 sample (flat days = 0); window=heldout; col=terminal_nav,
+HoPtwoFiveRet,0.08538,0.08537902,results/D2/metrics.csv,series=P2 base net 5bp (turnover proxy); window=heldout; col=ann_return_arith,
+HoPtwoFiveGeo,0.08717,0.08717271,results/D2/metrics.csv,series=P2 base net 5bp (turnover proxy); window=heldout; col=ann_return_geom,
+HoPtwoFiveVol,0.06004,0.06004258,results/D2/metrics.csv,series=P2 base net 5bp (turnover proxy); window=heldout; col=ann_vol,
+HoPtwoFiveSh,1.42197,1.42197464,results/D2/metrics.csv,series=P2 base net 5bp (turnover proxy); window=heldout; col=sharpe_rf0,
+HoPtwoFiveMdd,$-$0.03696,-0.03695715,results/D2/metrics.csv,series=P2 base net 5bp (turnover proxy); window=heldout; col=max_drawdown,
+HoPtwoFiveInv,1.00000,1.0,results/D2/metrics.csv,series=P2 base net 5bp (turnover proxy); window=heldout; col=share_days_invested,
+HoPtwoFiveTurnD,4.36202,4.36202394,results/D2/metrics.csv,series=P2 base net 5bp (turnover proxy); window=heldout; col=turnover_proxy_drift_adj_annual,
+HoPtwoFiveTurnT,0.44079,0.44079316,results/D2/metrics.csv,series=P2 base net 5bp (turnover proxy); window=heldout; col=turnover_proxy_target_annual,
+HoPtwoFiveSkew,3.71855,3.71854671,results/D2/metrics.csv,series=P2 base net 5bp (turnover proxy); window=heldout; col=skew,
+HoPtwoFiveKurt,70.82555,70.82555279,results/D2/metrics.csv,series=P2 base net 5bp (turnover proxy); window=heldout; col=excess_kurt,
+HoPtwoFiveBest,0.06369,0.06369313,results/D2/metrics.csv,series=P2 base net 5bp (turnover proxy); window=heldout; col=best_day,
+HoPtwoFiveWorst,$-$0.02672,-0.02672286,results/D2/metrics.csv,series=P2 base net 5bp (turnover proxy); window=heldout; col=worst_day,
+HoPtwoFiveBeta,$-$0.04967,-0.04966816,results/D2/metrics.csv,series=P2 base net 5bp (turnover proxy); window=heldout; col=beta_spy,
+HoPtwoFiveCorr,$-$0.16878,-0.16878392,results/D2/metrics.csv,series=P2 base net 5bp (turnover proxy); window=heldout; col=corr_spy,
+HoPtwoFiveNav,1.57155,1.57155298,results/D2/metrics.csv,series=P2 base net 5bp (turnover proxy); window=heldout; col=terminal_nav,
+HoPtwoTenRet,0.08320,0.08319801,results/D2/metrics.csv,series=P2 base net 10bp (turnover proxy); window=heldout; col=ann_return_arith,
+HoPtwoTenGeo,0.08480,0.08480498,results/D2/metrics.csv,series=P2 base net 10bp (turnover proxy); window=heldout; col=ann_return_geom,
+HoPtwoTenVol,0.06004,0.06004115,results/D2/metrics.csv,series=P2 base net 10bp (turnover proxy); window=heldout; col=ann_vol,
+HoPtwoTenSh,1.38568,1.38568302,results/D2/metrics.csv,series=P2 base net 10bp (turnover proxy); window=heldout; col=sharpe_rf0,
+HoPtwoTenMdd,$-$0.03709,-0.03708519,results/D2/metrics.csv,series=P2 base net 10bp (turnover proxy); window=heldout; col=max_drawdown,
+HoPtwoTenInv,1.00000,1.0,results/D2/metrics.csv,series=P2 base net 10bp (turnover proxy); window=heldout; col=share_days_invested,
+HoPtwoTenTurnD,4.36202,4.36202394,results/D2/metrics.csv,series=P2 base net 10bp (turnover proxy); window=heldout; col=turnover_proxy_drift_adj_annual,
+HoPtwoTenTurnT,0.44079,0.44079316,results/D2/metrics.csv,series=P2 base net 10bp (turnover proxy); window=heldout; col=turnover_proxy_target_annual,
+HoPtwoTenSkew,3.71196,3.7119571,results/D2/metrics.csv,series=P2 base net 10bp (turnover proxy); window=heldout; col=skew,
+HoPtwoTenKurt,70.80611,70.80610584,results/D2/metrics.csv,series=P2 base net 10bp (turnover proxy); window=heldout; col=excess_kurt,
+HoPtwoTenBest,0.06368,0.06367894,results/D2/metrics.csv,series=P2 base net 10bp (turnover proxy); window=heldout; col=best_day,
+HoPtwoTenWorst,$-$0.02677,-0.026769,results/D2/metrics.csv,series=P2 base net 10bp (turnover proxy); window=heldout; col=worst_day,
+HoPtwoTenBeta,$-$0.04970,-0.04970249,results/D2/metrics.csv,series=P2 base net 10bp (turnover proxy); window=heldout; col=beta_spy,
+HoPtwoTenCorr,$-$0.16890,-0.16890458,results/D2/metrics.csv,series=P2 base net 10bp (turnover proxy); window=heldout; col=corr_spy,
+HoPtwoTenNav,1.55313,1.55312939,results/D2/metrics.csv,series=P2 base net 10bp (turnover proxy); window=heldout; col=terminal_nav,
+HoPtwoDFiveRet,0.08139,0.08138546,results/D2/metrics.csv,series=P2 delay1 net 5bp (turnover proxy); window=heldout; col=ann_return_arith,
+HoPtwoDFiveGeo,0.08273,0.08272838,results/D2/metrics.csv,series=P2 delay1 net 5bp (turnover proxy); window=heldout; col=ann_return_geom,
+HoPtwoDFiveVol,0.06172,0.06171632,results/D2/metrics.csv,series=P2 delay1 net 5bp (turnover proxy); window=heldout; col=ann_vol,
+HoPtwoDFiveSh,1.31870,1.31870231,results/D2/metrics.csv,series=P2 delay1 net 5bp (turnover proxy); window=heldout; col=sharpe_rf0,
+HoPtwoDFiveMdd,$-$0.05958,-0.05957592,results/D2/metrics.csv,series=P2 delay1 net 5bp (turnover proxy); window=heldout; col=max_drawdown,
+HoPtwoDFiveInv,1.00000,1.0,results/D2/metrics.csv,series=P2 delay1 net 5bp (turnover proxy); window=heldout; col=share_days_invested,
+HoPtwoDFiveTurnD,4.35616,4.35615579,results/D2/metrics.csv,series=P2 delay1 net 5bp (turnover proxy); window=heldout; col=turnover_proxy_drift_adj_annual,
+HoPtwoDFiveTurnT,0.44418,0.4441823,results/D2/metrics.csv,series=P2 delay1 net 5bp (turnover proxy); window=heldout; col=turnover_proxy_target_annual,
+HoPtwoDFiveSkew,2.96961,2.96961244,results/D2/metrics.csv,series=P2 delay1 net 5bp (turnover proxy); window=heldout; col=skew,
+HoPtwoDFiveKurt,67.53106,67.5310641,results/D2/metrics.csv,series=P2 delay1 net 5bp (turnover proxy); window=heldout; col=excess_kurt,
+HoPtwoDFiveBest,0.06369,0.06369313,results/D2/metrics.csv,series=P2 delay1 net 5bp (turnover proxy); window=heldout; col=best_day,
+HoPtwoDFiveWorst,$-$0.03375,-0.03375054,results/D2/metrics.csv,series=P2 delay1 net 5bp (turnover proxy); window=heldout; col=worst_day,
+HoPtwoDFiveBeta,$-$0.04754,-0.04753708,results/D2/metrics.csv,series=P2 delay1 net 5bp (turnover proxy); window=heldout; col=beta_spy,
+HoPtwoDFiveCorr,$-$0.15716,-0.15716099,results/D2/metrics.csv,series=P2 delay1 net 5bp (turnover proxy); window=heldout; col=corr_spy,
+HoPtwoDFiveNav,1.53712,1.53711645,results/D2/metrics.csv,series=P2 delay1 net 5bp (turnover proxy); window=heldout; col=terminal_nav,
+HoPtwoDTenRet,0.07921,0.07920738,results/D2/metrics.csv,series=P2 delay1 net 10bp (turnover proxy); window=heldout; col=ann_return_arith,
+HoPtwoDTenGeo,0.08037,0.08037377,results/D2/metrics.csv,series=P2 delay1 net 10bp (turnover proxy); window=heldout; col=ann_return_geom,
+HoPtwoDTenVol,0.06171,0.06171014,results/D2/metrics.csv,series=P2 delay1 net 10bp (turnover proxy); window=heldout; col=ann_vol,
+HoPtwoDTenSh,1.28354,1.28353926,results/D2/metrics.csv,series=P2 delay1 net 10bp (turnover proxy); window=heldout; col=sharpe_rf0,
+HoPtwoDTenMdd,$-$0.05964,-0.05964108,results/D2/metrics.csv,series=P2 delay1 net 10bp (turnover proxy); window=heldout; col=max_drawdown,
+HoPtwoDTenInv,1.00000,1.0,results/D2/metrics.csv,series=P2 delay1 net 10bp (turnover proxy); window=heldout; col=share_days_invested,
+HoPtwoDTenTurnD,4.35616,4.35615579,results/D2/metrics.csv,series=P2 delay1 net 10bp (turnover proxy); window=heldout; col=turnover_proxy_drift_adj_annual,
+HoPtwoDTenTurnT,0.44418,0.4441823,results/D2/metrics.csv,series=P2 delay1 net 10bp (turnover proxy); window=heldout; col=turnover_proxy_target_annual,
+HoPtwoDTenSkew,2.96425,2.96425121,results/D2/metrics.csv,series=P2 delay1 net 10bp (turnover proxy); window=heldout; col=skew,
+HoPtwoDTenKurt,67.53853,67.53853368,results/D2/metrics.csv,series=P2 delay1 net 10bp (turnover proxy); window=heldout; col=excess_kurt,
+HoPtwoDTenBest,0.06368,0.06367894,results/D2/metrics.csv,series=P2 delay1 net 10bp (turnover proxy); window=heldout; col=best_day,
+HoPtwoDTenWorst,$-$0.03377,-0.03376713,results/D2/metrics.csv,series=P2 delay1 net 10bp (turnover proxy); window=heldout; col=worst_day,
+HoPtwoDTenBeta,$-$0.04757,-0.04757204,results/D2/metrics.csv,series=P2 delay1 net 10bp (turnover proxy); window=heldout; col=beta_spy,
+HoPtwoDTenCorr,$-$0.15729,-0.15729233,results/D2/metrics.csv,series=P2 delay1 net 10bp (turnover proxy); window=heldout; col=corr_spy,
+HoPtwoDTenNav,1.51912,1.5191228,results/D2/metrics.csv,series=P2 delay1 net 10bp (turnover proxy); window=heldout; col=terminal_nav,
+HoPfourRet,0.00813,0.00813221,results/D2/metrics.csv,series=P4 base; window=heldout; col=ann_return_arith,
+HoPfourGeo,0.00355,0.00354551,results/D2/metrics.csv,series=P4 base; window=heldout; col=ann_return_geom,
+HoPfourVol,0.09560,0.09559811,results/D2/metrics.csv,series=P4 base; window=heldout; col=ann_vol,
+HoPfourSh,0.08507,0.08506662,results/D2/metrics.csv,series=P4 base; window=heldout; col=sharpe_rf0,
+HoPfourMdd,$-$0.20358,-0.20358372,results/D2/metrics.csv,series=P4 base; window=heldout; col=max_drawdown,
+HoPfourInv,0.94204,0.94203962,results/D2/metrics.csv,series=P4 base; window=heldout; col=share_days_invested,
+HoPfourTurnD,11.55946,11.55946293,results/D2/metrics.csv,series=P4 base; window=heldout; col=turnover_proxy_drift_adj_annual,
+HoPfourTurnT,8.66238,8.66238303,results/D2/metrics.csv,series=P4 base; window=heldout; col=turnover_proxy_target_annual,
+HoPfourSkew,$-$1.42189,-1.42188806,results/D2/metrics.csv,series=P4 base; window=heldout; col=skew,
+HoPfourKurt,8.31343,8.31342804,results/D2/metrics.csv,series=P4 base; window=heldout; col=excess_kurt,
+HoPfourBest,0.01848,0.01848469,results/D2/metrics.csv,series=P4 base; window=heldout; col=best_day,
+HoPfourWorst,$-$0.04868,-0.04868026,results/D2/metrics.csv,series=P4 base; window=heldout; col=worst_day,
+HoPfourBeta,$-$0.01865,-0.01865485,results/D2/metrics.csv,series=P4 base; window=heldout; col=beta_spy,
+HoPfourCorr,$-$0.03982,-0.03981573,results/D2/metrics.csv,series=P4 base; window=heldout; col=corr_spy,
+HoPfourNav,1.01933,1.01932719,results/D2/metrics.csv,series=P4 base; window=heldout; col=terminal_nav,
+HoPzmRet,0.01425,0.0142473,results/D2/metrics.csv,series=P0 base matched-vol to P1 base (ex-post diagnostic); window=heldout; col=ann_return_arith,
+HoPzmGeo,0.01061,0.01060974,results/D2/metrics.csv,series=P0 base matched-vol to P1 base (ex-post diagnostic); window=heldout; col=ann_return_geom,
+HoPzmVol,0.08577,0.08577386,results/D2/metrics.csv,series=P0 base matched-vol to P1 base (ex-post diagnostic); window=heldout; col=ann_vol,
+HoPzmSh,0.16610,0.16610309,results/D2/metrics.csv,series=P0 base matched-vol to P1 base (ex-post diagnostic); window=heldout; col=sharpe_rf0,
+HoPzmMdd,$-$0.19105,-0.19104939,results/D2/metrics.csv,series=P0 base matched-vol to P1 base (ex-post diagnostic); window=heldout; col=max_drawdown,
+HoPzmInv,1.00000,1.0,results/D2/metrics.csv,series=P0 base matched-vol to P1 base (ex-post diagnostic); window=heldout; col=share_days_invested,
+HoPzmTurnD,3.99144,3.99144324,results/D2/metrics.csv,series=P0 base matched-vol to P1 base (ex-post diagnostic); window=heldout; col=turnover_proxy_drift_adj_annual,
+HoPzmTurnT,1.28884,1.28884236,results/D2/metrics.csv,series=P0 base matched-vol to P1 base (ex-post diagnostic); window=heldout; col=turnover_proxy_target_annual,
+HoPzmSkew,$-$1.27591,-1.27590755,results/D2/metrics.csv,series=P0 base matched-vol to P1 base (ex-post diagnostic); window=heldout; col=skew,
+HoPzmKurt,10.27534,10.27534224,results/D2/metrics.csv,series=P0 base matched-vol to P1 base (ex-post diagnostic); window=heldout; col=excess_kurt,
+HoPzmBest,0.03530,0.03530086,results/D2/metrics.csv,series=P0 base matched-vol to P1 base (ex-post diagnostic); window=heldout; col=best_day,
+HoPzmWorst,$-$0.03959,-0.03959464,results/D2/metrics.csv,series=P0 base matched-vol to P1 base (ex-post diagnostic); window=heldout; col=worst_day,
+HoPzmBeta,$-$0.08405,-0.08405249,results/D2/metrics.csv,series=P0 base matched-vol to P1 base (ex-post diagnostic); window=heldout; col=beta_spy,
+HoPzmCorr,$-$0.19994,-0.19994378,results/D2/metrics.csv,series=P0 base matched-vol to P1 base (ex-post diagnostic); window=heldout; col=corr_spy,
+HoPzmNav,1.05874,1.0587436,results/D2/metrics.csv,series=P0 base matched-vol to P1 base (ex-post diagnostic); window=heldout; col=terminal_nav,
+HoStart,2019-01-02,2019-01-02,results/D2/metrics.csv,series=P2 base; col=start,report+pitch
+HoEnd,2024-05-31,2024-05-31,results/D2/metrics.csv,series=P2 base; col=end,report+pitch
+HoDays,"1{,}363",1363,results/D2/metrics.csv,series=P2 base; col=n_days,report+pitch
+HoYears,5.41,5.408730158730159,results/D2/metrics.csv,derived: n_days/252,
+HoTurnRatioPtwo,0.07828,0.07828223286641664,results/D2/metrics.csv,derived: P2 drift-adj turnover / S1 same-window drift-adj turnover,
+TcRatioPtwo,0.06530,0.06529976,results/D2/turnover_costs.csv,portfolio=P2; variant=base; col=ratio_turnover_proxy_drift_adj_to_sample_66.8x,
+HoMddTdays,2,2,results/D2/episode_feb_mar2020.csv,derived: row-position difference between P2 mdd_trough and mdd_peak dates in the episode file,
+VaPtwoRet,$-$0.09823,-0.09823412,results/D1b/metrics.csv,series=P2 base; window=validation; col=ann_return_arith,report
+VaPtwoSh,$-$1.70678,-1.70678104,results/D1b/metrics.csv,series=P2 base; window=validation; col=sharpe_rf0,report
+VaPtwoMdd,$-$0.19768,-0.19767669,results/D1b/metrics.csv,series=P2 base; window=validation; col=max_drawdown,report
+VaPtwoTurnD,4.25595,4.25595358,results/D1b/metrics.csv,series=P2 base; window=validation; col=turnover_proxy_drift_adj_annual,
+VaPtwoVol,0.05756,0.0575552,results/D1b/metrics.csv,series=P2 base; window=validation; col=ann_vol,
+VaPtwoDRet,$-$0.10138,-0.10137631,results/D1b/metrics.csv,series=P2 delay1; window=validation; col=ann_return_arith,
+VaPtwoDSh,$-$1.69482,-1.69482331,results/D1b/metrics.csv,series=P2 delay1; window=validation; col=sharpe_rf0,
+VaPtwoDMdd,$-$0.20410,-0.20409502,results/D1b/metrics.csv,series=P2 delay1; window=validation; col=max_drawdown,
+VaPtwoDTurnD,4.22704,4.22703877,results/D1b/metrics.csv,series=P2 delay1; window=validation; col=turnover_proxy_drift_adj_annual,
+VaPtwoDVol,0.05982,0.05981527,results/D1b/metrics.csv,series=P2 delay1; window=validation; col=ann_vol,
+VaPoneRet,$-$0.07025,-0.07024603,results/D1b/metrics.csv,series=P1 base; window=validation; col=ann_return_arith,report
+VaPoneSh,$-$0.90811,-0.90810654,results/D1b/metrics.csv,series=P1 base; window=validation; col=sharpe_rf0,report
+VaPoneMdd,$-$0.18708,-0.18708005,results/D1b/metrics.csv,series=P1 base; window=validation; col=max_drawdown,
+VaPoneTurnD,21.02550,21.02550449,results/D1b/metrics.csv,series=P1 base; window=validation; col=turnover_proxy_drift_adj_annual,
+VaPoneVol,0.07735,0.07735439,results/D1b/metrics.csv,series=P1 base; window=validation; col=ann_vol,
+VaPoneDRet,$-$0.16920,-0.16919534,results/D1b/metrics.csv,series=P1 delay1; window=validation; col=ann_return_arith,
+VaPoneDSh,$-$1.08656,-1.08655599,results/D1b/metrics.csv,series=P1 delay1; window=validation; col=sharpe_rf0,
+VaPoneDMdd,$-$0.34907,-0.34907032,results/D1b/metrics.csv,series=P1 delay1; window=validation; col=max_drawdown,
+VaPoneDTurnD,21.36773,21.36772697,results/D1b/metrics.csv,series=P1 delay1; window=validation; col=turnover_proxy_drift_adj_annual,
+VaPoneDVol,0.15572,0.15571709,results/D1b/metrics.csv,series=P1 delay1; window=validation; col=ann_vol,
+VaPzeroRet,$-$0.13727,-0.13727409,results/D1b/metrics.csv,series=P0 base; window=validation; col=ann_return_arith,
+VaPzeroSh,$-$0.82382,-0.82382151,results/D1b/metrics.csv,series=P0 base; window=validation; col=sharpe_rf0,
+VaPzeroMdd,$-$0.32153,-0.32152635,results/D1b/metrics.csv,series=P0 base; window=validation; col=max_drawdown,
+VaPzeroTurnD,6.88617,6.88616738,results/D1b/metrics.csv,series=P0 base; window=validation; col=turnover_proxy_drift_adj_annual,
+VaPzeroVol,0.16663,0.16663086,results/D1b/metrics.csv,series=P0 base; window=validation; col=ann_vol,
+VaSpyRet,0.08339,0.08339047,results/D1b/metrics.csv,series=SPY buy-and-hold; window=validation; col=ann_return_arith,report
+VaSpySh,0.64389,0.64388571,results/D1b/metrics.csv,series=SPY buy-and-hold; window=validation; col=sharpe_rf0,report
+VaSpyMdd,$-$0.19349,-0.19348898,results/D1b/metrics.csv,series=SPY buy-and-hold; window=validation; col=max_drawdown,
+VaSpyVol,0.12951,0.12951129,results/D1b/metrics.csv,series=SPY buy-and-hold; window=validation; col=ann_vol,
+VaSoneRet,0.14724,0.14723659,results/D1b/metrics.csv,series=S1 sample (flat days = 0); window=validation; col=ann_return_arith,report
+VaSoneSh,0.94166,0.94166407,results/D1b/metrics.csv,series=S1 sample (flat days = 0); window=validation; col=sharpe_rf0,report
+VaSoneMdd,$-$0.06975,-0.06975066,results/D1b/metrics.csv,series=S1 sample (flat days = 0); window=validation; col=max_drawdown,
+VaSoneTurnD,80.60299,80.60299007,results/D1b/metrics.csv,series=S1 sample (flat days = 0); window=validation; col=turnover_proxy_drift_adj_annual,
+VaSoneVol,0.15636,0.15635787,results/D1b/metrics.csv,series=S1 sample (flat days = 0); window=validation; col=ann_vol,
+DePtwoRet,0.03609,0.03609041,results/D1b/metrics.csv,series=P2 base; window=design; col=ann_return_arith (H-d rationale only),
+DePtwoSh,0.73213,0.73213029,results/D1b/metrics.csv,series=P2 base; window=design; col=sharpe_rf0 (H-d rationale only),
+DePtwoMdd,$-$0.18599,-0.1859865,results/D1b/metrics.csv,series=P2 base; window=design; col=max_drawdown (H-d rationale only),
+DePtwoTurnD,4.35316,4.35316107,results/D1b/metrics.csv,series=P2 base; window=design; col=turnover_proxy_drift_adj_annual (H-d rationale only),
+DePtwoVol,0.04930,0.04929507,results/D1b/metrics.csv,series=P2 base; window=design; col=ann_vol (H-d rationale only),
+DePtwoDRet,0.03561,0.03561414,results/D1b/metrics.csv,series=P2 delay1; window=design; col=ann_return_arith (H-d rationale only),
+DePtwoDSh,0.72294,0.72294144,results/D1b/metrics.csv,series=P2 delay1; window=design; col=sharpe_rf0 (H-d rationale only),
+DePtwoDMdd,$-$0.18699,-0.18699328,results/D1b/metrics.csv,series=P2 delay1; window=design; col=max_drawdown (H-d rationale only),
+DePtwoDTurnD,4.34899,4.34899031,results/D1b/metrics.csv,series=P2 delay1; window=design; col=turnover_proxy_drift_adj_annual (H-d rationale only),
+DePtwoDVol,0.04926,0.04926283,results/D1b/metrics.csv,series=P2 delay1; window=design; col=ann_vol (H-d rationale only),
+DePoneRet,0.04753,0.04752699,results/D1b/metrics.csv,series=P1 base; window=design; col=ann_return_arith (H-d rationale only),
+DePoneSh,0.61648,0.61647525,results/D1b/metrics.csv,series=P1 base; window=design; col=sharpe_rf0 (H-d rationale only),
+DePoneMdd,$-$0.28714,-0.28713849,results/D1b/metrics.csv,series=P1 base; window=design; col=max_drawdown (H-d rationale only),
+DePoneTurnD,15.40134,15.40133878,results/D1b/metrics.csv,series=P1 base; window=design; col=turnover_proxy_drift_adj_annual (H-d rationale only),
+DePoneVol,0.07709,0.07709472,results/D1b/metrics.csv,series=P1 base; window=design; col=ann_vol (H-d rationale only),
+DePoneDRet,0.04663,0.04663265,results/D1b/metrics.csv,series=P1 delay1; window=design; col=ann_return_arith (H-d rationale only),
+DePoneDSh,0.60108,0.60107773,results/D1b/metrics.csv,series=P1 delay1; window=design; col=sharpe_rf0 (H-d rationale only),
+DePoneDMdd,$-$0.26014,-0.26014211,results/D1b/metrics.csv,series=P1 delay1; window=design; col=max_drawdown (H-d rationale only),
+DePoneDTurnD,15.41451,15.4145116,results/D1b/metrics.csv,series=P1 delay1; window=design; col=turnover_proxy_drift_adj_annual (H-d rationale only),
+DePoneDVol,0.07758,0.07758173,results/D1b/metrics.csv,series=P1 delay1; window=design; col=ann_vol (H-d rationale only),
+VaStart,2017-01-03,2017-01-03,results/D1b/metrics.csv,series=P2 base; window=validation; col=start,
+VaEnd,2018-12-31,2018-12-31,results/D1b/metrics.csv,series=P2 base; window=validation; col=end,
+VaDays,503,503,results/D1b/metrics.csv,series=P2 base; window=validation; col=n_days,
+VaPtwoMddPeak,2017-01-17,2017-01-17,results/D1b/metrics.csv,series=P2 base; window=validation; col=mdd_peak,report
+VaPtwoMddTrough,2018-06-18,2018-06-18,results/D1b/metrics.csv,series=P2 base; window=validation; col=mdd_trough,report
+DePtwoSharpeDelta,$-$0.00919,-0.009188849999999915,results/D1b/metrics.csv,derived: design Sharpe P2 delay1 - P2 base,report
+DePoneSharpeDelta,$-$0.01540,-0.015397520000000053,results/D1b/metrics.csv,derived: design Sharpe P1 delay1 - P1 base,report
+VaPtwoSharpeDelta,0.01196,0.01195773,results/D1b/metrics.csv,derived: validation Sharpe P2 delay1 - P2 base,report
+VaPoneSharpeDelta,$-$0.17845,-0.1784494499999999,results/D1b/metrics.csv,derived: validation Sharpe P1 delay1 - P1 base,report
+HbOneD,$-$0.14610,-0.14610142,results/D2/comparisons.csv,id=H-b(1); comparison=P1 base vs P0 base matched-vol (x0.80456); col=diff_sharpe,report
+HbOneLo,$-$0.59496,-0.5949586,results/D2/comparisons.csv,id=H-b(1); comparison=P1 base vs P0 base matched-vol (x0.80456); col=sharpe_diff_ci_lo,report
+HbOneHi,0.31294,0.31293598,results/D2/comparisons.csv,id=H-b(1); comparison=P1 base vs P0 base matched-vol (x0.80456); col=sharpe_diff_ci_hi,report
+HbOneMddD,$-$0.00879,-0.0087865,results/D2/comparisons.csv,id=H-b(1); comparison=P1 base vs P0 base matched-vol (x0.80456); col=mdd_diff_point,report
+HbOneMddLo,$-$0.15278,-0.1527821,results/D2/comparisons.csv,id=H-b(1); comparison=P1 base vs P0 base matched-vol (x0.80456); col=mdd_diff_ci_lo,report
+HbOneMddHi,0.08218,0.08218353,results/D2/comparisons.csv,id=H-b(1); comparison=P1 base vs P0 base matched-vol (x0.80456); col=mdd_diff_ci_hi,report
+HbOnePosShare,0.25170,0.2517,results/D2/comparisons.csv,id=H-b(1); comparison=P1 base vs P0 base matched-vol (x0.80456); col=sharpe_diff_share_resamples_gt0,
+HbOneFactor,0.80456,0.80456,results/D2/comparisons.csv,id=H-b(1); comparison label factor,report
+HbOneArithA,0.00172,0.00171562,results/D2/comparisons.csv,id=H-b(1); col=a_ann_arith,report
+HbOneArithB,0.01425,0.0142473,results/D2/comparisons.csv,id=H-b(1); col=b_ann_arith,report
+HbOneShA,0.02000,0.02000166,results/D2/comparisons.csv,id=H-b(1); col=a_sharpe,report
+HbOneShB,0.16610,0.16610309,results/D2/comparisons.csv,id=H-b(1); col=b_sharpe,report
+HbOneVol,0.08577,0.08577386,results/D2/comparisons.csv,id=H-b(1); col=a_vol,report
+HbTwoD,1.43826,1.43825504,results/D2/comparisons.csv,id=H-b(2); comparison=P2 base vs P1 base; col=diff_sharpe,report
+HbTwoLo,0.33960,0.33959516,results/D2/comparisons.csv,id=H-b(2); comparison=P2 base vs P1 base; col=sharpe_diff_ci_lo,report
+HbTwoHi,2.43125,2.43124743,results/D2/comparisons.csv,id=H-b(2); comparison=P2 base vs P1 base; col=sharpe_diff_ci_hi,report
+HbTwoMddD,0.16301,0.1630068,results/D2/comparisons.csv,id=H-b(2); comparison=P2 base vs P1 base; col=mdd_diff_point,report
+HbTwoMddLo,0.03947,0.0394725,results/D2/comparisons.csv,id=H-b(2); comparison=P2 base vs P1 base; col=mdd_diff_ci_lo,report
+HbTwoMddHi,0.31835,0.3183458,results/D2/comparisons.csv,id=H-b(2); comparison=P2 base vs P1 base; col=mdd_diff_ci_hi,report
+HbTwoPosShare,0.99370,0.9937,results/D2/comparisons.csv,id=H-b(2); comparison=P2 base vs P1 base; col=sharpe_diff_share_resamples_gt0,report
+HbTwoDelD,1.03665,1.03665181,results/D2/comparisons.csv,id=H-b(2) delay; comparison=P2 delay1 vs P1 delay1; col=diff_sharpe,
+HbTwoDelLo,0.00351,0.00350865,results/D2/comparisons.csv,id=H-b(2) delay; comparison=P2 delay1 vs P1 delay1; col=sharpe_diff_ci_lo,
+HbTwoDelHi,2.02875,2.02874888,results/D2/comparisons.csv,id=H-b(2) delay; comparison=P2 delay1 vs P1 delay1; col=sharpe_diff_ci_hi,
+HbTwoDelMddD,0.11276,0.11275721,results/D2/comparisons.csv,id=H-b(2) delay; comparison=P2 delay1 vs P1 delay1; col=mdd_diff_point,
+HbTwoDelMddLo,0.01018,0.01017875,results/D2/comparisons.csv,id=H-b(2) delay; comparison=P2 delay1 vs P1 delay1; col=mdd_diff_ci_lo,
+HbTwoDelMddHi,0.21828,0.21828046,results/D2/comparisons.csv,id=H-b(2) delay; comparison=P2 delay1 vs P1 delay1; col=mdd_diff_ci_hi,
+HbTwoDelPosShare,0.97530,0.9753,results/D2/comparisons.csv,id=H-b(2) delay; comparison=P2 delay1 vs P1 delay1; col=sharpe_diff_share_resamples_gt0,
+VsSpyD,0.60205,0.60204824,results/D2/comparisons.csv,id=benchmark; comparison=P2 base vs SPY; col=diff_sharpe,report
+VsSpyLo,$-$0.66512,-0.66512427,results/D2/comparisons.csv,id=benchmark; comparison=P2 base vs SPY; col=sharpe_diff_ci_lo,report
+VsSpyHi,1.66712,1.66712477,results/D2/comparisons.csv,id=benchmark; comparison=P2 base vs SPY; col=sharpe_diff_ci_hi,report
+VsSpyMddD,0.30034,0.30034334,results/D2/comparisons.csv,id=benchmark; comparison=P2 base vs SPY; col=mdd_diff_point,
+VsSpyMddLo,0.08306,0.08305799,results/D2/comparisons.csv,id=benchmark; comparison=P2 base vs SPY; col=mdd_diff_ci_lo,
+VsSpyMddHi,0.47395,0.47394563,results/D2/comparisons.csv,id=benchmark; comparison=P2 base vs SPY; col=mdd_diff_ci_hi,
+VsSpyPosShare,0.82230,0.8223,results/D2/comparisons.csv,id=benchmark; comparison=P2 base vs SPY; col=sharpe_diff_share_resamples_gt0,
+VsSoneD,0.87776,0.87776225,results/D2/comparisons.csv,id=benchmark; comparison=P2 base vs S1 sample; col=diff_sharpe,report
+VsSoneLo,0.01369,0.01369095,results/D2/comparisons.csv,id=benchmark; comparison=P2 base vs S1 sample; col=sharpe_diff_ci_lo,report
+VsSoneHi,2.01984,2.01984238,results/D2/comparisons.csv,id=benchmark; comparison=P2 base vs S1 sample; col=sharpe_diff_ci_hi,report
+VsSoneMddD,0.11257,0.11256595,results/D2/comparisons.csv,id=benchmark; comparison=P2 base vs S1 sample; col=mdd_diff_point,
+VsSoneMddLo,0.01721,0.01721101,results/D2/comparisons.csv,id=benchmark; comparison=P2 base vs S1 sample; col=mdd_diff_ci_lo,
+VsSoneMddHi,0.23312,0.23311751,results/D2/comparisons.csv,id=benchmark; comparison=P2 base vs S1 sample; col=mdd_diff_ci_hi,
+VsSonePosShare,0.97660,0.9766,results/D2/comparisons.csv,id=benchmark; comparison=P2 base vs S1 sample; col=sharpe_diff_share_resamples_gt0,
+VsPzeroD,1.29215,1.29215361,results/D2/comparisons.csv,id=E3; comparison=P2 base vs P0 base; col=diff_sharpe,report
+VsPzeroLo,0.17200,0.17200315,results/D2/comparisons.csv,id=E3; comparison=P2 base vs P0 base; col=sharpe_diff_ci_lo,report
+VsPzeroHi,2.30227,2.30227474,results/D2/comparisons.csv,id=E3; comparison=P2 base vs P0 base; col=sharpe_diff_ci_hi,report
+VsPzeroMddD,0.19761,0.19761354,results/D2/comparisons.csv,id=E3; comparison=P2 base vs P0 base; col=mdd_diff_point,
+VsPzeroMddLo,0.03733,0.03733186,results/D2/comparisons.csv,id=E3; comparison=P2 base vs P0 base; col=mdd_diff_ci_lo,
+VsPzeroMddHi,0.34037,0.34037483,results/D2/comparisons.csv,id=E3; comparison=P2 base vs P0 base; col=mdd_diff_ci_hi,
+VsPzeroPosShare,0.98730,0.9873,results/D2/comparisons.csv,id=E3; comparison=P2 base vs P0 base; col=sharpe_diff_share_resamples_gt0,
+HbOneDelD,0.05718,0.05718001,results/D2/comparisons.csv,id=H-b(1) delay; comparison=P1 delay1 vs P0 delay1 matched-vol (x0.77829); col=diff_sharpe,
+HbOneDelLo,$-$0.32347,-0.32346998,results/D2/comparisons.csv,id=H-b(1) delay; comparison=P1 delay1 vs P0 delay1 matched-vol (x0.77829); col=sharpe_diff_ci_lo,
+HbOneDelHi,0.45946,0.45946195,results/D2/comparisons.csv,id=H-b(1) delay; comparison=P1 delay1 vs P0 delay1 matched-vol (x0.77829); col=sharpe_diff_ci_hi,
+HbOneDelMddD,$-$0.02625,-0.02625029,results/D2/comparisons.csv,id=H-b(1) delay; comparison=P1 delay1 vs P0 delay1 matched-vol (x0.77829); col=mdd_diff_point,
+HbOneDelMddLo,$-$0.08208,-0.0820834,results/D2/comparisons.csv,id=H-b(1) delay; comparison=P1 delay1 vs P0 delay1 matched-vol (x0.77829); col=mdd_diff_ci_lo,
+HbOneDelMddHi,0.08192,0.08191743,results/D2/comparisons.csv,id=H-b(1) delay; comparison=P1 delay1 vs P0 delay1 matched-vol (x0.77829); col=mdd_diff_ci_hi,
+HbOneDelPosShare,0.58140,0.5814,results/D2/comparisons.csv,id=H-b(1) delay; comparison=P1 delay1 vs P0 delay1 matched-vol (x0.77829); col=sharpe_diff_share_resamples_gt0,
+DtFourMaxAbs,0.00000,0.0,results/D2/comparisons.csv,id=DT4; max |diff_sharpe| over all DT4 rows,report
+NComps,80,80,results/D2/comparisons.csv,row count,report
+HfD,$-$0.40160,-0.40160323,results/D2/hf_pitch_test.csv,statistic=sharpe_rf0; col=D_point,report
+HfLo,$-$0.72248,-0.72248361,results/D2/hf_pitch_test.csv,statistic=sharpe_rf0; col=D_ci_lo,report
+HfHi,$-$0.07340,-0.07339889,results/D2/hf_pitch_test.csv,statistic=sharpe_rf0; col=D_ci_hi,report
+HfPos,0.00620,0.0062,results/D2/hf_pitch_test.csv,statistic=sharpe_rf0; col=D_share_resamples_gt0,
+HfDeltaOne,$-$0.29720,-0.29719812,results/D2/hf_pitch_test.csv,statistic=sharpe_rf0; col=delta_P1_base_minus_delay,report
+HfDeltaTwo,0.10441,0.10440511,results/D2/hf_pitch_test.csv,statistic=sharpe_rf0; col=delta_P2_base_minus_delay,report
+HfCD,$-$0.02938,-0.02937955,results/D2/hf_pitch_test.csv,statistic=ann_return_arith; col=D_point,report
+HfCLo,$-$0.05702,-0.05701924,results/D2/hf_pitch_test.csv,statistic=ann_return_arith; col=D_ci_lo,report
+HfCHi,$-$0.00500,-0.00499994,results/D2/hf_pitch_test.csv,statistic=ann_return_arith; col=D_ci_hi,report
+HfCPos,0.00770,0.0077,results/D2/hf_pitch_test.csv,statistic=ann_return_arith; col=D_share_resamples_gt0,
+HfCDeltaOne,$-$0.02538,-0.02538306,results/D2/hf_pitch_test.csv,statistic=ann_return_arith; col=delta_P1_base_minus_delay,
+HfCDeltaTwo,0.00400,0.00399649,results/D2/hf_pitch_test.csv,statistic=ann_return_arith; col=delta_P2_base_minus_delay,
+HfVerdict,not supported,not supported,results/D2/hf_pitch_test.csv,statistic=sharpe_rf0; col=verdict,
+LegTotFa,0.70335,0.7033518872,results/D2/leg_attribution_annual.csv,portfolio=P2; variant=base; year=window_total; col=contrib_f30,report
+LegTotSpy,$-$0.04590,-0.0458999759,results/D2/leg_attribution_annual.csv,portfolio=P2; variant=base; year=window_total; col=contrib_spy,report
+LegTotFb,$-$0.18386,-0.1838633313,results/D2/leg_attribution_annual.csv,portfolio=P2; variant=base; year=window_total; col=contrib_f90,report
+LegTotSum,0.47359,0.47358858,results/D2/leg_attribution_annual.csv,portfolio=P2; variant=base; year=window_total; col=sum_legs,report
+LegFbTwenty,0.44240,0.4424037881,results/D2/leg_attribution_annual.csv,portfolio=P2; variant=base; year=2020; col=contrib_f90,
+LegFaTwenty,$-$0.16328,-0.1632801245,results/D2/leg_attribution_annual.csv,portfolio=P2; variant=base; year=2020; col=contrib_f30,
+AnSpyTwentytwo,$-$0.18175,-0.18175368,results/D2/annual_returns.csv,year=2022; col=SPY,report
+AnPtwoTwentytwo,0.03200,0.0320005,results/D2/annual_returns.csv,year=2022; col=P2 base,report
+AnPtwoTwentythree,0.01048,0.01048358,results/D2/annual_returns.csv,year=2023; col=P2 base,
+AnPtwoTwentyfour,$-$0.02379,-0.02378889,results/D2/annual_returns.csv,year=2024; col=P2 base,
+AnPtwoNineteen,0.10902,0.10901789,results/D2/annual_returns.csv,year=2019; col=P2 base,
+AnPtwoTwenty,0.29715,0.29714831,results/D2/annual_returns.csv,year=2020; col=P2 base,report
+AnPtwoTwentyone,0.08585,0.08584847,results/D2/annual_returns.csv,year=2021; col=P2 base,
+AnPoneTwentytwo,0.17461,0.17460721,results/D2/annual_returns.csv,year=2022; col=P1 base,
+AnPzeroTwentytwo,0.19226,0.19226461,results/D2/annual_returns.csv,year=2022; col=P0 base,
+AnSoneTwentytwo,0.08155,0.08154543,results/D2/annual_returns.csv,year=2022; col=S1 sample,report
+EpFebPtwoB,$-$0.02748,-0.0274842347,results/D2/episode_feb2018.csv,date=2018-02-05; col=P2_base_ret,report
+EpFebPtwoD,$-$0.03541,-0.0354109569,results/D2/episode_feb2018.csv,date=2018-02-05; col=P2_delay1_ret,report
+EpFebPoneB,0.00000,0.0,results/D2/episode_feb2018.csv,date=2018-02-05; col=P1_base_ret,report
+EpFebPoneD,$-$0.19177,-0.191765614,results/D2/episode_feb2018.csv,date=2018-02-05; col=P1_delay1_ret,report
+EpFebPzeroB,$-$0.18989,-0.1898913453,results/D2/episode_feb2018.csv,date=2018-02-05; col=P0_base_ret,
+EpMarPtwoPeak,0.17704,0.177044536,results/D2/episode_feb_mar2020.csv,date=2020-03-20; col=P2_base_cum_ret,
+EpMarPtwoTrough,0.13370,0.1336950501,results/D2/episode_feb_mar2020.csv,date=2020-03-24; col=P2_base_cum_ret,
+XDePtwoTotal,0.34243,0.342429253,results/D2x/checks.csv,check=sum_by_bucket_equals_total; window=design; portfolio=P2; detail total=,report
+XDePtwoZSum,0.27523,0.27522575,results/D2x/expiry_by_bucket.csv,window=design; portfolio=P2; bucket=0-2; col=sum_ret,report
+XDePtwoZN,342,342,results/D2x/expiry_by_bucket.csv,window=design; portfolio=P2; bucket=0-2; col=n_days,
+XDePtwoZShare,0.80374,0.80374484,results/D2x/expiry_by_bucket.csv,window=design; portfolio=P2; bucket=0-2; col=share_of_total,report
+XDePtwoTSum,0.02051,0.020507779,results/D2x/expiry_by_bucket.csv,window=design; portfolio=P2; bucket=3-5; col=sum_ret,
+XDePtwoTN,342,342,results/D2x/expiry_by_bucket.csv,window=design; portfolio=P2; bucket=3-5; col=n_days,
+XDePtwoTShare,0.05989,0.059889097,results/D2x/expiry_by_bucket.csv,window=design; portfolio=P2; bucket=3-5; col=share_of_total,
+XVaPtwoTotal,$-$0.19608,-0.1960784292,results/D2x/checks.csv,check=sum_by_bucket_equals_total; window=validation; portfolio=P2; detail total=,
+XVaPtwoZSum,$-$0.03417,-0.03417439,results/D2x/expiry_by_bucket.csv,window=validation; portfolio=P2; bucket=0-2; col=sum_ret,report
+XVaPtwoZN,72,72,results/D2x/expiry_by_bucket.csv,window=validation; portfolio=P2; bucket=0-2; col=n_days,
+XVaPtwoTSum,$-$0.08040,-0.080404086,results/D2x/expiry_by_bucket.csv,window=validation; portfolio=P2; bucket=3-5; col=sum_ret,report
+XVaPtwoTN,72,72,results/D2x/expiry_by_bucket.csv,window=validation; portfolio=P2; bucket=3-5; col=n_days,
+XHoPtwoTotal,0.47359,0.4735885807,results/D2x/checks.csv,"check=sum_by_bucket_equals_total; window=held-out (post-run, descriptive); portfolio=P2; detail total=",report
+XHoPtwoZSum,0.23393,0.23392997,results/D2x/expiry_by_bucket.csv,"window=held-out (post-run, descriptive); portfolio=P2; bucket=0-2; col=sum_ret",report
+XHoPtwoZN,187,187,results/D2x/expiry_by_bucket.csv,"window=held-out (post-run, descriptive); portfolio=P2; bucket=0-2; col=n_days",
+XHoPtwoZShare,0.49395,0.49395189,results/D2x/expiry_by_bucket.csv,"window=held-out (post-run, descriptive); portfolio=P2; bucket=0-2; col=share_of_total",report
+XHoPtwoTSum,0.15391,0.15391209,results/D2x/expiry_by_bucket.csv,"window=held-out (post-run, descriptive); portfolio=P2; bucket=3-5; col=sum_ret",
+XHoPtwoTN,192,192,results/D2x/expiry_by_bucket.csv,"window=held-out (post-run, descriptive); portfolio=P2; bucket=3-5; col=n_days",
+XHoPtwoTShare,0.32499,0.32499114,results/D2x/expiry_by_bucket.csv,"window=held-out (post-run, descriptive); portfolio=P2; bucket=3-5; col=share_of_total",
+XDePtwoFiveShare,0.86363,0.863633937,results/D2x/expiry_by_bucket.csv,derived: share_of_total(0-2)+share_of_total(3-5); window=design; portfolio=P2,
+XHoPtwoFiveShare,0.81894,0.81894303,results/D2x/expiry_by_bucket.csv,"derived: share_of_total(0-2)+share_of_total(3-5); window=held-out (post-run, descriptive); portfolio=P2",report
+XHoFiveDays,0.278,0.2780630961115187,results/D2x/expiry_by_bucket.csv,"derived: (n_days 0-2 + 3-5, held-out P2) / held-out n_days",report
+XPoneHoTotal,0.00928,0.0092793244,results/D2x/checks.csv,check=sum_by_bucket_equals_total; window=held-out; portfolio=P1 (shows near-zero total),
+SlDeCorr,0.94372,0.94372308,results/D2x/slope_artefact.csv,window=design; bucket=ALL; col=corr_s_int_s_con,report
+SlDeDis,0.03011,0.030112923,results/D2x/slope_artefact.csv,window=design; bucket=ALL; col=share_disagree,report
+SlDeN,72,72,results/D2x/slope_artefact.csv,window=design; bucket=ALL; col=n_disagree,
+SlVaCorr,0.94459,0.94458535,results/D2x/slope_artefact.csv,window=validation; bucket=ALL; col=corr_s_int_s_con,report
+SlVaDis,0.02187,0.021868787,results/D2x/slope_artefact.csv,window=validation; bucket=ALL; col=share_disagree,report
+SlVaN,11,11,results/D2x/slope_artefact.csv,window=validation; bucket=ALL; col=n_disagree,
+SlHoCorr,0.91529,0.91528597,results/D2x/slope_artefact.csv,"window=held-out (post-run, descriptive); bucket=ALL; col=corr_s_int_s_con",report
+SlHoDis,0.03375,0.033749083,results/D2x/slope_artefact.csv,"window=held-out (post-run, descriptive); bucket=ALL; col=share_disagree",report
+SlHoN,46,46,results/D2x/slope_artefact.csv,"window=held-out (post-run, descriptive); bucket=ALL; col=n_disagree",
+TrDePtwoUpSh,0.23010,0.23009953,results/D2x/trend_by_state.csv,window=design; portfolio=P2; state=up; col=sharpe,
+TrDePtwoUpN,"1{,}735",1735,results/D2x/trend_by_state.csv,window=design; portfolio=P2; state=up; col=n_days,
+TrDePtwoDnSh,1.81499,1.8149933,results/D2x/trend_by_state.csv,window=design; portfolio=P2; state=down; col=sharpe,
+TrDePtwoDnN,530,530,results/D2x/trend_by_state.csv,window=design; portfolio=P2; state=down; col=n_days,
+TrVaPtwoUpSh,$-$1.63836,-1.6383625,results/D2x/trend_by_state.csv,window=validation; portfolio=P2; state=up; col=sharpe,
+TrVaPtwoUpN,493,493,results/D2x/trend_by_state.csv,window=validation; portfolio=P2; state=up; col=n_days,
+TrVaPtwoDnSh,$-$4.15539,-4.1553883,results/D2x/trend_by_state.csv,window=validation; portfolio=P2; state=down; col=sharpe,
+TrVaPtwoDnN,10,10,results/D2x/trend_by_state.csv,window=validation; portfolio=P2; state=down; col=n_days,
+TrHoPtwoUpSh,1.64624,1.6462383,results/D2x/trend_by_state.csv,"window=held-out (post-run, descriptive); portfolio=P2; state=up; col=sharpe",report
+TrHoPtwoUpN,"1{,}061",1061,results/D2x/trend_by_state.csv,"window=held-out (post-run, descriptive); portfolio=P2; state=up; col=n_days",report
+TrHoPtwoDnSh,1.26635,1.2663471,results/D2x/trend_by_state.csv,"window=held-out (post-run, descriptive); portfolio=P2; state=down; col=sharpe",report
+TrHoPtwoDnN,302,302,results/D2x/trend_by_state.csv,"window=held-out (post-run, descriptive); portfolio=P2; state=down; col=n_days",report
+TrDePoneUpClosed,0.07666,0.076657061,results/D2x/trend_by_state.csv,window=design; portfolio=P1; state=up; col=closed_share_of_days,
+TrDePoneDnClosed,0.48868,0.48867925,results/D2x/trend_by_state.csv,window=design; portfolio=P1; state=down; col=closed_share_of_days,
+TrHoPoneUpClosed,0.11499,0.11498586,results/D2x/trend_by_state.csv,"window=held-out (post-run, descriptive); portfolio=P1; state=up; col=closed_share_of_days",
+TrHoPoneDnClosed,0.27483,0.27483444,results/D2x/trend_by_state.csv,"window=held-out (post-run, descriptive); portfolio=P1; state=down; col=closed_share_of_days",
+UcCapF,"13{,}078",13078,results/D1b/unit_checks.csv,check=caps:...; detail f30-cap binding,
+UcCapG,124,124,results/D1b/unit_checks.csv,check=caps:...; detail gross-cap binding,
+UcSchWeeks,626,626,results/D1b/unit_checks.csv,check=D1b schedule...; detail week-ends (\d+),report
+UcSchRefresh,482,482,results/D1b/unit_checks.csv,check=D1b schedule...; detail refresh days (\d+),report
+UcSchSkip,144,144,results/D1b/unit_checks.csv,check=D1b schedule...; detail skipped (\d+),report
+UcLvlFa,$5.3\times10^{-9}$,5.3e-09,results/D1b/unit_checks.csv,check=f-point level identity...; detail f30 max err,report
+UcLvlFm,$4.8\times10^{-9}$,4.8e-09,results/D1b/unit_checks.csv,check=f-point level identity...; detail f60 max err,report
+UcLvlFb,$4.8\times10^{-9}$,4.8e-09,results/D1b/unit_checks.csv,check=f-point level identity...; detail f90 max err,report
+UcRetFaRows,"2{,}735",2735,results/D1b/unit_checks.csv,check=f30w_ret return identity...; detail rows,
+UcRetFaErr,$3.6\times10^{-8}$,3.6e-08,results/D1b/unit_checks.csv,check=f30w_ret return identity...; detail max abs err,report
+UcRetFbRows,"2{,}979",2979,results/D1b/unit_checks.csv,check=f90w_ret return identity...; detail rows,
+UcRetFbErr,$4.7\times10^{-8}$,4.7e-08,results/D1b/unit_checks.csv,check=f90w_ret return identity...; detail max abs err,report
+UcAllPass,28,28,results/D1b/unit_checks.csv,count passed==True,
+UcAllN,28,28,results/D1b/unit_checks.csv,row count,
+AoneADate,2020-12-31,2020-12-31,results/D2/refit_log.csv,alpha1>5.99; col=refit_date,report
+AoneAVal,5.99999995,5.9999999525,results/D2/refit_log.csv,refit_date=2020-12-31; col=alpha1,
+AoneAYear,2021,2021,results/D2/refit_log.csv,refit_date=2020-12-31; col=used_for_year,
+AoneBDate,2023-12-29,2023-12-29,results/D2/refit_log.csv,alpha1>5.99; col=refit_date,report
+AoneBVal,5.99999999,5.999999989,results/D2/refit_log.csv,refit_date=2023-12-29; col=alpha1,
+AoneBYear,2024,2024,results/D2/refit_log.csv,refit_date=2023-12-29; col=used_for_year,
+AtwoFirst,2009-12-31,2009-12-31,results/D2/refit_log.csv,alpha2>5.99; first refit_date,report
+AtwoLast,2015-12-31,2015-12-31,results/D2/refit_log.csv,alpha2>5.99; last refit_date,report
+NRefits,15,15,results/D2/refit_log.csv,row count,
+AoneOldLo,1.05,1.05,SPEC.md,R2 approved (e): lower bound changed from 1.05 to 0.5 (verbatim),report
+RthCorrBasis,$-$0.69683,-0.6968264851915441,research/R3_code/out/r3_results.json,windows.design.corr_z_basis,
+RthCorrSlope,$-$0.72250,-0.7225021320946776,research/R3_code/out/r3_results.json,windows.design.corr_z_slope,
+RthVixB,$-$0.02362,-0.023622285584489377,research/R3_code/out/r3_results.json,windows.design.vix.b,report
+RthVixT,$-$5.18543,-5.185434542476955,research/R3_code/out/r3_results.json,windows.design.vix.t,report
+RthVixR,0.04525,0.04524562276855748,research/R3_code/out/r3_results.json,windows.design.vix.r2,
+RthPtwoR,0.03035,0.03034648765042358,research/R3_code/out/r3_results.json,windows.design.p2.r2_base,report
+RthPtwoRz,0.03427,0.0342664442764381,research/R3_code/out/r3_results.json,windows.design.p2.r2_z,report
+RthPtwoDr,0.00392,0.00391995662601452,research/R3_code/out/r3_results.json,windows.design.p2.dr2,
+RthPtwoBz,$-$0.00054,-0.0005407841414087113,research/R3_code/out/r3_results.json,windows.design.p2.b_z,report
+RthPtwoTz,$-$1.33148,-1.3314768356382365,research/R3_code/out/r3_results.json,windows.design.p2.t_z,report
+RthN,"2{,}387",2387,research/R3_code/out/r3_results.json,windows.design.n_corr,
+RthExVixB,$-$0.03508,-0.035080476273219,research/R3_code/out/r3_results.json,design_ex_episodes.vix_b,
+RthExVixT,$-$6.78917,-6.789168872809455,research/R3_code/out/r3_results.json,design_ex_episodes.vix_t,
+RthExBz,0.00030,0.00029786637886866993,research/R3_code/out/r3_results.json,design_ex_episodes.p2_bz,
+RthExTz,0.69207,0.6920744161875425,research/R3_code/out/r3_results.json,design_ex_episodes.p2_tz,
+RthExDr,0.00076,0.0007588159607271328,research/R3_code/out/r3_results.json,design_ex_episodes.p2_dr2,
+RthTopShare,0.45821,0.4582060487769663,research/R3_code/out/r3_results.json,design_p2_top5pct_share,
+RthVaCorrBasis,$-$0.90216,-0.9021568612969422,research/R3_code/out/r3_results.json,windows.validation (descriptive).corr_z_basis,
+RthVaCorrSlope,$-$0.83315,-0.8331458138773902,research/R3_code/out/r3_results.json,windows.validation (descriptive).corr_z_slope,
+RthVaDr,0.01282,0.012818480021009493,research/R3_code/out/r3_results.json,windows.validation (descriptive).p2.dr2,
+RthVaTz,$-$1.04893,-1.0489299326989618,research/R3_code/out/r3_results.json,windows.validation (descriptive).p2.t_z,
+RthHoCorrBasis,$-$0.72669,-0.7266890042438197,research/R3_code/out/r3_results.json,windows.reused holdout (descriptive).corr_z_basis,
+RthHoCorrSlope,$-$0.79244,-0.7924414009849704,research/R3_code/out/r3_results.json,windows.reused holdout (descriptive).corr_z_slope,
+RthHoDr,0.01909,0.019094053595436145,research/R3_code/out/r3_results.json,windows.reused holdout (descriptive).p2.dr2,
+RthHoTz,$-$2.11273,-2.1127278523484514,research/R3_code/out/r3_results.json,windows.reused holdout (descriptive).p2.t_z,
+SpellsShare,83,83,PROGRESS.md,constant; verbatim text '83%',report
+SpellsCount,18,18,PROGRESS.md,constant; verbatim text '18 one-day',report
+TopFiveShare,89,89,PROGRESS.md,constant; verbatim text '89%',
+SvbCluster,$-$0.04435,$-$0.04435,PROGRESS.md,constant; verbatim text '−0.04435',
+NextDayFa,$-$2.43,$-$2.43,PROGRESS.md,constant; verbatim text 'averages −2.43%',
+FebMarTwenty,$-$0.00513,$-$0.00513,PROGRESS.md,constant; verbatim text '−0.00513',
+ZeroDays,26,26,PROGRESS.md,constant; verbatim text '23/26 zero',report
+StaleDays,23,23,PROGRESS.md,constant; verbatim text '23/26',report
+UnexplainedDays,3,3,PROGRESS.md,constant; verbatim text '3 (2018-02-13',report
+FlaggedHeldout,11,11,PROGRESS.md,constant; verbatim text '11 flagged held-out days',report
+ReviewRows,"1{,}363","1{,}363",PROGRESS.md,"constant; verbatim text 'all 1,363 held-out rows'",
+SthFaLin,0.846,0.846,research/S3_memo.md,constant; verbatim text '0.846 / 0.902',report
+SthFaTree,0.902,0.902,research/S3_memo.md,constant; verbatim text '0.846 / 0.902',report
+SthSpyLin,0.631,0.631,research/S3_memo.md,constant; verbatim text '0.631 / 0.721',report
+SthSpyTree,0.721,0.721,research/S3_memo.md,constant; verbatim text '0.631 / 0.721',report
+SoneRecN,"2{,}868",2868,results/S1/reconciliation.csv,convention=next-row (adopted); col=n_compared,report
+SoneRecMax,$8.1\times10^{-17}$,8.12067427192e-17,results/S1/reconciliation.csv,convention=next-row (adopted); col=max_abs_diff,report
+SoneRecBad,0,0,results/S1/reconciliation.csv,convention=next-row (adopted); col=n_diff_gt_1e-10,report
+SoneRejN,"2{,}555",2555,results/S1/reconciliation.csv,convention=same-row (rejected); col=n_compared,report
+SoneRejMax,0.08619,0.0861936464221,results/S1/reconciliation.csv,convention=same-row (rejected); col=max_abs_diff,report
+SoneRejBad,"2{,}555",2555,results/S1/reconciliation.csv,convention=same-row (rejected); col=n_diff_gt_1e-10,report
+SoneFullRet,0.15064,0.150644,results/S1/performance_summary.csv,series=sample (flat days = 0); col=ann_return_arith,report
+SoneFullVol,0.09838,0.098381,results/S1/performance_summary.csv,series=sample (flat days = 0); col=ann_vol,report
+SoneFullSh,1.53123,1.53123,results/S1/performance_summary.csv,series=sample (flat days = 0); col=sharpe_rf0,report
+SoneFullMdd,$-$0.14940,-0.149395,results/S1/performance_summary.csv,series=sample (flat days = 0); col=max_drawdown,report
+SoneFullTurn,66.80150,66.801498,results/S1/performance_summary.csv,series=sample (flat days = 0); col=turnover_target_annual,report
+SoneFullHeld,0.69426,0.694263,results/S1/performance_summary.csv,series=sample (flat days = 0); col=pct_days_held,report
+SoneFullGrossMax,4.02185,4.021853,results/S1/performance_summary.csv,series=sample (flat days = 0); col=gross_exposure_max,report
+SoneFullDays,"4{,}131",4131,results/S1/performance_summary.csv,series=sample (flat days = 0); col=n_days,report
+SoneFullStart,2008-01-04,2008-01-04,results/S1/performance_summary.csv,series=sample (flat days = 0); col=start,report
+SoneFullEnd,2024-05-31,2024-05-31,results/S1/performance_summary.csv,series=sample (flat days = 0); col=end,report
+SoneAnNa,3,3,results/S1/anomalies.csv,field=f30w_ret; value=NA; count,report
+SoneAnZero,26,26,results/S1/anomalies.csv,field=f30w_ret; value=0.0; count,report
+SoneAnZeroHeld,19,19,results/S1/anomalies.csv,field=f30w_ret; value=0.0; held_by_sample=True; count,report
+SoneAnRows,33,33,results/S1/anomalies.csv,row count,report
+SoneBlankRows,"1{,}263",1263,results/S1/anomalies.csv,field=SPY_alloc/f30_alloc; value: blank rows after first allocation,report
+PdvLags,252,252,results/D2/config.json,pdv_config.lags,report
+PdvHorizon,21,21,results/D2/config.json,pdv_config.horizon,report
+PdvEmbargo,21,21,results/D2/config.json,pdv_config.embargo,report
+PdvFirstRefit,2009,2009,results/D2/config.json,pdv_config.first_refit_year,report
+PdvVthreeYear,2016,2016,results/D2/config.json,pdv_config.v3_freeze_refit_year,report
+PdvRvWin,21,21,results/D2/config.json,pdv_config.rv_trailing_window,report
+PdvThrFour,0.00000,0.0,results/D2/config.json,pdv_config.threshold_p4,report
+PdvThrVone,$-$1.08933,-1.08933,results/D2/config.json,pdv_config.threshold_v1,report
+GateDeStart,2010-01-05,2010-01-05,results/D1c/metrics.csv,window=design_common; series=P1 base; col=start,report
+GateDeEnd,2016-12-30,2016-12-30,results/D1c/metrics.csv,window=design_common; series=P1 base; col=end,report
+BlDeZeroRet,0.08407,0.0840720575,results/D5_context/blends_monthly.csv,rebalance=monthly; window=design; w=0.00; col=ann_return_arith,
+BlDeZeroVol,0.21217,0.2121693629,results/D5_context/blends_monthly.csv,rebalance=monthly; window=design; w=0.00; col=ann_vol,
+BlDeZeroSh,0.39625,0.3962497524,results/D5_context/blends_monthly.csv,rebalance=monthly; window=design; w=0.00; col=sharpe_rf0,report
+BlDeZeroMdd,$-$0.55189,-0.5518944804,results/D5_context/blends_monthly.csv,rebalance=monthly; window=design; w=0.00; col=max_drawdown,
+BlDeZeroWm,$-$0.16519,-0.1651864822,results/D5_context/blends_monthly.csv,rebalance=monthly; window=design; w=0.00; col=worst_month,
+BlDeZeroCvar,$-$0.03251,-0.0325137117,results/D5_context/blends_monthly.csv,rebalance=monthly; window=design; w=0.00; col=cvar5_daily,
+BlDeZeroDbeta,1.00000,1.0,results/D5_context/blends_monthly.csv,rebalance=monthly; window=design; w=0.00; col=downside_beta_monthly,
+BlDeZeroBeta,1.00000,1.0,results/D5_context/blends_monthly.csv,rebalance=monthly; window=design; w=0.00; col=beta_spy_daily,
+BlDeZeroCorr,1.00000,1.0,results/D5_context/blends_monthly.csv,rebalance=monthly; window=design; w=0.00; col=corr_spy_daily,
+BlDeTenRet,0.07811,0.0781064493,results/D5_context/blends_monthly.csv,rebalance=monthly; window=design; w=0.10; col=ann_return_arith,
+BlDeTenVol,0.18953,0.1895332205,results/D5_context/blends_monthly.csv,rebalance=monthly; window=design; w=0.10; col=ann_vol,
+BlDeTenSh,0.41210,0.4120989931,results/D5_context/blends_monthly.csv,rebalance=monthly; window=design; w=0.10; col=sharpe_rf0,
+BlDeTenMdd,$-$0.50754,-0.5075403886,results/D5_context/blends_monthly.csv,rebalance=monthly; window=design; w=0.10; col=max_drawdown,
+BlDeTenWm,$-$0.15044,-0.1504437946,results/D5_context/blends_monthly.csv,rebalance=monthly; window=design; w=0.10; col=worst_month,
+BlDeTenCvar,$-$0.02916,-0.029162693,results/D5_context/blends_monthly.csv,rebalance=monthly; window=design; w=0.10; col=cvar5_daily,
+BlDeTenDbeta,0.90328,0.9032763916,results/D5_context/blends_monthly.csv,rebalance=monthly; window=design; w=0.10; col=downside_beta_monthly,
+BlDeTenBeta,0.89294,0.8929395101,results/D5_context/blends_monthly.csv,rebalance=monthly; window=design; w=0.10; col=beta_spy_daily,
+BlDeTenCorr,0.99958,0.9995841705,results/D5_context/blends_monthly.csv,rebalance=monthly; window=design; w=0.10; col=corr_spy_daily,
+BlDeTwentyRet,0.07245,0.0724509896,results/D5_context/blends_monthly.csv,rebalance=monthly; window=design; w=0.20; col=ann_return_arith,
+BlDeTwentyVol,0.16739,0.1673935796,results/D5_context/blends_monthly.csv,rebalance=monthly; window=design; w=0.20; col=ann_vol,
+BlDeTwentySh,0.43282,0.4328182106,results/D5_context/blends_monthly.csv,rebalance=monthly; window=design; w=0.20; col=sharpe_rf0,report
+BlDeTwentyMdd,$-$0.45930,-0.4592952374,results/D5_context/blends_monthly.csv,rebalance=monthly; window=design; w=0.20; col=max_drawdown,
+BlDeTwentyWm,$-$0.13570,-0.135701107,results/D5_context/blends_monthly.csv,rebalance=monthly; window=design; w=0.20; col=worst_month,
+BlDeTwentyCvar,$-$0.02587,-0.0258681723,results/D5_context/blends_monthly.csv,rebalance=monthly; window=design; w=0.20; col=cvar5_daily,
+BlDeTwentyDbeta,0.80655,0.8065527833,results/D5_context/blends_monthly.csv,rebalance=monthly; window=design; w=0.20; col=downside_beta_monthly,report
+BlDeTwentyBeta,0.78734,0.7873444808,results/D5_context/blends_monthly.csv,rebalance=monthly; window=design; w=0.20; col=beta_spy_daily,report
+BlDeTwentyCorr,0.99795,0.997949726,results/D5_context/blends_monthly.csv,rebalance=monthly; window=design; w=0.20; col=corr_spy_daily,
+BlDeThirtyRet,0.06708,0.0670829252,results/D5_context/blends_monthly.csv,rebalance=monthly; window=design; w=0.30; col=ann_return_arith,
+BlDeThirtyVol,0.14579,0.1457948352,results/D5_context/blends_monthly.csv,rebalance=monthly; window=design; w=0.30; col=ann_vol,
+BlDeThirtySh,0.46012,0.4601186667,results/D5_context/blends_monthly.csv,rebalance=monthly; window=design; w=0.30; col=sharpe_rf0,
+BlDeThirtyMdd,$-$0.40686,-0.4068584594,results/D5_context/blends_monthly.csv,rebalance=monthly; window=design; w=0.30; col=max_drawdown,
+BlDeThirtyWm,$-$0.12096,-0.1209584193,results/D5_context/blends_monthly.csv,rebalance=monthly; window=design; w=0.30; col=worst_month,
+BlDeThirtyCvar,$-$0.02263,-0.0226317467,results/D5_context/blends_monthly.csv,rebalance=monthly; window=design; w=0.30; col=cvar5_daily,
+BlDeThirtyDbeta,0.70983,0.7098291749,results/D5_context/blends_monthly.csv,rebalance=monthly; window=design; w=0.30; col=downside_beta_monthly,
+BlDeThirtyBeta,0.68312,0.6831214243,results/D5_context/blends_monthly.csv,rebalance=monthly; window=design; w=0.30; col=beta_spy_daily,
+BlDeThirtyCorr,0.99412,0.9941191485,results/D5_context/blends_monthly.csv,rebalance=monthly; window=design; w=0.30; col=corr_spy_daily,
+BlVaZeroRet,0.08339,0.0833904666,results/D5_context/blends_monthly.csv,rebalance=monthly; window=validation; w=0.00; col=ann_return_arith,
+BlVaZeroVol,0.12951,0.1295112872,results/D5_context/blends_monthly.csv,rebalance=monthly; window=validation; w=0.00; col=ann_vol,
+BlVaZeroSh,0.64389,0.6438857062,results/D5_context/blends_monthly.csv,rebalance=monthly; window=validation; w=0.00; col=sharpe_rf0,report
+BlVaZeroMdd,$-$0.19349,-0.1934889816,results/D5_context/blends_monthly.csv,rebalance=monthly; window=validation; w=0.00; col=max_drawdown,
+BlVaZeroWm,$-$0.08805,-0.0880484049,results/D5_context/blends_monthly.csv,rebalance=monthly; window=validation; w=0.00; col=worst_month,
+BlVaZeroCvar,$-$0.02245,-0.022451564,results/D5_context/blends_monthly.csv,rebalance=monthly; window=validation; w=0.00; col=cvar5_daily,
+BlVaZeroDbeta,1.00000,1.0,results/D5_context/blends_monthly.csv,rebalance=monthly; window=validation; w=0.00; col=downside_beta_monthly,
+BlVaZeroBeta,1.00000,1.0,results/D5_context/blends_monthly.csv,rebalance=monthly; window=validation; w=0.00; col=beta_spy_daily,
+BlVaZeroCorr,1.00000,1.0,results/D5_context/blends_monthly.csv,rebalance=monthly; window=validation; w=0.00; col=corr_spy_daily,
+BlVaTenRet,0.06510,0.0650950851,results/D5_context/blends_monthly.csv,rebalance=monthly; window=validation; w=0.10; col=ann_return_arith,
+BlVaTenVol,0.11663,0.1166324564,results/D5_context/blends_monthly.csv,rebalance=monthly; window=validation; w=0.10; col=ann_vol,
+BlVaTenSh,0.55812,0.5581215307,results/D5_context/blends_monthly.csv,rebalance=monthly; window=validation; w=0.10; col=sharpe_rf0,
+BlVaTenMdd,$-$0.17504,-0.1750378656,results/D5_context/blends_monthly.csv,rebalance=monthly; window=validation; w=0.10; col=max_drawdown,
+BlVaTenWm,$-$0.08025,-0.0802474932,results/D5_context/blends_monthly.csv,rebalance=monthly; window=validation; w=0.10; col=worst_month,
+BlVaTenCvar,$-$0.02041,-0.0204115119,results/D5_context/blends_monthly.csv,rebalance=monthly; window=validation; w=0.10; col=cvar5_daily,
+BlVaTenDbeta,0.87786,0.8778621391,results/D5_context/blends_monthly.csv,rebalance=monthly; window=validation; w=0.10; col=downside_beta_monthly,
+BlVaTenBeta,0.89946,0.8994577647,results/D5_context/blends_monthly.csv,rebalance=monthly; window=validation; w=0.10; col=beta_spy_daily,
+BlVaTenCorr,0.99878,0.9987780118,results/D5_context/blends_monthly.csv,rebalance=monthly; window=validation; w=0.10; col=corr_spy_daily,
+BlVaTwentyRet,0.04683,0.0468347982,results/D5_context/blends_monthly.csv,rebalance=monthly; window=validation; w=0.20; col=ann_return_arith,
+BlVaTwentyVol,0.10418,0.104175659,results/D5_context/blends_monthly.csv,rebalance=monthly; window=validation; w=0.20; col=ann_vol,
+BlVaTwentySh,0.44958,0.4495752523,results/D5_context/blends_monthly.csv,rebalance=monthly; window=validation; w=0.20; col=sharpe_rf0,report
+BlVaTwentyMdd,$-$0.15643,-0.1564321511,results/D5_context/blends_monthly.csv,rebalance=monthly; window=validation; w=0.20; col=max_drawdown,
+BlVaTwentyWm,$-$0.07245,-0.0724465814,results/D5_context/blends_monthly.csv,rebalance=monthly; window=validation; w=0.20; col=worst_month,
+BlVaTwentyCvar,$-$0.01841,-0.0184092592,results/D5_context/blends_monthly.csv,rebalance=monthly; window=validation; w=0.20; col=cvar5_daily,
+BlVaTwentyDbeta,0.75572,0.7557242782,results/D5_context/blends_monthly.csv,rebalance=monthly; window=validation; w=0.20; col=downside_beta_monthly,
+BlVaTwentyBeta,0.79944,0.799444868,results/D5_context/blends_monthly.csv,rebalance=monthly; window=validation; w=0.20; col=beta_spy_daily,
+BlVaTwentyCorr,0.99387,0.9938706884,results/D5_context/blends_monthly.csv,rebalance=monthly; window=validation; w=0.20; col=corr_spy_daily,
+BlVaThirtyRet,0.02861,0.0286072355,results/D5_context/blends_monthly.csv,rebalance=monthly; window=validation; w=0.30; col=ann_return_arith,
+BlVaThirtyVol,0.09228,0.0922787744,results/D5_context/blends_monthly.csv,rebalance=monthly; window=validation; w=0.30; col=ann_vol,
+BlVaThirtySh,0.31001,0.3100088368,results/D5_context/blends_monthly.csv,rebalance=monthly; window=validation; w=0.30; col=sharpe_rf0,
+BlVaThirtyMdd,$-$0.13775,-0.1377498791,results/D5_context/blends_monthly.csv,rebalance=monthly; window=validation; w=0.30; col=max_drawdown,
+BlVaThirtyWm,$-$0.06465,-0.0646456697,results/D5_context/blends_monthly.csv,rebalance=monthly; window=validation; w=0.30; col=worst_month,
+BlVaThirtyCvar,$-$0.01646,-0.0164639378,results/D5_context/blends_monthly.csv,rebalance=monthly; window=validation; w=0.30; col=cvar5_daily,
+BlVaThirtyDbeta,0.63359,0.6335864173,results/D5_context/blends_monthly.csv,rebalance=monthly; window=validation; w=0.30; col=downside_beta_monthly,
+BlVaThirtyBeta,0.69994,0.699939512,results/D5_context/blends_monthly.csv,rebalance=monthly; window=validation; w=0.30; col=beta_spy_daily,
+BlVaThirtyCorr,0.98235,0.9823501429,results/D5_context/blends_monthly.csv,rebalance=monthly; window=validation; w=0.30; col=corr_spy_daily,
+BlHoZeroRet,0.17470,0.1746995546,results/D5_context/blends_monthly.csv,rebalance=monthly; window=heldout; w=0.00; col=ann_return_arith,
+BlHoZeroVol,0.20404,0.2040385754,results/D5_context/blends_monthly.csv,rebalance=monthly; window=heldout; w=0.00; col=ann_vol,
+BlHoZeroSh,0.85621,0.8562084611,results/D5_context/blends_monthly.csv,rebalance=monthly; window=heldout; w=0.00; col=sharpe_rf0,report
+BlHoZeroMdd,$-$0.33717,-0.337172438,results/D5_context/blends_monthly.csv,rebalance=monthly; window=heldout; w=0.00; col=max_drawdown,report
+BlHoZeroWm,$-$0.12487,-0.1248710744,results/D5_context/blends_monthly.csv,rebalance=monthly; window=heldout; w=0.00; col=worst_month,
+BlHoZeroCvar,$-$0.03097,-0.030971306,results/D5_context/blends_monthly.csv,rebalance=monthly; window=heldout; w=0.00; col=cvar5_daily,
+BlHoZeroDbeta,1.00000,1.0,results/D5_context/blends_monthly.csv,rebalance=monthly; window=heldout; w=0.00; col=downside_beta_monthly,
+BlHoZeroBeta,1.00000,1.0,results/D5_context/blends_monthly.csv,rebalance=monthly; window=heldout; w=0.00; col=beta_spy_daily,
+BlHoZeroCorr,1.00000,1.0,results/D5_context/blends_monthly.csv,rebalance=monthly; window=heldout; w=0.00; col=corr_spy_daily,
+BlHoTenRet,0.16554,0.1655424533,results/D5_context/blends_monthly.csv,rebalance=monthly; window=heldout; w=0.10; col=ann_return_arith,
+BlHoTenVol,0.18137,0.1813685986,results/D5_context/blends_monthly.csv,rebalance=monthly; window=heldout; w=0.10; col=ann_vol,
+BlHoTenSh,0.91274,0.9127404334,results/D5_context/blends_monthly.csv,rebalance=monthly; window=heldout; w=0.10; col=sharpe_rf0,
+BlHoTenMdd,$-$0.29205,-0.2920494834,results/D5_context/blends_monthly.csv,rebalance=monthly; window=heldout; w=0.10; col=max_drawdown,
+BlHoTenWm,$-$0.09630,-0.0963046128,results/D5_context/blends_monthly.csv,rebalance=monthly; window=heldout; w=0.10; col=worst_month,
+BlHoTenCvar,$-$0.02761,-0.0276121134,results/D5_context/blends_monthly.csv,rebalance=monthly; window=heldout; w=0.10; col=cvar5_daily,
+BlHoTenDbeta,0.84373,0.8437337679,results/D5_context/blends_monthly.csv,rebalance=monthly; window=heldout; w=0.10; col=downside_beta_monthly,
+BlHoTenBeta,0.88809,0.88809353,results/D5_context/blends_monthly.csv,rebalance=monthly; window=heldout; w=0.10; col=beta_spy_daily,
+BlHoTenCorr,0.99910,0.9990998445,results/D5_context/blends_monthly.csv,rebalance=monthly; window=heldout; w=0.10; col=corr_spy_daily,
+BlHoTwentyRet,0.15655,0.1565503721,results/D5_context/blends_monthly.csv,rebalance=monthly; window=heldout; w=0.20; col=ann_return_arith,
+BlHoTwentyVol,0.15946,0.1594564455,results/D5_context/blends_monthly.csv,rebalance=monthly; window=heldout; w=0.20; col=ann_vol,
+BlHoTwentySh,0.98178,0.9817751273,results/D5_context/blends_monthly.csv,rebalance=monthly; window=heldout; w=0.20; col=sharpe_rf0,report
+BlHoTwentyMdd,$-$0.24595,-0.2459542704,results/D5_context/blends_monthly.csv,rebalance=monthly; window=heldout; w=0.20; col=max_drawdown,report
+BlHoTwentyWm,$-$0.07467,-0.0746675689,results/D5_context/blends_monthly.csv,rebalance=monthly; window=heldout; w=0.20; col=worst_month,
+BlHoTwentyCvar,$-$0.02430,-0.0242967367,results/D5_context/blends_monthly.csv,rebalance=monthly; window=heldout; w=0.20; col=cvar5_daily,
+BlHoTwentyDbeta,0.68747,0.6874675359,results/D5_context/blends_monthly.csv,rebalance=monthly; window=heldout; w=0.20; col=downside_beta_monthly,report
+BlHoTwentyBeta,0.77814,0.7781388298,results/D5_context/blends_monthly.csv,rebalance=monthly; window=heldout; w=0.20; col=beta_spy_daily,report
+BlHoTwentyCorr,0.99570,0.9956972124,results/D5_context/blends_monthly.csv,rebalance=monthly; window=heldout; w=0.20; col=corr_spy_daily,report
+BlHoThirtyRet,0.14769,0.1476895885,results/D5_context/blends_monthly.csv,rebalance=monthly; window=heldout; w=0.30; col=ann_return_arith,
+BlHoThirtyVol,0.13835,0.1383521179,results/D5_context/blends_monthly.csv,rebalance=monthly; window=heldout; w=0.30; col=ann_vol,
+BlHoThirtySh,1.06749,1.0674906226,results/D5_context/blends_monthly.csv,rebalance=monthly; window=heldout; w=0.30; col=sharpe_rf0,
+BlHoThirtyMdd,$-$0.19887,-0.1988747397,results/D5_context/blends_monthly.csv,rebalance=monthly; window=heldout; w=0.30; col=max_drawdown,
+BlHoThirtyWm,$-$0.06578,-0.0657783954,results/D5_context/blends_monthly.csv,rebalance=monthly; window=heldout; w=0.30; col=worst_month,
+BlHoThirtyCvar,$-$0.02107,-0.0210746665,results/D5_context/blends_monthly.csv,rebalance=monthly; window=heldout; w=0.30; col=cvar5_daily,
+BlHoThirtyDbeta,0.53120,0.5312013038,results/D5_context/blends_monthly.csv,rebalance=monthly; window=heldout; w=0.30; col=downside_beta_monthly,
+BlHoThirtyBeta,0.66994,0.6699440014,results/D5_context/blends_monthly.csv,rebalance=monthly; window=heldout; w=0.30; col=beta_spy_daily,
+BlHoThirtyCorr,0.98802,0.9880182658,results/D5_context/blends_monthly.csv,rebalance=monthly; window=heldout; w=0.30; col=corr_spy_daily,
+BlFuZeroRet,0.11301,0.1130085006,results/D5_context/blends_monthly.csv,rebalance=monthly; window=full; w=0.00; col=ann_return_arith,
+BlFuZeroVol,0.20146,0.2014635697,results/D5_context/blends_monthly.csv,rebalance=monthly; window=full; w=0.00; col=ann_vol,
+BlFuZeroSh,0.56094,0.5609376466,results/D5_context/blends_monthly.csv,rebalance=monthly; window=full; w=0.00; col=sharpe_rf0,report
+BlFuZeroMdd,$-$0.55189,-0.5518944804,results/D5_context/blends_monthly.csv,rebalance=monthly; window=full; w=0.00; col=max_drawdown,
+BlFuZeroWm,$-$0.16519,-0.1651864822,results/D5_context/blends_monthly.csv,rebalance=monthly; window=full; w=0.00; col=worst_month,
+BlFuZeroCvar,$-$0.03107,-0.0310740186,results/D5_context/blends_monthly.csv,rebalance=monthly; window=full; w=0.00; col=cvar5_daily,
+BlFuZeroDbeta,1.00000,1.0,results/D5_context/blends_monthly.csv,rebalance=monthly; window=full; w=0.00; col=downside_beta_monthly,
+BlFuZeroBeta,1.00000,1.0,results/D5_context/blends_monthly.csv,rebalance=monthly; window=full; w=0.00; col=beta_spy_daily,
+BlFuZeroCorr,1.00000,1.0,results/D5_context/blends_monthly.csv,rebalance=monthly; window=full; w=0.00; col=corr_spy_daily,
+BlFuTenRet,0.10456,0.1045641795,results/D5_context/blends_monthly.csv,rebalance=monthly; window=full; w=0.10; col=ann_return_arith,
+BlFuTenVol,0.17975,0.1797532691,results/D5_context/blends_monthly.csv,rebalance=monthly; window=full; w=0.10; col=ann_vol,
+BlFuTenSh,0.58171,0.581709473,results/D5_context/blends_monthly.csv,rebalance=monthly; window=full; w=0.10; col=sharpe_rf0,
+BlFuTenMdd,$-$0.50754,-0.5075403886,results/D5_context/blends_monthly.csv,rebalance=monthly; window=full; w=0.10; col=max_drawdown,
+BlFuTenWm,$-$0.15044,-0.1504437946,results/D5_context/blends_monthly.csv,rebalance=monthly; window=full; w=0.10; col=worst_month,
+BlFuTenCvar,$-$0.02785,-0.0278533025,results/D5_context/blends_monthly.csv,rebalance=monthly; window=full; w=0.10; col=cvar5_daily,
+BlFuTenDbeta,0.88565,0.8856491603,results/D5_context/blends_monthly.csv,rebalance=monthly; window=full; w=0.10; col=downside_beta_monthly,
+BlFuTenBeta,0.89168,0.8916833587,results/D5_context/blends_monthly.csv,rebalance=monthly; window=full; w=0.10; col=beta_spy_daily,
+BlFuTenCorr,0.99938,0.9993793898,results/D5_context/blends_monthly.csv,rebalance=monthly; window=full; w=0.10; col=corr_spy_daily,
+BlFuTwentyRet,0.09635,0.0963510399,results/D5_context/blends_monthly.csv,rebalance=monthly; window=full; w=0.20; col=ann_return_arith,
+BlFuTwentyVol,0.15862,0.1586167463,results/D5_context/blends_monthly.csv,rebalance=monthly; window=full; w=0.20; col=ann_vol,
+BlFuTwentySh,0.60745,0.6074455701,results/D5_context/blends_monthly.csv,rebalance=monthly; window=full; w=0.20; col=sharpe_rf0,report
+BlFuTwentyMdd,$-$0.45930,-0.4592952374,results/D5_context/blends_monthly.csv,rebalance=monthly; window=full; w=0.20; col=max_drawdown,
+BlFuTwentyWm,$-$0.13570,-0.135701107,results/D5_context/blends_monthly.csv,rebalance=monthly; window=full; w=0.20; col=worst_month,
+BlFuTwentyCvar,$-$0.02468,-0.0246766921,results/D5_context/blends_monthly.csv,rebalance=monthly; window=full; w=0.20; col=cvar5_daily,
+BlFuTwentyDbeta,0.77130,0.7712983206,results/D5_context/blends_monthly.csv,rebalance=monthly; window=full; w=0.20; col=downside_beta_monthly,
+BlFuTwentyBeta,0.78495,0.784945736,results/D5_context/blends_monthly.csv,rebalance=monthly; window=full; w=0.20; col=beta_spy_daily,
+BlFuTwentyCorr,0.99698,0.9969815524,results/D5_context/blends_monthly.csv,rebalance=monthly; window=full; w=0.20; col=corr_spy_daily,
+BlFuThirtyRet,0.08835,0.088345225,results/D5_context/blends_monthly.csv,rebalance=monthly; window=full; w=0.30; col=ann_return_arith,
+BlFuThirtyVol,0.13811,0.1381076797,results/D5_context/blends_monthly.csv,rebalance=monthly; window=full; w=0.30; col=ann_vol,
+BlFuThirtySh,0.63968,0.6396836522,results/D5_context/blends_monthly.csv,rebalance=monthly; window=full; w=0.30; col=sharpe_rf0,
+BlFuThirtyMdd,$-$0.40686,-0.4068584594,results/D5_context/blends_monthly.csv,rebalance=monthly; window=full; w=0.30; col=max_drawdown,
+BlFuThirtyWm,$-$0.12096,-0.1209584193,results/D5_context/blends_monthly.csv,rebalance=monthly; window=full; w=0.30; col=worst_month,
+BlFuThirtyCvar,$-$0.02157,-0.0215675715,results/D5_context/blends_monthly.csv,rebalance=monthly; window=full; w=0.30; col=cvar5_daily,
+BlFuThirtyDbeta,0.65695,0.6569474808,results/D5_context/blends_monthly.csv,rebalance=monthly; window=full; w=0.30; col=downside_beta_monthly,
+BlFuThirtyBeta,0.67966,0.6796648237,results/D5_context/blends_monthly.csv,rebalance=monthly; window=full; w=0.30; col=beta_spy_daily,
+BlFuThirtyCorr,0.99146,0.9914561002,results/D5_context/blends_monthly.csv,rebalance=monthly; window=full; w=0.30; col=corr_spy_daily,
+BsDeD,0.03657,0.0365684583,results/D5_context/bootstrap_blend20_vs_spy.csv,window=design; col=sharpe_diff_point,report
+BsDeLo,$-$0.00869,-0.0086919874,results/D5_context/bootstrap_blend20_vs_spy.csv,window=design; col=ci_lo,report
+BsDeHi,0.08566,0.0856637278,results/D5_context/bootstrap_blend20_vs_spy.csv,window=design; col=ci_hi,report
+BsDePos,0.94490,0.9449,results/D5_context/bootstrap_blend20_vs_spy.csv,window=design; col=share_gt0,
+BsVaD,$-$0.19431,-0.1943104539,results/D5_context/bootstrap_blend20_vs_spy.csv,window=validation; col=sharpe_diff_point,report
+BsVaLo,$-$0.35884,-0.3588366994,results/D5_context/bootstrap_blend20_vs_spy.csv,window=validation; col=ci_lo,report
+BsVaHi,$-$0.05601,-0.0560079804,results/D5_context/bootstrap_blend20_vs_spy.csv,window=validation; col=ci_hi,report
+BsVaPos,0.00220,0.0022,results/D5_context/bootstrap_blend20_vs_spy.csv,window=validation; col=share_gt0,
+BsHoD,0.12557,0.1255666662,results/D5_context/bootstrap_blend20_vs_spy.csv,window=heldout; col=sharpe_diff_point,report
+BsHoLo,0.04772,0.0477180184,results/D5_context/bootstrap_blend20_vs_spy.csv,window=heldout; col=ci_lo,report
+BsHoHi,0.19078,0.1907798693,results/D5_context/bootstrap_blend20_vs_spy.csv,window=heldout; col=ci_hi,report
+BsHoPos,0.99960,0.9996,results/D5_context/bootstrap_blend20_vs_spy.csv,window=heldout; col=share_gt0,
+BsFuD,0.04651,0.0465079235,results/D5_context/bootstrap_blend20_vs_spy.csv,window=full; col=sharpe_diff_point,report
+BsFuLo,0.00491,0.0049052489,results/D5_context/bootstrap_blend20_vs_spy.csv,window=full; col=ci_lo,report
+BsFuHi,0.08857,0.0885660087,results/D5_context/bootstrap_blend20_vs_spy.csv,window=full; col=ci_hi,report
+BsFuPos,0.98680,0.9868,results/D5_context/bootstrap_blend20_vs_spy.csv,window=full; col=share_gt0,
+BsSeed,20261213,20261213,results/D5_context/bootstrap_blend20_vs_spy.csv,col=seed,report
+StN,7,7,results/D5_context/stress_episodes.csv,row count,report+pitch
+StNLess,6,6,results/D5_context/stress_episodes.csv,count p2_ret > spy_ret,report+pitch
+StNPos,3,3,results/D5_context/stress_episodes.csv,count p2_ret > 0,report
+StNShallow,7,7,results/D5_context/stress_episodes.csv,count blend20_maxdd > spy_maxdd,report+pitch
+StVolmPtwo,$-$0.05425,-0.0542464898,results/D5_context/stress_episodes.csv,episode=Volmageddon; col=p2_ret,report
+StVolmSpy,$-$0.05210,-0.052096898,results/D5_context/stress_episodes.csv,episode=Volmageddon; col=spy_ret,report
+StVolmBlend,$-$0.05264,-0.0526439914,results/D5_context/stress_episodes.csv,episode=Volmageddon; col=blend20_ret,report
+StCovidPtwo,0.16244,0.1624382445,results/D5_context/stress_episodes.csv,episode=COVID; col=p2_ret,
+StCovidSpy,$-$0.33400,-0.3340034536,results/D5_context/stress_episodes.csv,episode=COVID; col=spy_ret,
+StCovidBlend,$-$0.24265,-0.2426520183,results/D5_context/stress_episodes.csv,episode=COVID; col=blend20_ret,
+WdDeWorst,0.00119,0.001192509,results/D5_context/worst_decile_months.csv,window=design; col=p2_mean_worst,report
+WdDeOther,0.00326,0.0032618906,results/D5_context/worst_decile_months.csv,window=design; col=p2_mean_other,report
+WdDeK,12,12,results/D5_context/worst_decile_months.csv,window=design; col=k_worst,
+WdVaWorst,$-$0.01556,-0.015556865,results/D5_context/worst_decile_months.csv,window=validation; col=p2_mean_worst,report
+WdVaOther,$-$0.00713,-0.0071259818,results/D5_context/worst_decile_months.csv,window=validation; col=p2_mean_other,
+WdVaK,3,3,results/D5_context/worst_decile_months.csv,window=validation; col=k_worst,report
+WdHoWorst,0.02421,0.0242109718,results/D5_context/worst_decile_months.csv,window=heldout; col=p2_mean_worst,report
+WdHoOther,0.00537,0.0053654778,results/D5_context/worst_decile_months.csv,window=heldout; col=p2_mean_other,report
+WdHoK,7,7,results/D5_context/worst_decile_months.csv,window=heldout; col=k_worst,report
+WdFuWorst,0.00889,0.0088867127,results/D5_context/worst_decile_months.csv,window=full; col=p2_mean_worst,
+WdFuOther,0.00244,0.0024437378,results/D5_context/worst_decile_months.csv,window=full; col=p2_mean_other,
+WdFuK,21,21,results/D5_context/worst_decile_months.csv,window=full; col=k_worst,
+CdDeVixLoMean,$-$0.03116,-0.0311637035,results/D5_context/conditions.csv,condition=vix; bucket=vix<15; window=design; col=ann_mean,
+CdDeVixLoT,$-$1.05,-1.0474361677,results/D5_context/conditions.csv,condition=vix; bucket=vix<15; window=design; col=nw_t_5lag,
+CdDeVixLoShare,0.275,0.2747804266,results/D5_context/conditions.csv,condition=vix; bucket=vix<15; window=design; col=share_days,
+CdDeVixLoN,657,657,results/D5_context/conditions.csv,condition=vix; bucket=vix<15; window=design; col=n_days,
+CdDeVixLoPp,$-$8.12,-8.12482271,results/D5_context/conditions.csv,condition=vix; bucket=vix<15; window=design; col=sum_ret_pp,
+CdVaVixLoMean,$-$0.11389,-0.1138925604,results/D5_context/conditions.csv,condition=vix; bucket=vix<15; window=validation; col=ann_mean,
+CdVaVixLoT,$-$2.89,-2.8917910911,results/D5_context/conditions.csv,condition=vix; bucket=vix<15; window=validation; col=nw_t_5lag,
+CdVaVixLoShare,0.730,0.7296222664,results/D5_context/conditions.csv,condition=vix; bucket=vix<15; window=validation; col=share_days,
+CdVaVixLoN,367,367,results/D5_context/conditions.csv,condition=vix; bucket=vix<15; window=validation; col=n_days,
+CdVaVixLoPp,$-$16.59,-16.58673399,results/D5_context/conditions.csv,condition=vix; bucket=vix<15; window=validation; col=sum_ret_pp,
+CdHoVixLoMean,0.02817,0.0281725649,results/D5_context/conditions.csv,condition=vix; bucket=vix<15; window=heldout; col=ann_mean,report
+CdHoVixLoT,0.89,0.8931841043,results/D5_context/conditions.csv,condition=vix; bucket=vix<15; window=heldout; col=nw_t_5lag,report
+CdHoVixLoShare,0.242,0.2421129861,results/D5_context/conditions.csv,condition=vix; bucket=vix<15; window=heldout; col=share_days,
+CdHoVixLoN,330,330,results/D5_context/conditions.csv,condition=vix; bucket=vix<15; window=heldout; col=n_days,
+CdHoVixLoPp,3.69,3.68926445,results/D5_context/conditions.csv,condition=vix; bucket=vix<15; window=heldout; col=sum_ret_pp,
+CdFuVixLoMean,$-$0.03913,-0.0391256842,results/D5_context/conditions.csv,condition=vix; bucket=vix<15; window=full; col=ann_mean,report
+CdFuVixLoT,$-$1.97,-1.9738287012,results/D5_context/conditions.csv,condition=vix; bucket=vix<15; window=full; col=nw_t_5lag,report
+CdFuVixLoShare,0.318,0.3180643646,results/D5_context/conditions.csv,condition=vix; bucket=vix<15; window=full; col=share_days,
+CdFuVixLoN,"1{,}354",1354,results/D5_context/conditions.csv,condition=vix; bucket=vix<15; window=full; col=n_days,
+CdFuVixLoPp,$-$21.02,-21.02229225,results/D5_context/conditions.csv,condition=vix; bucket=vix<15; window=full; col=sum_ret_pp,
+CdDeVixMidMean,0.05489,0.0548936659,results/D5_context/conditions.csv,condition=vix; bucket=vix15-25; window=design; col=ann_mean,
+CdDeVixMidT,2.44,2.4431424363,results/D5_context/conditions.csv,condition=vix; bucket=vix15-25; window=design; col=nw_t_5lag,
+CdDeVixMidShare,0.509,0.5089920535,results/D5_context/conditions.csv,condition=vix; bucket=vix15-25; window=design; col=share_days,
+CdDeVixMidN,"1{,}217",1217,results/D5_context/conditions.csv,condition=vix; bucket=vix15-25; window=design; col=n_days,
+CdDeVixMidPp,26.51,26.51015531,results/D5_context/conditions.csv,condition=vix; bucket=vix15-25; window=design; col=sum_ret_pp,
+CdVaVixMidMean,$-$0.00834,-0.0083396153,results/D5_context/conditions.csv,condition=vix; bucket=vix15-25; window=validation; col=ann_mean,
+CdVaVixMidT,$-$0.09,-0.0886125724,results/D5_context/conditions.csv,condition=vix; bucket=vix15-25; window=validation; col=nw_t_5lag,
+CdVaVixMidShare,0.241,0.24055666,results/D5_context/conditions.csv,condition=vix; bucket=vix15-25; window=validation; col=share_days,
+CdVaVixMidN,121,121,results/D5_context/conditions.csv,condition=vix; bucket=vix15-25; window=validation; col=n_days,
+CdVaVixMidPp,$-$0.40,-0.40043391,results/D5_context/conditions.csv,condition=vix; bucket=vix15-25; window=validation; col=sum_ret_pp,
+CdHoVixMidMean,0.05296,0.0529557309,results/D5_context/conditions.csv,condition=vix; bucket=vix15-25; window=heldout; col=ann_mean,
+CdHoVixMidT,2.17,2.1747233507,results/D5_context/conditions.csv,condition=vix; bucket=vix15-25; window=heldout; col=nw_t_5lag,
+CdHoVixMidShare,0.530,0.5304475422,results/D5_context/conditions.csv,condition=vix; bucket=vix15-25; window=heldout; col=share_days,
+CdHoVixMidN,723,723,results/D5_context/conditions.csv,condition=vix; bucket=vix15-25; window=heldout; col=n_days,
+CdHoVixMidPp,15.19,15.19325137,results/D5_context/conditions.csv,condition=vix; bucket=vix15-25; window=heldout; col=sum_ret_pp,
+CdFuVixMidMean,0.05050,0.0505014514,results/D5_context/conditions.csv,condition=vix; bucket=vix15-25; window=full; col=ann_mean,
+CdFuVixMidT,3.01,3.0130361316,results/D5_context/conditions.csv,condition=vix; bucket=vix15-25; window=full; col=nw_t_5lag,
+CdFuVixMidShare,0.484,0.4841437632,results/D5_context/conditions.csv,condition=vix; bucket=vix15-25; window=full; col=share_days,
+CdFuVixMidN,"2{,}061",2061,results/D5_context/conditions.csv,condition=vix; bucket=vix15-25; window=full; col=n_days,
+CdFuVixMidPp,41.30,41.30297277,results/D5_context/conditions.csv,condition=vix; bucket=vix15-25; window=full; col=sum_ret_pp,
+CdDeVixHiMean,0.07729,0.0772942623,results/D5_context/conditions.csv,condition=vix; bucket=vix>25; window=design; col=ann_mean,
+CdDeVixHiT,1.59,1.5895020976,results/D5_context/conditions.csv,condition=vix; bucket=vix>25; window=design; col=nw_t_5lag,
+CdDeVixHiShare,0.216,0.2162275199,results/D5_context/conditions.csv,condition=vix; bucket=vix>25; window=design; col=share_days,
+CdDeVixHiN,517,517,results/D5_context/conditions.csv,condition=vix; bucket=vix>25; window=design; col=n_days,
+CdDeVixHiPp,15.86,15.8575927,results/D5_context/conditions.csv,condition=vix; bucket=vix>25; window=design; col=sum_ret_pp,
+CdVaVixHiMean,$-$0.44027,-0.4402734034,results/D5_context/conditions.csv,condition=vix; bucket=vix>25; window=validation; col=ann_mean,
+CdVaVixHiT,$-$1.86,-1.8619280343,results/D5_context/conditions.csv,condition=vix; bucket=vix>25; window=validation; col=nw_t_5lag,
+CdVaVixHiShare,0.030,0.0298210736,results/D5_context/conditions.csv,condition=vix; bucket=vix>25; window=validation; col=share_days,
+CdVaVixHiN,15,15,results/D5_context/conditions.csv,condition=vix; bucket=vix>25; window=validation; col=n_days,
+CdVaVixHiPp,$-$2.62,-2.62067502,results/D5_context/conditions.csv,condition=vix; bucket=vix>25; window=validation; col=sum_ret_pp,
+CdHoVixHiMean,0.23149,0.2314851047,results/D5_context/conditions.csv,condition=vix; bucket=vix>25; window=heldout; col=ann_mean,
+CdHoVixHiT,2.21,2.2068689777,results/D5_context/conditions.csv,condition=vix; bucket=vix>25; window=heldout; col=nw_t_5lag,
+CdHoVixHiShare,0.227,0.2274394718,results/D5_context/conditions.csv,condition=vix; bucket=vix>25; window=heldout; col=share_days,
+CdHoVixHiN,310,310,results/D5_context/conditions.csv,condition=vix; bucket=vix>25; window=heldout; col=n_days,
+CdHoVixHiPp,28.48,28.47634225,results/D5_context/conditions.csv,condition=vix; bucket=vix>25; window=heldout; col=sum_ret_pp,
+CdFuVixHiMean,0.12484,0.1248425357,results/D5_context/conditions.csv,condition=vix; bucket=vix>25; window=full; col=ann_mean,report
+CdFuVixHiT,2.50,2.5034841138,results/D5_context/conditions.csv,condition=vix; bucket=vix>25; window=full; col=nw_t_5lag,report
+CdFuVixHiShare,0.198,0.1977918722,results/D5_context/conditions.csv,condition=vix; bucket=vix>25; window=full; col=share_days,
+CdFuVixHiN,842,842,results/D5_context/conditions.csv,condition=vix; bucket=vix>25; window=full; col=n_days,
+CdFuVixHiPp,41.71,41.71325993,results/D5_context/conditions.csv,condition=vix; bucket=vix>25; window=full; col=sum_ret_pp,
+CdDeSlBackMean,0.07577,0.0757696662,results/D5_context/conditions.csv,condition=c2; bucket=backwardation; window=design; col=ann_mean,
+CdDeSlBackT,1.48,1.4833041547,results/D5_context/conditions.csv,condition=c2; bucket=backwardation; window=design; col=nw_t_5lag,
+CdDeSlBackShare,0.194,0.1936428273,results/D5_context/conditions.csv,condition=c2; bucket=backwardation; window=design; col=share_days,
+CdDeSlBackN,463,463,results/D5_context/conditions.csv,condition=c2; bucket=backwardation; window=design; col=n_days,
+CdDeSlBackPp,13.92,13.9211728,results/D5_context/conditions.csv,condition=c2; bucket=backwardation; window=design; col=sum_ret_pp,
+CdVaSlBackMean,0.02937,0.0293736526,results/D5_context/conditions.csv,condition=c2; bucket=backwardation; window=validation; col=ann_mean,
+CdVaSlBackT,0.19,0.1860924238,results/D5_context/conditions.csv,condition=c2; bucket=backwardation; window=validation; col=nw_t_5lag,
+CdVaSlBackShare,0.147,0.1471172962,results/D5_context/conditions.csv,condition=c2; bucket=backwardation; window=validation; col=share_days,
+CdVaSlBackN,74,74,results/D5_context/conditions.csv,condition=c2; bucket=backwardation; window=validation; col=n_days,
+CdVaSlBackPp,0.86,0.86255964,results/D5_context/conditions.csv,condition=c2; bucket=backwardation; window=validation; col=sum_ret_pp,
+CdHoSlBackMean,0.37138,0.3713837217,results/D5_context/conditions.csv,condition=c2; bucket=backwardation; window=heldout; col=ann_mean,
+CdHoSlBackT,2.68,2.6794554447,results/D5_context/conditions.csv,condition=c2; bucket=backwardation; window=heldout; col=nw_t_5lag,
+CdHoSlBackShare,0.163,0.1628760088,results/D5_context/conditions.csv,condition=c2; bucket=backwardation; window=heldout; col=share_days,
+CdHoSlBackN,222,222,results/D5_context/conditions.csv,condition=c2; bucket=backwardation; window=heldout; col=n_days,
+CdHoSlBackPp,32.72,32.71713739,results/D5_context/conditions.csv,condition=c2; bucket=backwardation; window=heldout; col=sum_ret_pp,
+CdFuSlBackMean,0.15771,0.1577103979,results/D5_context/conditions.csv,condition=c2; bucket=backwardation; window=full; col=ann_mean,report
+CdFuSlBackT,2.88,2.8826146227,results/D5_context/conditions.csv,condition=c2; bucket=backwardation; window=full; col=nw_t_5lag,report
+CdFuSlBackShare,0.178,0.1782945736,results/D5_context/conditions.csv,condition=c2; bucket=backwardation; window=full; col=share_days,
+CdFuSlBackN,759,759,results/D5_context/conditions.csv,condition=c2; bucket=backwardation; window=full; col=n_days,
+CdFuSlBackPp,47.50,47.50086983,results/D5_context/conditions.csv,condition=c2; bucket=backwardation; window=full; col=sum_ret_pp,
+CdDeSlMildMean,0.15450,0.1545016649,results/D5_context/conditions.csv,condition=c2; bucket=mild_contango; window=design; col=ann_mean,
+CdDeSlMildT,3.59,3.5887808691,results/D5_context/conditions.csv,condition=c2; bucket=mild_contango; window=design; col=nw_t_5lag,
+CdDeSlMildShare,0.169,0.1685487244,results/D5_context/conditions.csv,condition=c2; bucket=mild_contango; window=design; col=share_days,
+CdDeSlMildN,403,403,results/D5_context/conditions.csv,condition=c2; bucket=mild_contango; window=design; col=n_days,
+CdDeSlMildPp,24.71,24.70800435,results/D5_context/conditions.csv,condition=c2; bucket=mild_contango; window=design; col=sum_ret_pp,
+CdVaSlMildMean,$-$0.06032,-0.0603174242,results/D5_context/conditions.csv,condition=c2; bucket=mild_contango; window=validation; col=ann_mean,
+CdVaSlMildT,$-$0.56,-0.5586004049,results/D5_context/conditions.csv,condition=c2; bucket=mild_contango; window=validation; col=nw_t_5lag,
+CdVaSlMildShare,0.165,0.1650099404,results/D5_context/conditions.csv,condition=c2; bucket=mild_contango; window=validation; col=share_days,
+CdVaSlMildN,83,83,results/D5_context/conditions.csv,condition=c2; bucket=mild_contango; window=validation; col=n_days,
+CdVaSlMildPp,$-$1.99,-1.98664532,results/D5_context/conditions.csv,condition=c2; bucket=mild_contango; window=validation; col=sum_ret_pp,
+CdHoSlMildMean,0.04488,0.0448796672,results/D5_context/conditions.csv,condition=c2; bucket=mild_contango; window=heldout; col=ann_mean,
+CdHoSlMildT,0.79,0.7862892594,results/D5_context/conditions.csv,condition=c2; bucket=mild_contango; window=heldout; col=nw_t_5lag,
+CdHoSlMildShare,0.198,0.1980924431,results/D5_context/conditions.csv,condition=c2; bucket=mild_contango; window=heldout; col=share_days,
+CdHoSlMildN,270,270,results/D5_context/conditions.csv,condition=c2; bucket=mild_contango; window=heldout; col=n_days,
+CdHoSlMildPp,4.81,4.80853577,results/D5_context/conditions.csv,condition=c2; bucket=mild_contango; window=heldout; col=sum_ret_pp,
+CdFuSlMildMean,0.09177,0.091766316,results/D5_context/conditions.csv,condition=c2; bucket=mild_contango; window=full; col=ann_mean,
+CdFuSlMildT,2.72,2.7245451589,results/D5_context/conditions.csv,condition=c2; bucket=mild_contango; window=full; col=nw_t_5lag,
+CdFuSlMildShare,0.178,0.177589852,results/D5_context/conditions.csv,condition=c2; bucket=mild_contango; window=full; col=share_days,
+CdFuSlMildN,756,756,results/D5_context/conditions.csv,condition=c2; bucket=mild_contango; window=full; col=n_days,
+CdFuSlMildPp,27.53,27.5298948,results/D5_context/conditions.csv,condition=c2; bucket=mild_contango; window=full; col=sum_ret_pp,
+CdDeSlSteepMean,$-$0.00725,-0.0072481014,results/D5_context/conditions.csv,condition=c2; bucket=steep_contango; window=design; col=ann_mean,
+CdDeSlSteepT,$-$0.36,-0.3551838159,results/D5_context/conditions.csv,condition=c2; bucket=steep_contango; window=design; col=nw_t_5lag,
+CdDeSlSteepShare,0.638,0.6378084483,results/D5_context/conditions.csv,condition=c2; bucket=steep_contango; window=design; col=share_days,
+CdDeSlSteepN,"1{,}525",1525,results/D5_context/conditions.csv,condition=c2; bucket=steep_contango; window=design; col=n_days,
+CdDeSlSteepPp,$-$4.39,-4.38625185,results/D5_context/conditions.csv,condition=c2; bucket=steep_contango; window=design; col=sum_ret_pp,
+CdVaSlSteepMean,$-$0.13462,-0.1346215845,results/D5_context/conditions.csv,condition=c2; bucket=steep_contango; window=validation; col=ann_mean,
+CdVaSlSteepT,$-$3.15,-3.1502063894,results/D5_context/conditions.csv,condition=c2; bucket=steep_contango; window=validation; col=nw_t_5lag,
+CdVaSlSteepShare,0.688,0.6878727634,results/D5_context/conditions.csv,condition=c2; bucket=steep_contango; window=validation; col=share_days,
+CdVaSlSteepN,346,346,results/D5_context/conditions.csv,condition=c2; bucket=steep_contango; window=validation; col=n_days,
+CdVaSlSteepPp,$-$18.48,-18.48375724,results/D5_context/conditions.csv,condition=c2; bucket=steep_contango; window=validation; col=sum_ret_pp,
+CdHoSlSteepMean,0.02845,0.028449628,results/D5_context/conditions.csv,condition=c2; bucket=steep_contango; window=heldout; col=ann_mean,
+CdHoSlSteepT,1.32,1.3245393907,results/D5_context/conditions.csv,condition=c2; bucket=steep_contango; window=heldout; col=nw_t_5lag,
+CdHoSlSteepShare,0.639,0.6390315481,results/D5_context/conditions.csv,condition=c2; bucket=steep_contango; window=heldout; col=share_days,
+CdHoSlSteepN,871,871,results/D5_context/conditions.csv,condition=c2; bucket=steep_contango; window=heldout; col=n_days,
+CdHoSlSteepPp,9.83,9.83318491,results/D5_context/conditions.csv,condition=c2; bucket=steep_contango; window=heldout; col=sum_ret_pp,
+CdFuSlSteepMean,$-$0.01198,-0.0119813264,results/D5_context/conditions.csv,condition=c2; bucket=steep_contango; window=full; col=ann_mean,report
+CdFuSlSteepT,$-$0.83,-0.8266456551,results/D5_context/conditions.csv,condition=c2; bucket=steep_contango; window=full; col=nw_t_5lag,
+CdFuSlSteepShare,0.644,0.6441155743,results/D5_context/conditions.csv,condition=c2; bucket=steep_contango; window=full; col=share_days,
+CdFuSlSteepN,"2{,}742",2742,results/D5_context/conditions.csv,condition=c2; bucket=steep_contango; window=full; col=n_days,
+CdFuSlSteepPp,$-$13.04,-13.03682418,results/D5_context/conditions.csv,condition=c2; bucket=steep_contango; window=full; col=sum_ret_pp,
+CdDeBaBackMean,0.01373,0.0137301674,results/D5_context/conditions.csv,condition=c1; bucket=backwardation; window=design; col=ann_mean,
+CdDeBaBackT,0.25,0.2543165055,results/D5_context/conditions.csv,condition=c1; bucket=backwardation; window=design; col=nw_t_5lag,
+CdDeBaBackShare,0.188,0.1877875366,results/D5_context/conditions.csv,condition=c1; bucket=backwardation; window=design; col=share_days,
+CdDeBaBackN,449,449,results/D5_context/conditions.csv,condition=c1; bucket=backwardation; window=design; col=n_days,
+CdDeBaBackPp,2.45,2.44636712,results/D5_context/conditions.csv,condition=c1; bucket=backwardation; window=design; col=sum_ret_pp,
+CdVaBaBackMean,0.02159,0.0215910161,results/D5_context/conditions.csv,condition=c1; bucket=backwardation; window=validation; col=ann_mean,
+CdVaBaBackT,0.18,0.1813657044,results/D5_context/conditions.csv,condition=c1; bucket=backwardation; window=validation; col=nw_t_5lag,
+CdVaBaBackShare,0.219,0.2186878728,results/D5_context/conditions.csv,condition=c1; bucket=backwardation; window=validation; col=share_days,
+CdVaBaBackN,110,110,results/D5_context/conditions.csv,condition=c1; bucket=backwardation; window=validation; col=n_days,
+CdVaBaBackPp,0.94,0.94246499,results/D5_context/conditions.csv,condition=c1; bucket=backwardation; window=validation; col=sum_ret_pp,
+CdHoBaBackMean,0.23903,0.2390305191,results/D5_context/conditions.csv,condition=c1; bucket=backwardation; window=heldout; col=ann_mean,
+CdHoBaBackT,1.56,1.5611749094,results/D5_context/conditions.csv,condition=c1; bucket=backwardation; window=heldout; col=nw_t_5lag,
+CdHoBaBackShare,0.148,0.1482024945,results/D5_context/conditions.csv,condition=c1; bucket=backwardation; window=heldout; col=share_days,
+CdHoBaBackN,202,202,results/D5_context/conditions.csv,condition=c1; bucket=backwardation; window=heldout; col=n_days,
+CdHoBaBackPp,19.16,19.16038288,results/D5_context/conditions.csv,condition=c1; bucket=backwardation; window=heldout; col=sum_ret_pp,
+CdFuBaBackMean,0.07467,0.0746701994,results/D5_context/conditions.csv,condition=c1; bucket=backwardation; window=full; col=ann_mean,
+CdFuBaBackT,1.35,1.3539897868,results/D5_context/conditions.csv,condition=c1; bucket=backwardation; window=full; col=nw_t_5lag,report
+CdFuBaBackShare,0.179,0.1787643881,results/D5_context/conditions.csv,condition=c1; bucket=backwardation; window=full; col=share_days,
+CdFuBaBackN,761,761,results/D5_context/conditions.csv,condition=c1; bucket=backwardation; window=full; col=n_days,
+CdFuBaBackPp,22.55,22.54921499,results/D5_context/conditions.csv,condition=c1; bucket=backwardation; window=full; col=sum_ret_pp,
+CdDeBaMildMean,0.02613,0.0261266744,results/D5_context/conditions.csv,condition=c1; bucket=mild_contango; window=design; col=ann_mean,
+CdDeBaMildT,1.12,1.1238824105,results/D5_context/conditions.csv,condition=c1; bucket=mild_contango; window=design; col=nw_t_5lag,
+CdDeBaMildShare,0.389,0.3885403597,results/D5_context/conditions.csv,condition=c1; bucket=mild_contango; window=design; col=share_days,
+CdDeBaMildN,929,929,results/D5_context/conditions.csv,condition=c1; bucket=mild_contango; window=design; col=n_days,
+CdDeBaMildPp,9.63,9.63161927,results/D5_context/conditions.csv,condition=c1; bucket=mild_contango; window=design; col=sum_ret_pp,
+CdVaBaMildMean,$-$0.14347,-0.1434737143,results/D5_context/conditions.csv,condition=c1; bucket=mild_contango; window=validation; col=ann_mean,
+CdVaBaMildT,$-$2.26,-2.2578523286,results/D5_context/conditions.csv,condition=c1; bucket=mild_contango; window=validation; col=nw_t_5lag,
+CdVaBaMildShare,0.231,0.2306163022,results/D5_context/conditions.csv,condition=c1; bucket=mild_contango; window=validation; col=share_days,
+CdVaBaMildN,116,116,results/D5_context/conditions.csv,condition=c1; bucket=mild_contango; window=validation; col=n_days,
+CdVaBaMildPp,$-$6.60,-6.60434558,results/D5_context/conditions.csv,condition=c1; bucket=mild_contango; window=validation; col=sum_ret_pp,
+CdHoBaMildMean,0.05665,0.0566528119,results/D5_context/conditions.csv,condition=c1; bucket=mild_contango; window=heldout; col=ann_mean,
+CdHoBaMildT,1.87,1.8718510929,results/D5_context/conditions.csv,condition=c1; bucket=mild_contango; window=heldout; col=nw_t_5lag,
+CdHoBaMildShare,0.421,0.4211298606,results/D5_context/conditions.csv,condition=c1; bucket=mild_contango; window=heldout; col=share_days,
+CdHoBaMildN,574,574,results/D5_context/conditions.csv,condition=c1; bucket=mild_contango; window=heldout; col=n_days,
+CdHoBaMildPp,12.90,12.90425159,results/D5_context/conditions.csv,condition=c1; bucket=mild_contango; window=heldout; col=sum_ret_pp,
+CdFuBaMildMean,0.02480,0.0247976799,results/D5_context/conditions.csv,condition=c1; bucket=mild_contango; window=full; col=ann_mean,
+CdFuBaMildT,1.38,1.3772182598,results/D5_context/conditions.csv,condition=c1; bucket=mild_contango; window=full; col=nw_t_5lag,report
+CdFuBaMildShare,0.380,0.3803147757,results/D5_context/conditions.csv,condition=c1; bucket=mild_contango; window=full; col=share_days,
+CdFuBaMildN,"1{,}619",1619,results/D5_context/conditions.csv,condition=c1; bucket=mild_contango; window=full; col=n_days,
+CdFuBaMildPp,15.93,15.93152528,results/D5_context/conditions.csv,condition=c1; bucket=mild_contango; window=full; col=sum_ret_pp,
+CdDeBaSteepMean,0.05514,0.0551388411,results/D5_context/conditions.csv,condition=c1; bucket=steep_contango; window=design; col=ann_mean,
+CdDeBaSteepT,2.32,2.3216095484,results/D5_context/conditions.csv,condition=c1; bucket=steep_contango; window=design; col=nw_t_5lag,
+CdDeBaSteepShare,0.424,0.4236721037,results/D5_context/conditions.csv,condition=c1; bucket=steep_contango; window=design; col=share_days,
+CdDeBaSteepN,"1{,}013",1013,results/D5_context/conditions.csv,condition=c1; bucket=steep_contango; window=design; col=n_days,
+CdDeBaSteepPp,22.16,22.16493891,results/D5_context/conditions.csv,condition=c1; bucket=steep_contango; window=design; col=sum_ret_pp,
+CdVaBaSteepMean,$-$0.12687,-0.1268730147,results/D5_context/conditions.csv,condition=c1; bucket=steep_contango; window=validation; col=ann_mean,
+CdVaBaSteepT,$-$2.76,-2.7551730167,results/D5_context/conditions.csv,condition=c1; bucket=steep_contango; window=validation; col=nw_t_5lag,
+CdVaBaSteepShare,0.551,0.550695825,results/D5_context/conditions.csv,condition=c1; bucket=steep_contango; window=validation; col=share_days,
+CdVaBaSteepN,277,277,results/D5_context/conditions.csv,condition=c1; bucket=steep_contango; window=validation; col=n_days,
+CdVaBaSteepPp,$-$13.95,-13.94596233,results/D5_context/conditions.csv,condition=c1; bucket=steep_contango; window=validation; col=sum_ret_pp,
+CdHoBaSteepMean,0.06566,0.0656583364,results/D5_context/conditions.csv,condition=c1; bucket=steep_contango; window=heldout; col=ann_mean,
+CdHoBaSteepT,2.31,2.3093028128,results/D5_context/conditions.csv,condition=c1; bucket=steep_contango; window=heldout; col=nw_t_5lag,
+CdHoBaSteepShare,0.431,0.4306676449,results/D5_context/conditions.csv,condition=c1; bucket=steep_contango; window=heldout; col=share_days,
+CdHoBaSteepN,587,587,results/D5_context/conditions.csv,condition=c1; bucket=steep_contango; window=heldout; col=n_days,
+CdHoBaSteepPp,15.29,15.2942236,results/D5_context/conditions.csv,condition=c1; bucket=steep_contango; window=heldout; col=sum_ret_pp,
+CdFuBaSteepMean,0.03157,0.0315680684,results/D5_context/conditions.csv,condition=c1; bucket=steep_contango; window=full; col=ann_mean,
+CdFuBaSteepT,1.81,1.8100361649,results/D5_context/conditions.csv,condition=c1; bucket=steep_contango; window=full; col=nw_t_5lag,report
+CdFuBaSteepShare,0.441,0.4409208363,results/D5_context/conditions.csv,condition=c1; bucket=steep_contango; window=full; col=share_days,
+CdFuBaSteepN,"1{,}877",1877,results/D5_context/conditions.csv,condition=c1; bucket=steep_contango; window=full; col=n_days,
+CdFuBaSteepPp,23.51,23.51320018,results/D5_context/conditions.csv,condition=c1; bucket=steep_contango; window=full; col=sum_ret_pp,
+CdDeTrUpMean,0.03498,0.0349754997,results/D5_context/conditions.csv,condition=trend21; bucket=up; window=design; col=ann_mean,
+CdDeTrUpT,1.78,1.7785974621,results/D5_context/conditions.csv,condition=trend21; bucket=up; window=design; col=nw_t_5lag,
+CdDeTrUpShare,0.636,0.6357172731,results/D5_context/conditions.csv,condition=trend21; bucket=up; window=design; col=share_days,
+CdDeTrUpN,"1{,}520",1520,results/D5_context/conditions.csv,condition=trend21; bucket=up; window=design; col=n_days,
+CdDeTrUpPp,21.10,21.09633317,results/D5_context/conditions.csv,condition=trend21; bucket=up; window=design; col=sum_ret_pp,
+CdVaTrUpMean,$-$0.12545,-0.1254526679,results/D5_context/conditions.csv,condition=trend21; bucket=up; window=validation; col=ann_mean,
+CdVaTrUpT,$-$2.80,-2.7951714045,results/D5_context/conditions.csv,condition=trend21; bucket=up; window=validation; col=nw_t_5lag,
+CdVaTrUpShare,0.710,0.7097415507,results/D5_context/conditions.csv,condition=trend21; bucket=up; window=validation; col=share_days,
+CdVaTrUpN,357,357,results/D5_context/conditions.csv,condition=trend21; bucket=up; window=validation; col=n_days,
+CdVaTrUpPp,$-$17.77,-17.77246129,results/D5_context/conditions.csv,condition=trend21; bucket=up; window=validation; col=sum_ret_pp,
+CdHoTrUpMean,0.07466,0.0746593798,results/D5_context/conditions.csv,condition=trend21; bucket=up; window=heldout; col=ann_mean,
+CdHoTrUpT,3.27,3.2747704719,results/D5_context/conditions.csv,condition=trend21; bucket=up; window=heldout; col=nw_t_5lag,
+CdHoTrUpShare,0.686,0.6859867938,results/D5_context/conditions.csv,condition=trend21; bucket=up; window=heldout; col=share_days,
+CdHoTrUpN,935,935,results/D5_context/conditions.csv,condition=trend21; bucket=up; window=heldout; col=n_days,
+CdHoTrUpPp,27.70,27.70100006,results/D5_context/conditions.csv,condition=trend21; bucket=up; window=heldout; col=sum_ret_pp,
+CdFuTrUpMean,0.02780,0.0278032281,results/D5_context/conditions.csv,condition=trend21; bucket=up; window=full; col=ann_mean,report
+CdFuTrUpT,1.91,1.9131907101,results/D5_context/conditions.csv,condition=trend21; bucket=up; window=full; col=nw_t_5lag,
+CdFuTrUpShare,0.661,0.6605590792,results/D5_context/conditions.csv,condition=trend21; bucket=up; window=full; col=share_days,
+CdFuTrUpN,"2{,}812",2812,results/D5_context/conditions.csv,condition=trend21; bucket=up; window=full; col=n_days,
+CdFuTrUpPp,31.02,31.02487194,results/D5_context/conditions.csv,condition=trend21; bucket=up; window=full; col=sum_ret_pp,
+CdDeTrDownMean,0.03804,0.0380360645,results/D5_context/conditions.csv,condition=trend21; bucket=down; window=design; col=ann_mean,
+CdDeTrDownT,1.22,1.2172036973,results/D5_context/conditions.csv,condition=trend21; bucket=down; window=design; col=nw_t_5lag,
+CdDeTrDownShare,0.364,0.3642827269,results/D5_context/conditions.csv,condition=trend21; bucket=down; window=design; col=share_days,
+CdDeTrDownN,871,871,results/D5_context/conditions.csv,condition=trend21; bucket=down; window=design; col=n_days,
+CdDeTrDownPp,13.15,13.14659213,results/D5_context/conditions.csv,condition=trend21; bucket=down; window=design; col=sum_ret_pp,
+CdVaTrDownMean,$-$0.03168,-0.0316791898,results/D5_context/conditions.csv,condition=trend21; bucket=down; window=validation; col=ann_mean,
+CdVaTrDownT,$-$0.37,-0.3653579173,results/D5_context/conditions.csv,condition=trend21; bucket=down; window=validation; col=nw_t_5lag,
+CdVaTrDownShare,0.290,0.2902584493,results/D5_context/conditions.csv,condition=trend21; bucket=down; window=validation; col=share_days,
+CdVaTrDownN,146,146,results/D5_context/conditions.csv,condition=trend21; bucket=down; window=validation; col=n_days,
+CdVaTrDownPp,$-$1.84,-1.83538163,results/D5_context/conditions.csv,condition=trend21; bucket=down; window=validation; col=sum_ret_pp,
+CdHoTrDownMean,0.11574,0.1157425285,results/D5_context/conditions.csv,condition=trend21; bucket=down; window=heldout; col=ann_mean,
+CdHoTrDownT,1.55,1.5481827882,results/D5_context/conditions.csv,condition=trend21; bucket=down; window=heldout; col=nw_t_5lag,
+CdHoTrDownShare,0.314,0.3140132062,results/D5_context/conditions.csv,condition=trend21; bucket=down; window=heldout; col=share_days,
+CdHoTrDownN,428,428,results/D5_context/conditions.csv,condition=trend21; bucket=down; window=heldout; col=n_days,
+CdHoTrDownPp,19.66,19.65785801,results/D5_context/conditions.csv,condition=trend21; bucket=down; window=heldout; col=sum_ret_pp,
+CdFuTrDownMean,0.05401,0.0540083409,results/D5_context/conditions.csv,condition=trend21; bucket=down; window=full; col=ann_mean,report
+CdFuTrDownT,1.77,1.7691275914,results/D5_context/conditions.csv,condition=trend21; bucket=down; window=full; col=nw_t_5lag,
+CdFuTrDownShare,0.339,0.3394409208,results/D5_context/conditions.csv,condition=trend21; bucket=down; window=full; col=share_days,
+CdFuTrDownN,"1{,}445",1445,results/D5_context/conditions.csv,condition=trend21; bucket=down; window=full; col=n_days,
+CdFuTrDownPp,30.97,30.96906851,results/D5_context/conditions.csv,condition=trend21; bucket=down; window=full; col=sum_ret_pp,
+CdDeVvAboveMean,0.06131,0.0613074523,results/D5_context/conditions.csv,condition=vvix; bucket=above; window=design; col=ann_mean,
+CdDeVvAboveT,2.56,2.5603599666,results/D5_context/conditions.csv,condition=vvix; bucket=above; window=design; col=nw_t_5lag,
+CdDeVvAboveShare,0.554,0.5541614387,results/D5_context/conditions.csv,condition=vvix; bucket=above; window=design; col=share_days,
+CdDeVvAboveN,"1{,}325",1325,results/D5_context/conditions.csv,condition=vvix; bucket=above; window=design; col=n_days,
+CdDeVvAbovePp,32.24,32.23506917,results/D5_context/conditions.csv,condition=vvix; bucket=above; window=design; col=sum_ret_pp,
+CdVaVvAboveMean,$-$0.08152,-0.0815215473,results/D5_context/conditions.csv,condition=vvix; bucket=above; window=validation; col=ann_mean,
+CdVaVvAboveT,$-$1.85,-1.8466016781,results/D5_context/conditions.csv,condition=vvix; bucket=above; window=validation; col=nw_t_5lag,
+CdVaVvAboveShare,0.811,0.8111332008,results/D5_context/conditions.csv,condition=vvix; bucket=above; window=validation; col=share_days,
+CdVaVvAboveN,408,408,results/D5_context/conditions.csv,condition=vvix; bucket=above; window=validation; col=n_days,
+CdVaVvAbovePp,$-$13.20,-13.19872671,results/D5_context/conditions.csv,condition=vvix; bucket=above; window=validation; col=sum_ret_pp,
+CdHoVvAboveMean,0.14037,0.1403747017,results/D5_context/conditions.csv,condition=vvix; bucket=above; window=heldout; col=ann_mean,
+CdHoVvAboveT,3.59,3.5885392731,results/D5_context/conditions.csv,condition=vvix; bucket=above; window=heldout; col=nw_t_5lag,
+CdHoVvAboveShare,0.680,0.6801173881,results/D5_context/conditions.csv,condition=vvix; bucket=above; window=heldout; col=share_days,
+CdHoVvAboveN,927,927,results/D5_context/conditions.csv,condition=vvix; bucket=above; window=heldout; col=n_days,
+CdHoVvAbovePp,51.64,51.63783671,results/D5_context/conditions.csv,condition=vvix; bucket=above; window=heldout; col=sum_ret_pp,
+CdFuVvAboveMean,0.06695,0.0669544855,results/D5_context/conditions.csv,condition=vvix; bucket=above; window=full; col=ann_mean,report
+CdFuVvAboveT,3.41,3.4086871682,results/D5_context/conditions.csv,condition=vvix; bucket=above; window=full; col=nw_t_5lag,report
+CdFuVvAboveShare,0.625,0.624853183,results/D5_context/conditions.csv,condition=vvix; bucket=above; window=full; col=share_days,
+CdFuVvAboveN,"2{,}660",2660,results/D5_context/conditions.csv,condition=vvix; bucket=above; window=full; col=n_days,
+CdFuVvAbovePp,70.67,70.67417917,results/D5_context/conditions.csv,condition=vvix; bucket=above; window=full; col=sum_ret_pp,
+CdDeVvBelowMean,$-$0.01499,-0.0149891153,results/D5_context/conditions.csv,condition=vvix; bucket=below; window=design; col=ann_mean,
+CdDeVvBelowT,$-$0.62,-0.624398703,results/D5_context/conditions.csv,condition=vvix; bucket=below; window=design; col=nw_t_5lag,
+CdDeVvBelowShare,0.394,0.3935591803,results/D5_context/conditions.csv,condition=vvix; bucket=below; window=design; col=share_days,
+CdDeVvBelowN,941,941,results/D5_context/conditions.csv,condition=vvix; bucket=below; window=design; col=n_days,
+CdDeVvBelowPp,$-$5.60,-5.59712598,results/D5_context/conditions.csv,condition=vvix; bucket=below; window=design; col=sum_ret_pp,
+CdVaVvBelowMean,$-$0.17001,-0.1700102405,results/D5_context/conditions.csv,condition=vvix; bucket=below; window=validation; col=ann_mean,
+CdVaVvBelowT,$-$1.88,-1.8807711265,results/D5_context/conditions.csv,condition=vvix; bucket=below; window=validation; col=nw_t_5lag,
+CdVaVvBelowShare,0.189,0.1888667992,results/D5_context/conditions.csv,condition=vvix; bucket=below; window=validation; col=share_days,
+CdVaVvBelowN,95,95,results/D5_context/conditions.csv,condition=vvix; bucket=below; window=validation; col=n_days,
+CdVaVvBelowPp,$-$6.41,-6.40911621,results/D5_context/conditions.csv,condition=vvix; bucket=below; window=validation; col=sum_ret_pp,
+CdHoVvBelowMean,$-$0.02473,-0.0247317114,results/D5_context/conditions.csv,condition=vvix; bucket=below; window=heldout; col=ann_mean,
+CdHoVvBelowT,$-$0.92,-0.9209095161,results/D5_context/conditions.csv,condition=vvix; bucket=below; window=heldout; col=nw_t_5lag,
+CdHoVvBelowShare,0.320,0.3198826119,results/D5_context/conditions.csv,condition=vvix; bucket=below; window=heldout; col=share_days,
+CdHoVvBelowN,436,436,results/D5_context/conditions.csv,condition=vvix; bucket=below; window=heldout; col=n_days,
+CdHoVvBelowPp,$-$4.28,-4.27897864,results/D5_context/conditions.csv,condition=vvix; bucket=below; window=heldout; col=sum_ret_pp,
+CdFuVvBelowMean,$-$0.02788,-0.02787959,results/D5_context/conditions.csv,condition=vvix; bucket=below; window=full; col=ann_mean,report
+CdFuVvBelowT,$-$1.52,-1.5193918965,results/D5_context/conditions.csv,condition=vvix; bucket=below; window=full; col=nw_t_5lag,
+CdFuVvBelowShare,0.346,0.3457834156,results/D5_context/conditions.csv,condition=vvix; bucket=below; window=full; col=share_days,
+CdFuVvBelowN,"1{,}472",1472,results/D5_context/conditions.csv,condition=vvix; bucket=below; window=full; col=n_days,
+CdFuVvBelowPp,$-$16.29,-16.28522083,results/D5_context/conditions.csv,condition=vvix; bucket=below; window=full; col=sum_ret_pp,
+CdDeVvNoneMean,0.15332,0.1533164393,results/D5_context/conditions.csv,condition=vvix; bucket=unassigned; window=design; col=ann_mean,
+CdDeVvNoneT,1.57,1.568794361,results/D5_context/conditions.csv,condition=vvix; bucket=unassigned; window=design; col=nw_t_5lag,
+CdDeVvNoneShare,0.052,0.052279381,results/D5_context/conditions.csv,condition=vvix; bucket=unassigned; window=design; col=share_days,
+CdDeVvNoneN,125,125,results/D5_context/conditions.csv,condition=vvix; bucket=unassigned; window=design; col=n_days,report
+CdDeVvNonePp,7.60,7.60498211,results/D5_context/conditions.csv,condition=vvix; bucket=unassigned; window=design; col=sum_ret_pp,
+CdFuVvNoneMean,0.15332,0.1533164393,results/D5_context/conditions.csv,condition=vvix; bucket=unassigned; window=full; col=ann_mean,
+CdFuVvNoneT,1.57,1.568794361,results/D5_context/conditions.csv,condition=vvix; bucket=unassigned; window=full; col=nw_t_5lag,
+CdFuVvNoneShare,0.029,0.0293634015,results/D5_context/conditions.csv,condition=vvix; bucket=unassigned; window=full; col=share_days,
+CdFuVvNoneN,125,125,results/D5_context/conditions.csv,condition=vvix; bucket=unassigned; window=full; col=n_days,
+CdFuVvNonePp,7.60,7.60498211,results/D5_context/conditions.csv,condition=vvix; bucket=unassigned; window=full; col=sum_ret_pp,
+CutVixLo,15,15,results/D5_context/conditions_cutoffs.json,vix.edges[0],report+pitch
+CutVixHi,25,25,results/D5_context/conditions_cutoffs.json,vix.edges[1],report+pitch
+CutSlope,0.05,0.05,results/D5_context/conditions_cutoffs.json,c2.edges[1],
+CutBasis,0.10,0.1,results/D5_context/conditions_cutoffs.json,c1.edges[1],report
+CutVvixObs,252,252,results/D5_context/conditions_cutoffs.json,vvix.min_obs,report
+CutNwLags,5,5,results/D5_context/conditions_cutoffs.json,nw_lags,report
+CutTrendDays,21,21,results/D5_context/conditions_cutoffs.json,trend21.def lag,report
+McSeventeenFa,29.91,29.908542225,results/D5_context/mechanism_legs.csv,period=calendar 2017; col=f30_leg_pp (percentage points),report
+McSeventeenFb,$-$38.08,-38.0777740692,results/D5_context/mechanism_legs.csv,period=calendar 2017; col=f90_leg_pp (percentage points),report
+McSeventeenSpy,$-$3.74,-3.7377690818,results/D5_context/mechanism_legs.csv,period=calendar 2017; col=spy_leg_pp (percentage points),
+McSeventeenNet,$-$11.91,-11.90700091,results/D5_context/mechanism_legs.csv,period=calendar 2017; col=p2_sum_ret_pp (percentage points),report
+McSeventeenVix,14.04,14.03999996,results/D5_context/mechanism_legs.csv,period=calendar 2017; col=state_VIX,
+McSeventeenFbW,0.427,0.4271540406,results/D5_context/mechanism_legs.csv,period=calendar 2017; col=mean_w_f90,
+McFebFa,$-$22.37,-22.366024675,results/D5_context/mechanism_legs.csv,period=Feb 2018; col=f30_leg_pp (percentage points),report
+McFebFb,16.42,16.4166273986,results/D5_context/mechanism_legs.csv,period=Feb 2018; col=f90_leg_pp (percentage points),report
+McFebSpy,0.45,0.4472115845,results/D5_context/mechanism_legs.csv,period=Feb 2018; col=spy_leg_pp (percentage points),
+McFebNet,$-$5.50,-5.50218569,results/D5_context/mechanism_legs.csv,period=Feb 2018; col=p2_sum_ret_pp (percentage points),report
+McFebVix,11.08,11.07999992,results/D5_context/mechanism_legs.csv,period=Feb 2018; col=state_VIX,report
+McFebFbW,0.451,0.451232529,results/D5_context/mechanism_legs.csv,period=Feb 2018; col=mean_w_f90,
+McCovidFa,$-$36.47,-36.4720318473,results/D5_context/mechanism_legs.csv,period=COVID; col=f30_leg_pp (percentage points),report
+McCovidFb,50.19,50.1929297184,results/D5_context/mechanism_legs.csv,period=COVID; col=f90_leg_pp (percentage points),report
+McCovidSpy,0.61,0.6058383622,results/D5_context/mechanism_legs.csv,period=COVID; col=spy_leg_pp (percentage points),
+McCovidNet,14.33,14.32673622,results/D5_context/mechanism_legs.csv,period=COVID; col=p2_sum_ret_pp (percentage points),report
+McCovidVix,14.83,14.82999992,results/D5_context/mechanism_legs.csv,period=COVID; col=state_VIX,
+McCovidFbW,0.408,0.4084805629,results/D5_context/mechanism_legs.csv,period=COVID; col=mean_w_f90,
+TableSensitivity[Baseline;design ann_ret],0.02945,0.0294497039,results/D3_sensitivity/sensitivity_table.csv,parameter=baseline; value=base; window=design; col=ann_ret,report
+TableSensitivity[Baseline;design sharpe],0.62613,0.6261285329,results/D3_sensitivity/sensitivity_table.csv,parameter=baseline; value=base; window=design; col=sharpe,report
+TableSensitivity[Baseline;design mdd],$-$0.18599,-0.1859865012,results/D3_sensitivity/sensitivity_table.csv,parameter=baseline; value=base; window=design; col=mdd,report
+TableSensitivity[Baseline;design cap_f30_days_share],1.00000,1.0,results/D3_sensitivity/sensitivity_table.csv,parameter=baseline; value=base; window=design; col=cap_f30_days_share,report
+TableSensitivity[Baseline;validation ann_ret],$-$0.09823,-0.09823412355,results/D3_sensitivity/sensitivity_table.csv,parameter=baseline; value=base; window=validation; col=ann_ret,report
+TableSensitivity[Baseline;validation sharpe],$-$1.70678,-1.706781035,results/D3_sensitivity/sensitivity_table.csv,parameter=baseline; value=base; window=validation; col=sharpe,report
+TableSensitivity[Baseline;validation mdd],$-$0.19768,-0.1976766946,results/D3_sensitivity/sensitivity_table.csv,parameter=baseline; value=base; window=validation; col=mdd,report
+TableSensitivity[Baseline;validation cap_f30_days_share],1.00000,1.0,results/D3_sensitivity/sensitivity_table.csv,parameter=baseline; value=base; window=validation; col=cap_f30_days_share,report
+"TableSensitivity[Hedge, 63 days;design ann_ret]",0.02816,0.02816035354,results/D3_sensitivity/sensitivity_table.csv,parameter=beta_h_window; value=63; window=design; col=ann_ret,report
+"TableSensitivity[Hedge, 63 days;design sharpe]",0.60005,0.6000496844,results/D3_sensitivity/sensitivity_table.csv,parameter=beta_h_window; value=63; window=design; col=sharpe,report
+"TableSensitivity[Hedge, 63 days;design mdd]",$-$0.18635,-0.1863481729,results/D3_sensitivity/sensitivity_table.csv,parameter=beta_h_window; value=63; window=design; col=mdd,report
+"TableSensitivity[Hedge, 63 days;design cap_f30_days_share]",1.00000,1.0,results/D3_sensitivity/sensitivity_table.csv,parameter=beta_h_window; value=63; window=design; col=cap_f30_days_share,report
+"TableSensitivity[Hedge, 63 days;validation ann_ret]",$-$0.08587,-0.08587479184,results/D3_sensitivity/sensitivity_table.csv,parameter=beta_h_window; value=63; window=validation; col=ann_ret,report
+"TableSensitivity[Hedge, 63 days;validation sharpe]",$-$1.35258,-1.352583642,results/D3_sensitivity/sensitivity_table.csv,parameter=beta_h_window; value=63; window=validation; col=sharpe,report
+"TableSensitivity[Hedge, 63 days;validation mdd]",$-$0.17947,-0.1794728973,results/D3_sensitivity/sensitivity_table.csv,parameter=beta_h_window; value=63; window=validation; col=mdd,report
+"TableSensitivity[Hedge, 63 days;validation cap_f30_days_share]",1.00000,1.0,results/D3_sensitivity/sensitivity_table.csv,parameter=beta_h_window; value=63; window=validation; col=cap_f30_days_share,report
+"TableSensitivity[Hedge, 252 days;design ann_ret]",0.02475,0.02475289596,results/D3_sensitivity/sensitivity_table.csv,parameter=beta_h_window; value=252; window=design; col=ann_ret,report
+"TableSensitivity[Hedge, 252 days;design sharpe]",0.53265,0.5326520009,results/D3_sensitivity/sensitivity_table.csv,parameter=beta_h_window; value=252; window=design; col=sharpe,report
+"TableSensitivity[Hedge, 252 days;design mdd]",$-$0.19444,-0.1944383899,results/D3_sensitivity/sensitivity_table.csv,parameter=beta_h_window; value=252; window=design; col=mdd,report
+"TableSensitivity[Hedge, 252 days;design cap_f30_days_share]",1.00000,1.0,results/D3_sensitivity/sensitivity_table.csv,parameter=beta_h_window; value=252; window=design; col=cap_f30_days_share,report
+"TableSensitivity[Hedge, 252 days;validation ann_ret]",$-$0.08580,-0.08580387887,results/D3_sensitivity/sensitivity_table.csv,parameter=beta_h_window; value=252; window=validation; col=ann_ret,report
+"TableSensitivity[Hedge, 252 days;validation sharpe]",$-$1.48377,-1.483769806,results/D3_sensitivity/sensitivity_table.csv,parameter=beta_h_window; value=252; window=validation; col=sharpe,report
+"TableSensitivity[Hedge, 252 days;validation mdd]",$-$0.18814,-0.188142441,results/D3_sensitivity/sensitivity_table.csv,parameter=beta_h_window; value=252; window=validation; col=mdd,report
+"TableSensitivity[Hedge, 252 days;validation cap_f30_days_share]",1.00000,1.0,results/D3_sensitivity/sensitivity_table.csv,parameter=beta_h_window; value=252; window=validation; col=cap_f30_days_share,report
+"TableSensitivity[Risk, 21 days;design ann_ret]",0.02945,0.0294497039,results/D3_sensitivity/sensitivity_table.csv,parameter=sigma_window; value=21; window=design; col=ann_ret,report
+"TableSensitivity[Risk, 21 days;design sharpe]",0.62613,0.6261285329,results/D3_sensitivity/sensitivity_table.csv,parameter=sigma_window; value=21; window=design; col=sharpe,report
+"TableSensitivity[Risk, 21 days;design mdd]",$-$0.18599,-0.1859865012,results/D3_sensitivity/sensitivity_table.csv,parameter=sigma_window; value=21; window=design; col=mdd,report
+"TableSensitivity[Risk, 21 days;design cap_f30_days_share]",1.00000,1.0,results/D3_sensitivity/sensitivity_table.csv,parameter=sigma_window; value=21; window=design; col=cap_f30_days_share,report
+"TableSensitivity[Risk, 21 days;validation ann_ret]",$-$0.09823,-0.09823412355,results/D3_sensitivity/sensitivity_table.csv,parameter=sigma_window; value=21; window=validation; col=ann_ret,report
+"TableSensitivity[Risk, 21 days;validation sharpe]",$-$1.70678,-1.706781035,results/D3_sensitivity/sensitivity_table.csv,parameter=sigma_window; value=21; window=validation; col=sharpe,report
+"TableSensitivity[Risk, 21 days;validation mdd]",$-$0.19768,-0.1976766946,results/D3_sensitivity/sensitivity_table.csv,parameter=sigma_window; value=21; window=validation; col=mdd,report
+"TableSensitivity[Risk, 21 days;validation cap_f30_days_share]",1.00000,1.0,results/D3_sensitivity/sensitivity_table.csv,parameter=sigma_window; value=21; window=validation; col=cap_f30_days_share,report
+"TableSensitivity[Risk, 126 days;design ann_ret]",0.02945,0.0294497039,results/D3_sensitivity/sensitivity_table.csv,parameter=sigma_window; value=126; window=design; col=ann_ret,report
+"TableSensitivity[Risk, 126 days;design sharpe]",0.62613,0.6261285329,results/D3_sensitivity/sensitivity_table.csv,parameter=sigma_window; value=126; window=design; col=sharpe,report
+"TableSensitivity[Risk, 126 days;design mdd]",$-$0.18599,-0.1859865012,results/D3_sensitivity/sensitivity_table.csv,parameter=sigma_window; value=126; window=design; col=mdd,report
+"TableSensitivity[Risk, 126 days;design cap_f30_days_share]",1.00000,1.0,results/D3_sensitivity/sensitivity_table.csv,parameter=sigma_window; value=126; window=design; col=cap_f30_days_share,report
+"TableSensitivity[Risk, 126 days;validation ann_ret]",$-$0.09823,-0.09823412355,results/D3_sensitivity/sensitivity_table.csv,parameter=sigma_window; value=126; window=validation; col=ann_ret,report
+"TableSensitivity[Risk, 126 days;validation sharpe]",$-$1.70678,-1.706781035,results/D3_sensitivity/sensitivity_table.csv,parameter=sigma_window; value=126; window=validation; col=sharpe,report
+"TableSensitivity[Risk, 126 days;validation mdd]",$-$0.19768,-0.1976766946,results/D3_sensitivity/sensitivity_table.csv,parameter=sigma_window; value=126; window=validation; col=mdd,report
+"TableSensitivity[Risk, 126 days;validation cap_f30_days_share]",1.00000,1.0,results/D3_sensitivity/sensitivity_table.csv,parameter=sigma_window; value=126; window=validation; col=cap_f30_days_share,report
+"TableSensitivity[Cap, 15\%;design ann_ret]",0.01767,0.01766982234,results/D3_sensitivity/sensitivity_table.csv,parameter=cap_f30; value=0.15; window=design; col=ann_ret,report
+"TableSensitivity[Cap, 15\%;design sharpe]",0.62613,0.6261285329,results/D3_sensitivity/sensitivity_table.csv,parameter=cap_f30; value=0.15; window=design; col=sharpe,report
+"TableSensitivity[Cap, 15\%;design mdd]",$-$0.11525,-0.1152529911,results/D3_sensitivity/sensitivity_table.csv,parameter=cap_f30; value=0.15; window=design; col=mdd,report
+"TableSensitivity[Cap, 15\%;design cap_f30_days_share]",1.00000,1.0,results/D3_sensitivity/sensitivity_table.csv,parameter=cap_f30; value=0.15; window=design; col=cap_f30_days_share,report
+"TableSensitivity[Cap, 15\%;validation ann_ret]",$-$0.05894,-0.05894047413,results/D3_sensitivity/sensitivity_table.csv,parameter=cap_f30; value=0.15; window=validation; col=ann_ret,report
+"TableSensitivity[Cap, 15\%;validation sharpe]",$-$1.70678,-1.706781035,results/D3_sensitivity/sensitivity_table.csv,parameter=cap_f30; value=0.15; window=validation; col=sharpe,report
+"TableSensitivity[Cap, 15\%;validation mdd]",$-$0.12320,-0.1232033131,results/D3_sensitivity/sensitivity_table.csv,parameter=cap_f30; value=0.15; window=validation; col=mdd,report
+"TableSensitivity[Cap, 15\%;validation cap_f30_days_share]",1.00000,1.0,results/D3_sensitivity/sensitivity_table.csv,parameter=cap_f30; value=0.15; window=validation; col=cap_f30_days_share,report
+"TableSensitivity[Cap, 35\%;design ann_ret]",0.04092,0.04091733799,results/D3_sensitivity/sensitivity_table.csv,parameter=cap_f30; value=0.35; window=design; col=ann_ret,report
+"TableSensitivity[Cap, 35\%;design sharpe]",0.62280,0.6228047896,results/D3_sensitivity/sensitivity_table.csv,parameter=cap_f30; value=0.35; window=design; col=sharpe,report
+"TableSensitivity[Cap, 35\%;design mdd]",$-$0.25208,-0.252077718,results/D3_sensitivity/sensitivity_table.csv,parameter=cap_f30; value=0.35; window=design; col=mdd,report
+"TableSensitivity[Cap, 35\%;design cap_f30_days_share]",0.97925,0.9792494481,results/D3_sensitivity/sensitivity_table.csv,parameter=cap_f30; value=0.35; window=design; col=cap_f30_days_share,report
+"TableSensitivity[Cap, 35\%;validation ann_ret]",$-$0.13710,-0.1371008603,results/D3_sensitivity/sensitivity_table.csv,parameter=cap_f30; value=0.35; window=validation; col=ann_ret,report
+"TableSensitivity[Cap, 35\%;validation sharpe]",$-$1.70452,-1.70452301,results/D3_sensitivity/sensitivity_table.csv,parameter=cap_f30; value=0.35; window=validation; col=sharpe,report
+"TableSensitivity[Cap, 35\%;validation mdd]",$-$0.26584,-0.2658387854,results/D3_sensitivity/sensitivity_table.csv,parameter=cap_f30; value=0.35; window=validation; col=mdd,report
+"TableSensitivity[Cap, 35\%;validation cap_f30_days_share]",0.92247,0.9224652087,results/D3_sensitivity/sensitivity_table.csv,parameter=cap_f30; value=0.35; window=validation; col=cap_f30_days_share,report
+"TableSensitivity[Target, 8\%;design ann_ret]",0.02944,0.02943590065,results/D3_sensitivity/sensitivity_table.csv,parameter=vol_target; value=0.08; window=design; col=ann_ret,report
+"TableSensitivity[Target, 8\%;design sharpe]",0.62589,0.6258881155,results/D3_sensitivity/sensitivity_table.csv,parameter=vol_target; value=0.08; window=design; col=sharpe,report
+"TableSensitivity[Target, 8\%;design mdd]",$-$0.18599,-0.1859865012,results/D3_sensitivity/sensitivity_table.csv,parameter=vol_target; value=0.08; window=design; col=mdd,report
+"TableSensitivity[Target, 8\%;design cap_f30_days_share]",0.99382,0.9938189845,results/D3_sensitivity/sensitivity_table.csv,parameter=vol_target; value=0.08; window=design; col=cap_f30_days_share,report
+"TableSensitivity[Target, 8\%;validation ann_ret]",$-$0.09823,-0.09823412355,results/D3_sensitivity/sensitivity_table.csv,parameter=vol_target; value=0.08; window=validation; col=ann_ret,report
+"TableSensitivity[Target, 8\%;validation sharpe]",$-$1.70678,-1.706781035,results/D3_sensitivity/sensitivity_table.csv,parameter=vol_target; value=0.08; window=validation; col=sharpe,report
+"TableSensitivity[Target, 8\%;validation mdd]",$-$0.19768,-0.1976766946,results/D3_sensitivity/sensitivity_table.csv,parameter=vol_target; value=0.08; window=validation; col=mdd,report
+"TableSensitivity[Target, 8\%;validation cap_f30_days_share]",1.00000,1.0,results/D3_sensitivity/sensitivity_table.csv,parameter=vol_target; value=0.08; window=validation; col=cap_f30_days_share,report
+"TableSensitivity[Target, 12\%;design ann_ret]",0.02945,0.0294497039,results/D3_sensitivity/sensitivity_table.csv,parameter=vol_target; value=0.12; window=design; col=ann_ret,report
+"TableSensitivity[Target, 12\%;design sharpe]",0.62613,0.6261285329,results/D3_sensitivity/sensitivity_table.csv,parameter=vol_target; value=0.12; window=design; col=sharpe,report
+"TableSensitivity[Target, 12\%;design mdd]",$-$0.18599,-0.1859865012,results/D3_sensitivity/sensitivity_table.csv,parameter=vol_target; value=0.12; window=design; col=mdd,report
+"TableSensitivity[Target, 12\%;design cap_f30_days_share]",1.00000,1.0,results/D3_sensitivity/sensitivity_table.csv,parameter=vol_target; value=0.12; window=design; col=cap_f30_days_share,report
+"TableSensitivity[Target, 12\%;validation ann_ret]",$-$0.09823,-0.09823412355,results/D3_sensitivity/sensitivity_table.csv,parameter=vol_target; value=0.12; window=validation; col=ann_ret,report
+"TableSensitivity[Target, 12\%;validation sharpe]",$-$1.70678,-1.706781035,results/D3_sensitivity/sensitivity_table.csv,parameter=vol_target; value=0.12; window=validation; col=sharpe,report
+"TableSensitivity[Target, 12\%;validation mdd]",$-$0.19768,-0.1976766946,results/D3_sensitivity/sensitivity_table.csv,parameter=vol_target; value=0.12; window=validation; col=mdd,report
+"TableSensitivity[Target, 12\%;validation cap_f30_days_share]",1.00000,1.0,results/D3_sensitivity/sensitivity_table.csv,parameter=vol_target; value=0.12; window=validation; col=cap_f30_days_share,report
+TableSensitivity[Daily;design ann_ret],0.02874,0.02873954936,results/D3_sensitivity/sensitivity_table.csv,parameter=refresh; value=daily; window=design; col=ann_ret,report
+TableSensitivity[Daily;design sharpe],0.61613,0.6161336621,results/D3_sensitivity/sensitivity_table.csv,parameter=refresh; value=daily; window=design; col=sharpe,report
+TableSensitivity[Daily;design mdd],$-$0.18558,-0.1855768951,results/D3_sensitivity/sensitivity_table.csv,parameter=refresh; value=daily; window=design; col=mdd,report
+TableSensitivity[Daily;design cap_f30_days_share],1.00000,1.0,results/D3_sensitivity/sensitivity_table.csv,parameter=refresh; value=daily; window=design; col=cap_f30_days_share,report
+TableSensitivity[Daily;validation ann_ret],$-$0.10353,-0.1035266746,results/D3_sensitivity/sensitivity_table.csv,parameter=refresh; value=daily; window=validation; col=ann_ret,report
+TableSensitivity[Daily;validation sharpe],$-$1.78896,-1.788960646,results/D3_sensitivity/sensitivity_table.csv,parameter=refresh; value=daily; window=validation; col=sharpe,report
+TableSensitivity[Daily;validation mdd],$-$0.20562,-0.2056157029,results/D3_sensitivity/sensitivity_table.csv,parameter=refresh; value=daily; window=validation; col=mdd,report
+TableSensitivity[Daily;validation cap_f30_days_share],1.00000,1.0,results/D3_sensitivity/sensitivity_table.csv,parameter=refresh; value=daily; window=validation; col=cap_f30_days_share,report
+TableSensitivity[Biweekly;design ann_ret],0.02924,0.02923959438,results/D3_sensitivity/sensitivity_table.csv,parameter=refresh; value=biweekly; window=design; col=ann_ret,report
+TableSensitivity[Biweekly;design sharpe],0.62114,0.6211439258,results/D3_sensitivity/sensitivity_table.csv,parameter=refresh; value=biweekly; window=design; col=sharpe,report
+TableSensitivity[Biweekly;design mdd],$-$0.19278,-0.1927792013,results/D3_sensitivity/sensitivity_table.csv,parameter=refresh; value=biweekly; window=design; col=mdd,report
+TableSensitivity[Biweekly;design cap_f30_days_share],1.00000,1.0,results/D3_sensitivity/sensitivity_table.csv,parameter=refresh; value=biweekly; window=design; col=cap_f30_days_share,report
+TableSensitivity[Biweekly;validation ann_ret],$-$0.09771,-0.09771274047,results/D3_sensitivity/sensitivity_table.csv,parameter=refresh; value=biweekly; window=validation; col=ann_ret,report
+TableSensitivity[Biweekly;validation sharpe],$-$1.69615,-1.696154611,results/D3_sensitivity/sensitivity_table.csv,parameter=refresh; value=biweekly; window=validation; col=sharpe,report
+TableSensitivity[Biweekly;validation mdd],$-$0.19923,-0.1992330089,results/D3_sensitivity/sensitivity_table.csv,parameter=refresh; value=biweekly; window=validation; col=mdd,report
+TableSensitivity[Biweekly;validation cap_f30_days_share],1.00000,1.0,results/D3_sensitivity/sensitivity_table.csv,parameter=refresh; value=biweekly; window=validation; col=cap_f30_days_share,report
+QaDesignN,"2{,}265",2265,results/D3_sensitivity/sensitivity_table.csv,parameter=baseline; window=design; col=n_days,report
+QaDesignStart,2008-01-04,2008-01-04,results/D3_sensitivity/sensitivity_table.csv,parameter=baseline; window=design; col=start,report
+QaDesignTurn,4.21760,4.217598596,results/D3_sensitivity/sensitivity_table.csv,parameter=baseline; window=design; col=turnover_ann,report
+QaValidationN,503,503,results/D3_sensitivity/sensitivity_table.csv,parameter=baseline; window=validation; col=n_days,report
+QaValidationStart,2017-01-03,2017-01-03,results/D3_sensitivity/sensitivity_table.csv,parameter=baseline; window=validation; col=start,
+QaValidationTurn,4.25595,4.25595358,results/D3_sensitivity/sensitivity_table.csv,parameter=baseline; window=validation; col=turnover_ann,report
+TableAttribution[Full held-out;contrib_f30_ann],0.13004,0.1300401141489689,results/D4_retro/leg_attribution_subperiods.csv,window=full_heldout; col=contrib_f30_ann,report
+TableAttribution[Full held-out;contrib_f90_ann],$-$0.03399,-0.0339938074010685,results/D4_retro/leg_attribution_subperiods.csv,window=full_heldout; col=contrib_f90_ann,report
+TableAttribution[Full held-out;contrib_spy_ann],$-$0.00849,-0.0084862758083652,results/D4_retro/leg_attribution_subperiods.csv,window=full_heldout; col=contrib_spy_ann,report
+TableAttribution[Full held-out;ann_return_arith],0.08756,0.0875600310611885,results/D4_retro/subperiod_metrics.csv,window=full_heldout; col=ann_return_arith,report
+TableAttribution[Full held-out;ann_vol],0.06004,0.0600443192644582,results/D4_retro/subperiod_metrics.csv,window=full_heldout; col=ann_vol,report
+TableAttribution[Full held-out;sharpe_rf0],1.45826,1.4582567032784668,results/D4_retro/subperiod_metrics.csv,window=full_heldout; col=sharpe_rf0,report
+TableAttribution[Excluding 2020;contrib_f30_ann],0.19675,0.196748889154054,results/D4_retro/leg_attribution_subperiods.csv,window=ex_2020; col=contrib_f30_ann,report
+TableAttribution[Excluding 2020;contrib_f90_ann],$-$0.14218,-0.1421795622332279,results/D4_retro/leg_attribution_subperiods.csv,window=ex_2020; col=contrib_f90_ann,report
+TableAttribution[Excluding 2020;contrib_spy_ann],$-$0.00750,-0.007496623574684,results/D4_retro/leg_attribution_subperiods.csv,window=ex_2020; col=contrib_spy_ann,report
+TableAttribution[Excluding 2020;ann_return_arith],0.04707,0.0470727035383783,results/D4_retro/subperiod_metrics.csv,window=ex_2020; col=ann_return_arith,report
+TableAttribution[Excluding 2020;ann_vol],0.04066,0.040655893499155,results/D4_retro/subperiod_metrics.csv,window=ex_2020; col=ann_vol,report
+TableAttribution[Excluding 2020;sharpe_rf0],1.15783,1.1578322227589648,results/D4_retro/subperiod_metrics.csv,window=ex_2020; col=sharpe_rf0,report
+TableAttribution[2020;contrib_f30_ann],$-$0.16263,-0.1626347485215626,results/D4_retro/leg_attribution_subperiods.csv,window=only_2020; col=contrib_f30_ann,report
+TableAttribution[2020;contrib_f90_ann],0.44066,0.4406551564870621,results/D4_retro/leg_attribution_subperiods.csv,window=only_2020; col=contrib_f90_ann,report
+TableAttribution[2020;contrib_spy_ann],$-$0.01283,-0.0128282282960571,results/D4_retro/leg_attribution_subperiods.csv,window=only_2020; col=contrib_spy_ann,report
+TableAttribution[2020;ann_return_arith],0.26519,0.2651921794814229,results/D4_retro/subperiod_metrics.csv,window=only_2020; col=ann_return_arith,report
+TableAttribution[2020;ann_vol],0.10981,0.1098064580828764,results/D4_retro/subperiod_metrics.csv,window=only_2020; col=ann_vol,report
+TableAttribution[2020;sharpe_rf0],2.41509,2.415087273658066,results/D4_retro/subperiod_metrics.csv,window=only_2020; col=sharpe_rf0,report
+TableAttribution[2019--2021;contrib_f30_ann],0.11302,0.1130213889723178,results/D4_retro/leg_attribution_subperiods.csv,window=2019_2021; col=contrib_f30_ann,report
+TableAttribution[2019--2021;contrib_f90_ann],0.05148,0.0514847351641392,results/D4_retro/leg_attribution_subperiods.csv,window=2019_2021; col=contrib_f90_ann,report
+TableAttribution[2019--2021;contrib_spy_ann],$-$0.01334,-0.0133407609627126,results/D4_retro/leg_attribution_subperiods.csv,window=2019_2021; col=contrib_spy_ann,report
+TableAttribution[2019--2021;ann_return_arith],0.15117,0.1511653632491413,results/D4_retro/subperiod_metrics.csv,window=2019_2021; col=ann_return_arith,report
+TableAttribution[2019--2021;ann_vol],0.07325,0.0732466986362395,results/D4_retro/subperiod_metrics.csv,window=2019_2021; col=ann_vol,report
+TableAttribution[2019--2021;sharpe_rf0],2.06378,2.0637839802154696,results/D4_retro/subperiod_metrics.csv,window=2019_2021; col=sharpe_rf0,report
+TableAttribution[2019 and 2021;contrib_f30_ann],0.25140,0.2513963944999999,results/D4_retro/leg_attribution_subperiods.csv,window=2019_2021_ex_2020; col=contrib_f30_ann,report
+TableAttribution[2019 and 2021;contrib_f90_ann],$-$0.14387,-0.1438726390316931,results/D4_retro/leg_attribution_subperiods.csv,window=2019_2021_ex_2020; col=contrib_f90_ann,report
+TableAttribution[2019 and 2021;contrib_spy_ann],$-$0.01360,-0.0135980442259346,results/D4_retro/leg_attribution_subperiods.csv,window=2019_2021_ex_2020; col=contrib_spy_ann,report
+TableAttribution[2019 and 2021;ann_return_arith],0.09393,0.0939257114499999,results/D4_retro/subperiod_metrics.csv,window=2019_2021_ex_2020; col=ann_return_arith,report
+TableAttribution[2019 and 2021;ann_vol],0.04454,0.0445412596571351,results/D4_retro/subperiod_metrics.csv,window=2019_2021_ex_2020; col=ann_vol,report
+TableAttribution[2019 and 2021;sharpe_rf0],2.10873,2.108734961090259,results/D4_retro/subperiod_metrics.csv,window=2019_2021_ex_2020; col=sharpe_rf0,report
+TableAttribution[2022--May 2024;contrib_f30_ann],0.15130,0.1512994787673267,results/D4_retro/leg_attribution_subperiods.csv,window=2022-01_2024-05; col=contrib_f30_ann,report
+TableAttribution[2022--May 2024;contrib_f90_ann],$-$0.14077,-0.1407714587572767,results/D4_retro/leg_attribution_subperiods.csv,window=2022-01_2024-05; col=contrib_f90_ann,report
+TableAttribution[2022--May 2024;contrib_spy_ann],$-$0.00242,-0.0024221747162182,results/D4_retro/leg_attribution_subperiods.csv,window=2022-01_2024-05; col=contrib_spy_ann,report
+TableAttribution[2022--May 2024;ann_return_arith],0.00811,0.0081058454732673,results/D4_retro/subperiod_metrics.csv,window=2022-01_2024-05; col=ann_return_arith,report
+TableAttribution[2022--May 2024;ann_vol],0.03697,0.0369746941347138,results/D4_retro/subperiod_metrics.csv,window=2022-01_2024-05; col=ann_vol,report
+TableAttribution[2022--May 2024;sharpe_rf0],0.21923,0.2192268431953603,results/D4_retro/subperiod_metrics.csv,window=2022-01_2024-05; col=sharpe_rf0,report
+QaExSharpe,1.15783,1.1578322227589648,results/D4_retro/subperiod_metrics.csv,window=ex_2020; col=sharpe_rf0,report
+QaLateSharpe,0.21923,0.2192268431953603,results/D4_retro/subperiod_metrics.csv,window=2022-01_2024-05; col=sharpe_rf0,report
+QaShare,0.56219,0.5621852811705685,results/D4_retro/subperiod_metrics.csv,sum_daily_ret: only_2020 / full_heldout,report
+QaLateFront,15.13,0.1512994787673267,results/D4_retro/leg_attribution_subperiods.csv,window=2022-01_2024-05; col=contrib_f30_ann; percentage points,report
+QaLateBack,$-$14.08,-0.1407714587572767,results/D4_retro/leg_attribution_subperiods.csv,window=2022-01_2024-05; col=contrib_f90_ann; percentage points,report
+QaLateEquity,$-$0.24,-0.0024221747162182,results/D4_retro/leg_attribution_subperiods.csv,window=2022-01_2024-05; col=contrib_spy_ann; percentage points,report
+QaLateTotal,0.81,0.0081058452938316,results/D4_retro/leg_attribution_subperiods.csv,window=2022-01_2024-05; col=contrib_total_ann; percentage points,report
+QaCapDays,0.95011,0.9501100513573,results/D4_retro/cap_binding.csv,window=heldout; col=share_invested_days_wf30_at_cap,report
+QaCapResets,0.94954,0.9495412844036696,results/D4_retro/cap_binding.csv,window=heldout; col=share_refresh_engine_wf30_at_cap,report
+QaResetN,218,218,results/D4_retro/cap_binding.csv,window=heldout; col=n_refresh_entry_decisions,report
+QaRiskN,208,208,results/D4_retro/cap_binding.csv,window=heldout; col=n_derived,report
+QaRawGross,0.28365,0.2836538461538461,results/D4_retro/cap_binding.csv,window=heldout; col=share_refresh_gross_cap_exceeded_derived,report
+QaScale,0.60758,0.6075786619537183,results/D4_retro/refresh_level_derived.csv,window=heldout; median nonmissing k_unconstrained,report
+QaRisk,0.04115,0.04114699544632215,results/D4_retro/refresh_level_derived.csv,window=heldout; median nonmissing exante_vol_at_refresh,report
+QaActivityLow,1.05,1.05,results/D2/config.json,pdv_config.a2_bounds[0],report
+QaShiftHigh,0.25,0.25,results/D2/config.json,pdv_config.d_bounds[1],report
+SummaryTable[P2 base;ann_return_arith],0.08756,0.08756003,results/D2/metrics.csv,series=P2 base; window=heldout; col=ann_return_arith,report
+SummaryTable[P2 base;ann_vol],0.06004,0.06004432,results/D2/metrics.csv,series=P2 base; window=heldout; col=ann_vol,report
+SummaryTable[P2 base;sharpe_rf0],1.45826,1.4582567,results/D2/metrics.csv,series=P2 base; window=heldout; col=sharpe_rf0,report
+SummaryTable[P2 base;max_drawdown],$-$0.03683,-0.0368291,results/D2/metrics.csv,series=P2 base; window=heldout; col=max_drawdown,report
+SummaryTable[P2 one-session delay;ann_return_arith],0.08356,0.08356354,results/D2/metrics.csv,series=P2 delay1; window=heldout; col=ann_return_arith,report
+SummaryTable[P2 one-session delay;ann_vol],0.06172,0.06172282,results/D2/metrics.csv,series=P2 delay1; window=heldout; col=ann_vol,report
+SummaryTable[P2 one-session delay;sharpe_rf0],1.35385,1.35385159,results/D2/metrics.csv,series=P2 delay1; window=heldout; col=sharpe_rf0,report
+SummaryTable[P2 one-session delay;max_drawdown],$-$0.05951,-0.05951076,results/D2/metrics.csv,series=P2 delay1; window=heldout; col=max_drawdown,report
+SummaryTable[P2 net 5 bp (proxy);ann_return_arith],0.08538,0.08537902,results/D2/metrics.csv,series=P2 base net 5bp (turnover proxy); window=heldout; col=ann_return_arith,report
+SummaryTable[P2 net 5 bp (proxy);ann_vol],0.06004,0.06004258,results/D2/metrics.csv,series=P2 base net 5bp (turnover proxy); window=heldout; col=ann_vol,report
+SummaryTable[P2 net 5 bp (proxy);sharpe_rf0],1.42197,1.42197464,results/D2/metrics.csv,series=P2 base net 5bp (turnover proxy); window=heldout; col=sharpe_rf0,report
+SummaryTable[P2 net 5 bp (proxy);max_drawdown],$-$0.03696,-0.03695715,results/D2/metrics.csv,series=P2 base net 5bp (turnover proxy); window=heldout; col=max_drawdown,report
+SummaryTable[P2 net 10 bp (proxy);ann_return_arith],0.08320,0.08319801,results/D2/metrics.csv,series=P2 base net 10bp (turnover proxy); window=heldout; col=ann_return_arith,report
+SummaryTable[P2 net 10 bp (proxy);ann_vol],0.06004,0.06004115,results/D2/metrics.csv,series=P2 base net 10bp (turnover proxy); window=heldout; col=ann_vol,report
+SummaryTable[P2 net 10 bp (proxy);sharpe_rf0],1.38568,1.38568302,results/D2/metrics.csv,series=P2 base net 10bp (turnover proxy); window=heldout; col=sharpe_rf0,report
+SummaryTable[P2 net 10 bp (proxy);max_drawdown],$-$0.03709,-0.03708519,results/D2/metrics.csv,series=P2 base net 10bp (turnover proxy); window=heldout; col=max_drawdown,report
+TableMain[P2 (flagship);ann_return_arith],0.08756,0.08756003,results/D2/metrics.csv,series=P2 base; window=heldout; col=ann_return_arith,report
+TableMain[P2 (flagship);ann_vol],0.06004,0.06004432,results/D2/metrics.csv,series=P2 base; window=heldout; col=ann_vol,report
+TableMain[P2 (flagship);sharpe_rf0],1.45826,1.4582567,results/D2/metrics.csv,series=P2 base; window=heldout; col=sharpe_rf0,report
+TableMain[P2 (flagship);max_drawdown],$-$0.03683,-0.0368291,results/D2/metrics.csv,series=P2 base; window=heldout; col=max_drawdown,report
+TableMain[P2 (flagship);share_days_invested],1.00000,1.0,results/D2/metrics.csv,series=P2 base; window=heldout; col=share_days_invested,report
+TableMain[P2 (flagship);turnover_proxy_drift_adj_annual],4.36202,4.36202394,results/D2/metrics.csv,series=P2 base; window=heldout; col=turnover_proxy_drift_adj_annual,report
+TableMain[P1 (inversion gate);ann_return_arith],0.00172,0.00171562,results/D2/metrics.csv,series=P1 base; window=heldout; col=ann_return_arith,report
+TableMain[P1 (inversion gate);ann_vol],0.08577,0.08577386,results/D2/metrics.csv,series=P1 base; window=heldout; col=ann_vol,report
+TableMain[P1 (inversion gate);sharpe_rf0],0.02000,0.02000166,results/D2/metrics.csv,series=P1 base; window=heldout; col=sharpe_rf0,report
+TableMain[P1 (inversion gate);max_drawdown],$-$0.19984,-0.19983589,results/D2/metrics.csv,series=P1 base; window=heldout; col=max_drawdown,report
+TableMain[P1 (inversion gate);share_days_invested],0.84960,0.84959648,results/D2/metrics.csv,series=P1 base; window=heldout; col=share_days_invested,report
+TableMain[P1 (inversion gate);turnover_proxy_drift_adj_annual],18.83091,18.83091486,results/D2/metrics.csv,series=P1 base; window=heldout; col=turnover_proxy_drift_adj_annual,report
+TableMain[P0 (ungated);ann_return_arith],0.01771,0.01770808,results/D2/metrics.csv,series=P0 base; window=heldout; col=ann_return_arith,report
+TableMain[P0 (ungated);ann_vol],0.10661,0.10660899,results/D2/metrics.csv,series=P0 base; window=heldout; col=ann_vol,report
+TableMain[P0 (ungated);sharpe_rf0],0.16610,0.16610309,results/D2/metrics.csv,series=P0 base; window=heldout; col=sharpe_rf0,report
+TableMain[P0 (ungated);max_drawdown],$-$0.23444,-0.23444263,results/D2/metrics.csv,series=P0 base; window=heldout; col=max_drawdown,report
+TableMain[P0 (ungated);share_days_invested],1.00000,1.0,results/D2/metrics.csv,series=P0 base; window=heldout; col=share_days_invested,report
+TableMain[P0 (ungated);turnover_proxy_drift_adj_annual],4.96100,4.96099551,results/D2/metrics.csv,series=P0 base; window=heldout; col=turnover_proxy_drift_adj_annual,report
+TableMain[S1 sample (secondary);ann_return_arith],0.05832,0.05831646,results/D2/metrics.csv,series=S1 sample (flat days = 0); window=heldout; col=ann_return_arith,report
+TableMain[S1 sample (secondary);ann_vol],0.10046,0.10045997,results/D2/metrics.csv,series=S1 sample (flat days = 0); window=heldout; col=ann_vol,report
+TableMain[S1 sample (secondary);sharpe_rf0],0.58049,0.58049445,results/D2/metrics.csv,series=S1 sample (flat days = 0); window=heldout; col=sharpe_rf0,report
+TableMain[S1 sample (secondary);max_drawdown],$-$0.14940,-0.14939505,results/D2/metrics.csv,series=S1 sample (flat days = 0); window=heldout; col=max_drawdown,report
+TableMain[S1 sample (secondary);share_days_invested],0.65444,0.65443874,results/D2/metrics.csv,series=S1 sample (flat days = 0); window=heldout; col=share_days_invested,report
+TableMain[S1 sample (secondary);turnover_proxy_drift_adj_annual],55.72176,55.72176189,results/D2/metrics.csv,series=S1 sample (flat days = 0); window=heldout; col=turnover_proxy_drift_adj_annual,report
+TableMain[SPY buy-and-hold;ann_return_arith],0.17470,0.17469955,results/D2/metrics.csv,series=SPY buy-and-hold; window=heldout; col=ann_return_arith,report
+TableMain[SPY buy-and-hold;ann_vol],0.20404,0.20403858,results/D2/metrics.csv,series=SPY buy-and-hold; window=heldout; col=ann_vol,report
+TableMain[SPY buy-and-hold;sharpe_rf0],0.85621,0.85620846,results/D2/metrics.csv,series=SPY buy-and-hold; window=heldout; col=sharpe_rf0,report
+TableMain[SPY buy-and-hold;max_drawdown],$-$0.33717,-0.33717244,results/D2/metrics.csv,series=SPY buy-and-hold; window=heldout; col=max_drawdown,report
+TableMain[SPY buy-and-hold;share_days_invested],1.00000,1.0,results/D2/metrics.csv,series=SPY buy-and-hold; window=heldout; col=share_days_invested,report
+TableAnnual[2019;P0 base],0.00687,0.00687326,results/D2/annual_returns.csv,year=2019; col=P0 base,report
+TableAnnual[2019;P1 base],$-$0.03243,-0.03243191,results/D2/annual_returns.csv,year=2019; col=P1 base,report
+TableAnnual[2019;P2 base],0.10902,0.10901789,results/D2/annual_returns.csv,year=2019; col=P2 base,report
+TableAnnual[2019;SPY],0.31224,0.31223869,results/D2/annual_returns.csv,year=2019; col=SPY,report
+TableAnnual[2019;S1 sample],$-$0.01363,-0.01363053,results/D2/annual_returns.csv,year=2019; col=S1 sample,report
+TableAnnual[2020;P0 base],$-$0.14346,-0.14346077,results/D2/annual_returns.csv,year=2020; col=P0 base,report
+TableAnnual[2020;P1 base],$-$0.09400,-0.09400383,results/D2/annual_returns.csv,year=2020; col=P1 base,report
+TableAnnual[2020;P2 base],0.29715,0.29714831,results/D2/annual_returns.csv,year=2020; col=P2 base,report
+TableAnnual[2020;SPY],0.18332,0.18331621,results/D2/annual_returns.csv,year=2020; col=SPY,report
+TableAnnual[2020;S1 sample],0.21849,0.21848566,results/D2/annual_returns.csv,year=2020; col=S1 sample,report
+TableAnnual[2021;P0 base],$-$0.05767,-0.05767014,results/D2/annual_returns.csv,year=2021; col=P0 base,report
+TableAnnual[2021;P1 base],$-$0.05563,-0.0556278,results/D2/annual_returns.csv,year=2021; col=P1 base,report
+TableAnnual[2021;P2 base],0.08585,0.08584847,results/D2/annual_returns.csv,year=2021; col=P2 base,report
+TableAnnual[2021;SPY],0.28729,0.28728746,results/D2/annual_returns.csv,year=2021; col=SPY,report
+TableAnnual[2021;S1 sample],$-$0.04381,-0.04380946,results/D2/annual_returns.csv,year=2021; col=S1 sample,report
+TableAnnual[2022;P0 base],0.19226,0.19226461,results/D2/annual_returns.csv,year=2022; col=P0 base,report
+TableAnnual[2022;P1 base],0.17461,0.17460721,results/D2/annual_returns.csv,year=2022; col=P1 base,report
+TableAnnual[2022;P2 base],0.03200,0.0320005,results/D2/annual_returns.csv,year=2022; col=P2 base,report
+TableAnnual[2022;SPY],$-$0.18175,-0.18175368,results/D2/annual_returns.csv,year=2022; col=SPY,report
+TableAnnual[2022;S1 sample],0.08155,0.08154543,results/D2/annual_returns.csv,year=2022; col=S1 sample,report
+TableAnnual[2023;P0 base],0.12238,0.12237564,results/D2/annual_returns.csv,year=2023; col=P0 base,report
+TableAnnual[2023;P1 base],0.04600,0.04599509,results/D2/annual_returns.csv,year=2023; col=P1 base,report
+TableAnnual[2023;P2 base],0.01048,0.01048358,results/D2/annual_returns.csv,year=2023; col=P2 base,report
+TableAnnual[2023;SPY],0.26176,0.26175792,results/D2/annual_returns.csv,year=2023; col=SPY,report
+TableAnnual[2023;S1 sample],0.10331,0.10331415,results/D2/annual_returns.csv,year=2023; col=S1 sample,report
+TableAnnual[2024;P0 base],$-$0.01884,-0.01883627,results/D2/annual_returns.csv,year=2024; col=P0 base,report
+TableAnnual[2024;P1 base],$-$0.02729,-0.02729225,results/D2/annual_returns.csv,year=2024; col=P1 base,report
+TableAnnual[2024;P2 base],$-$0.02379,-0.02378889,results/D2/annual_returns.csv,year=2024; col=P2 base,report
+TableAnnual[2024;SPY],0.11298,0.11297585,results/D2/annual_returns.csv,year=2024; col=SPY,report
+TableAnnual[2024;S1 sample],$-$0.02640,-0.02639877,results/D2/annual_returns.csv,year=2024; col=S1 sample,report
+TableWindows[Design (native dates) & P2;ann_return_arith],0.03609,0.03609041,results/D1b/metrics.csv,series=P2 base; window=design; col=ann_return_arith,report
+TableWindows[Design (native dates) & P2;sharpe_rf0],0.73213,0.73213029,results/D1b/metrics.csv,series=P2 base; window=design; col=sharpe_rf0,report
+TableWindows[Design (native dates) & P2;max_drawdown],$-$0.18599,-0.1859865,results/D1b/metrics.csv,series=P2 base; window=design; col=max_drawdown,report
+TableWindows[Design (native dates) & P2;turnover_proxy_drift_adj_annual],4.35316,4.35316107,results/D1b/metrics.csv,series=P2 base; window=design; col=turnover_proxy_drift_adj_annual,report
+TableWindows[Design (native dates) & P1;ann_return_arith],0.04753,0.04752699,results/D1b/metrics.csv,series=P1 base; window=design; col=ann_return_arith,report
+TableWindows[Design (native dates) & P1;sharpe_rf0],0.61648,0.61647525,results/D1b/metrics.csv,series=P1 base; window=design; col=sharpe_rf0,report
+TableWindows[Design (native dates) & P1;max_drawdown],$-$0.28714,-0.28713849,results/D1b/metrics.csv,series=P1 base; window=design; col=max_drawdown,report
+TableWindows[Design (native dates) & P1;turnover_proxy_drift_adj_annual],15.40134,15.40133878,results/D1b/metrics.csv,series=P1 base; window=design; col=turnover_proxy_drift_adj_annual,report
+TableWindows[Validation 2017--2018 & P2;ann_return_arith],$-$0.09823,-0.09823412,results/D1b/metrics.csv,series=P2 base; window=validation; col=ann_return_arith,report
+TableWindows[Validation 2017--2018 & P2;sharpe_rf0],$-$1.70678,-1.70678104,results/D1b/metrics.csv,series=P2 base; window=validation; col=sharpe_rf0,report
+TableWindows[Validation 2017--2018 & P2;max_drawdown],$-$0.19768,-0.19767669,results/D1b/metrics.csv,series=P2 base; window=validation; col=max_drawdown,report
+TableWindows[Validation 2017--2018 & P2;turnover_proxy_drift_adj_annual],4.25595,4.25595358,results/D1b/metrics.csv,series=P2 base; window=validation; col=turnover_proxy_drift_adj_annual,report
+TableWindows[Validation 2017--2018 & P1;ann_return_arith],$-$0.07025,-0.07024603,results/D1b/metrics.csv,series=P1 base; window=validation; col=ann_return_arith,report
+TableWindows[Validation 2017--2018 & P1;sharpe_rf0],$-$0.90811,-0.90810654,results/D1b/metrics.csv,series=P1 base; window=validation; col=sharpe_rf0,report
+TableWindows[Validation 2017--2018 & P1;max_drawdown],$-$0.18708,-0.18708005,results/D1b/metrics.csv,series=P1 base; window=validation; col=max_drawdown,report
+TableWindows[Validation 2017--2018 & P1;turnover_proxy_drift_adj_annual],21.02550,21.02550449,results/D1b/metrics.csv,series=P1 base; window=validation; col=turnover_proxy_drift_adj_annual,report
+TableWindows[Held-out & P2;ann_return_arith],0.08756,0.08756003,results/D2/metrics.csv,series=P2 base; window=heldout; col=ann_return_arith,report
+TableWindows[Held-out & P2;sharpe_rf0],1.45826,1.4582567,results/D2/metrics.csv,series=P2 base; window=heldout; col=sharpe_rf0,report
+TableWindows[Held-out & P2;max_drawdown],$-$0.03683,-0.0368291,results/D2/metrics.csv,series=P2 base; window=heldout; col=max_drawdown,report
+TableWindows[Held-out & P2;turnover_proxy_drift_adj_annual],4.36202,4.36202394,results/D2/metrics.csv,series=P2 base; window=heldout; col=turnover_proxy_drift_adj_annual,report
+TableWindows[Held-out & P1;ann_return_arith],0.00172,0.00171562,results/D2/metrics.csv,series=P1 base; window=heldout; col=ann_return_arith,report
+TableWindows[Held-out & P1;sharpe_rf0],0.02000,0.02000166,results/D2/metrics.csv,series=P1 base; window=heldout; col=sharpe_rf0,report
+TableWindows[Held-out & P1;max_drawdown],$-$0.19984,-0.19983589,results/D2/metrics.csv,series=P1 base; window=heldout; col=max_drawdown,report
+TableWindows[Held-out & P1;turnover_proxy_drift_adj_annual],18.83091,18.83091486,results/D2/metrics.csv,series=P1 base; window=heldout; col=turnover_proxy_drift_adj_annual,report
+"TableCosts[0 bp, base timing;ann_return_arith]",0.08756,0.08756003,results/D2/metrics.csv,series=P2 base; window=heldout; col=ann_return_arith,report
+"TableCosts[0 bp, base timing;sharpe_rf0]",1.45826,1.4582567,results/D2/metrics.csv,series=P2 base; window=heldout; col=sharpe_rf0,report
+"TableCosts[0 bp, base timing;max_drawdown]",$-$0.03683,-0.0368291,results/D2/metrics.csv,series=P2 base; window=heldout; col=max_drawdown,report
+"TableCosts[0 bp, base timing;turnover_proxy_drift_adj_annual]",4.36202,4.36202394,results/D2/metrics.csv,series=P2 base; window=heldout; col=turnover_proxy_drift_adj_annual,report
+"TableCosts[5 bp, base timing;ann_return_arith]",0.08538,0.08537902,results/D2/metrics.csv,series=P2 base net 5bp (turnover proxy); window=heldout; col=ann_return_arith,report
+"TableCosts[5 bp, base timing;sharpe_rf0]",1.42197,1.42197464,results/D2/metrics.csv,series=P2 base net 5bp (turnover proxy); window=heldout; col=sharpe_rf0,report
+"TableCosts[5 bp, base timing;max_drawdown]",$-$0.03696,-0.03695715,results/D2/metrics.csv,series=P2 base net 5bp (turnover proxy); window=heldout; col=max_drawdown,report
+"TableCosts[5 bp, base timing;turnover_proxy_drift_adj_annual]",4.36202,4.36202394,results/D2/metrics.csv,series=P2 base net 5bp (turnover proxy); window=heldout; col=turnover_proxy_drift_adj_annual,report
+"TableCosts[10 bp, base timing;ann_return_arith]",0.08320,0.08319801,results/D2/metrics.csv,series=P2 base net 10bp (turnover proxy); window=heldout; col=ann_return_arith,report
+"TableCosts[10 bp, base timing;sharpe_rf0]",1.38568,1.38568302,results/D2/metrics.csv,series=P2 base net 10bp (turnover proxy); window=heldout; col=sharpe_rf0,report
+"TableCosts[10 bp, base timing;max_drawdown]",$-$0.03709,-0.03708519,results/D2/metrics.csv,series=P2 base net 10bp (turnover proxy); window=heldout; col=max_drawdown,report
+"TableCosts[10 bp, base timing;turnover_proxy_drift_adj_annual]",4.36202,4.36202394,results/D2/metrics.csv,series=P2 base net 10bp (turnover proxy); window=heldout; col=turnover_proxy_drift_adj_annual,report
+"TableCosts[0 bp, delay timing;ann_return_arith]",0.08356,0.08356354,results/D2/metrics.csv,series=P2 delay1; window=heldout; col=ann_return_arith,report
+"TableCosts[0 bp, delay timing;sharpe_rf0]",1.35385,1.35385159,results/D2/metrics.csv,series=P2 delay1; window=heldout; col=sharpe_rf0,report
+"TableCosts[0 bp, delay timing;max_drawdown]",$-$0.05951,-0.05951076,results/D2/metrics.csv,series=P2 delay1; window=heldout; col=max_drawdown,report
+"TableCosts[0 bp, delay timing;turnover_proxy_drift_adj_annual]",4.35616,4.35615579,results/D2/metrics.csv,series=P2 delay1; window=heldout; col=turnover_proxy_drift_adj_annual,report
+"TableCosts[5 bp, delay timing;ann_return_arith]",0.08139,0.08138546,results/D2/metrics.csv,series=P2 delay1 net 5bp (turnover proxy); window=heldout; col=ann_return_arith,report
+"TableCosts[5 bp, delay timing;sharpe_rf0]",1.31870,1.31870231,results/D2/metrics.csv,series=P2 delay1 net 5bp (turnover proxy); window=heldout; col=sharpe_rf0,report
+"TableCosts[5 bp, delay timing;max_drawdown]",$-$0.05958,-0.05957592,results/D2/metrics.csv,series=P2 delay1 net 5bp (turnover proxy); window=heldout; col=max_drawdown,report
+"TableCosts[5 bp, delay timing;turnover_proxy_drift_adj_annual]",4.35616,4.35615579,results/D2/metrics.csv,series=P2 delay1 net 5bp (turnover proxy); window=heldout; col=turnover_proxy_drift_adj_annual,report
+"TableCosts[10 bp, delay timing;ann_return_arith]",0.07921,0.07920738,results/D2/metrics.csv,series=P2 delay1 net 10bp (turnover proxy); window=heldout; col=ann_return_arith,report
+"TableCosts[10 bp, delay timing;sharpe_rf0]",1.28354,1.28353926,results/D2/metrics.csv,series=P2 delay1 net 10bp (turnover proxy); window=heldout; col=sharpe_rf0,report
+"TableCosts[10 bp, delay timing;max_drawdown]",$-$0.05964,-0.05964108,results/D2/metrics.csv,series=P2 delay1 net 10bp (turnover proxy); window=heldout; col=max_drawdown,report
+"TableCosts[10 bp, delay timing;turnover_proxy_drift_adj_annual]",4.35616,4.35615579,results/D2/metrics.csv,series=P2 delay1 net 10bp (turnover proxy); window=heldout; col=turnover_proxy_drift_adj_annual,report
+"TableGates[P1, inversion gate;design_common sharpe_rf0]",0.38660,0.38659761,results/D1c/metrics.csv,series=P1 base; window=design_common; col=sharpe_rf0,report
+"TableGates[P1, inversion gate;validation sharpe_rf0]",$-$0.90811,-0.90810654,results/D1c/metrics.csv,series=P1 base; window=validation; col=sharpe_rf0,report
+"TableGates[P1, inversion gate;heldout sharpe_rf0]",0.02000,0.02000166,results/D2/metrics.csv,series=P1 base; window=heldout; col=sharpe_rf0,report
+"TableGates[P1, inversion gate;heldout ann_return_arith]",0.00172,0.00171562,results/D2/metrics.csv,series=P1 base; window=heldout; col=ann_return_arith,report
+"TableGates[P1, inversion gate;heldout max_drawdown]",$-$0.19984,-0.19983589,results/D2/metrics.csv,series=P1 base; window=heldout; col=max_drawdown,report
+"TableGates[P4, forecast gate;design_common sharpe_rf0]",0.58997,0.58997424,results/D1c/metrics.csv,series=P4 base; window=design_common; col=sharpe_rf0,report
+"TableGates[P4, forecast gate;validation sharpe_rf0]",$-$0.69947,-0.69947193,results/D1c/metrics.csv,series=P4 base; window=validation; col=sharpe_rf0,report
+"TableGates[P4, forecast gate;heldout sharpe_rf0]",0.08507,0.08506662,results/D2/metrics.csv,series=P4 base; window=heldout; col=sharpe_rf0,report
+"TableGates[P4, forecast gate;heldout ann_return_arith]",0.00813,0.00813221,results/D2/metrics.csv,series=P4 base; window=heldout; col=ann_return_arith,report
+"TableGates[P4, forecast gate;heldout max_drawdown]",$-$0.20358,-0.20358372,results/D2/metrics.csv,series=P4 base; window=heldout; col=max_drawdown,report
+"TableGates[V1, frequency-matched threshold;design_common sharpe_rf0]",0.22178,0.22178205,results/D1c/metrics.csv,series=V1 base; window=design_common; col=sharpe_rf0,report
+"TableGates[V1, frequency-matched threshold;validation sharpe_rf0]",$-$0.66184,-0.66183552,results/D1c/metrics.csv,series=V1 base; window=validation; col=sharpe_rf0,report
+"TableGates[V1, frequency-matched threshold;heldout sharpe_rf0]",0.16536,0.16536157,results/D2/metrics.csv,series=V1 base; window=heldout; col=sharpe_rf0,report
+"TableGates[V1, frequency-matched threshold;heldout ann_return_arith]",0.01603,0.01603382,results/D2/metrics.csv,series=V1 base; window=heldout; col=ann_return_arith,report
+"TableGates[V1, frequency-matched threshold;heldout max_drawdown]",$-$0.18472,-0.18472352,results/D2/metrics.csv,series=V1 base; window=heldout; col=max_drawdown,report
+"TableGates[V2, either gate closes;design_common sharpe_rf0]",0.69898,0.69897612,results/D1c/metrics.csv,series=V2 base; window=design_common; col=sharpe_rf0,report
+"TableGates[V2, either gate closes;validation sharpe_rf0]",$-$1.07463,-1.07463231,results/D1c/metrics.csv,series=V2 base; window=validation; col=sharpe_rf0,report
+"TableGates[V2, either gate closes;heldout sharpe_rf0]",$-$0.07239,-0.07238874,results/D2/metrics.csv,series=V2 base; window=heldout; col=sharpe_rf0,report
+"TableGates[V2, either gate closes;heldout ann_return_arith]",$-$0.00613,-0.00612759,results/D2/metrics.csv,series=V2 base; window=heldout; col=ann_return_arith,report
+"TableGates[V2, either gate closes;heldout max_drawdown]",$-$0.20552,-0.20552017,results/D2/metrics.csv,series=V2 base; window=heldout; col=max_drawdown,report
+"TableGates[V3, 2016 fit frozen;design_common sharpe_rf0]",0.58997,0.58997424,results/D1c/metrics.csv,series=V3 base; window=design_common; col=sharpe_rf0,report
+"TableGates[V3, 2016 fit frozen;validation sharpe_rf0]",$-$0.81823,-0.81822598,results/D1c/metrics.csv,series=V3 base; window=validation; col=sharpe_rf0,report
+"TableGates[V3, 2016 fit frozen;heldout sharpe_rf0]",0.00698,0.0069799,results/D2/metrics.csv,series=V3 base; window=heldout; col=sharpe_rf0,report
+"TableGates[V3, 2016 fit frozen;heldout ann_return_arith]",0.00066,0.00066064,results/D2/metrics.csv,series=V3 base; window=heldout; col=ann_return_arith,report
+"TableGates[V3, 2016 fit frozen;heldout max_drawdown]",$-$0.22011,-0.22010587,results/D2/metrics.csv,series=V3 base; window=heldout; col=max_drawdown,report
+"TableGates[V4, trailing realized vol;design_common sharpe_rf0]",0.23690,0.23689724,results/D1c/metrics.csv,series=V4 base; window=design_common; col=sharpe_rf0,report
+"TableGates[V4, trailing realized vol;validation sharpe_rf0]",$-$0.85171,-0.8517149,results/D1c/metrics.csv,series=V4 base; window=validation; col=sharpe_rf0,report
+"TableGates[V4, trailing realized vol;heldout sharpe_rf0]",0.03700,0.0369955,results/D2/metrics.csv,series=V4 base; window=heldout; col=sharpe_rf0,report
+"TableGates[V4, trailing realized vol;heldout ann_return_arith]",0.00351,0.00350862,results/D2/metrics.csv,series=V4 base; window=heldout; col=ann_return_arith,report
+"TableGates[V4, trailing realized vol;heldout max_drawdown]",$-$0.24761,-0.24760967,results/D2/metrics.csv,series=V4 base; window=heldout; col=max_drawdown,report
+TableBlend[design w=0.00;ann_return_arith],0.08407,0.0840720575,results/D5_context/blends_monthly.csv,rebalance=monthly; window=design; w=0.00; col=ann_return_arith,report
+TableBlend[design w=0.00;ann_vol],0.21217,0.2121693629,results/D5_context/blends_monthly.csv,rebalance=monthly; window=design; w=0.00; col=ann_vol,report
+TableBlend[design w=0.00;sharpe_rf0],0.39625,0.3962497524,results/D5_context/blends_monthly.csv,rebalance=monthly; window=design; w=0.00; col=sharpe_rf0,report
+TableBlend[design w=0.00;max_drawdown],$-$0.55189,-0.5518944804,results/D5_context/blends_monthly.csv,rebalance=monthly; window=design; w=0.00; col=max_drawdown,report
+TableBlend[design w=0.00;worst_month],$-$0.16519,-0.1651864822,results/D5_context/blends_monthly.csv,rebalance=monthly; window=design; w=0.00; col=worst_month,report
+TableBlend[design w=0.00;cvar5_daily],$-$0.03251,-0.0325137117,results/D5_context/blends_monthly.csv,rebalance=monthly; window=design; w=0.00; col=cvar5_daily,report
+TableBlend[design w=0.00;downside_beta_monthly],1.00000,1.0,results/D5_context/blends_monthly.csv,rebalance=monthly; window=design; w=0.00; col=downside_beta_monthly,report
+TableBlend[design w=0.20;ann_return_arith],0.07245,0.0724509896,results/D5_context/blends_monthly.csv,rebalance=monthly; window=design; w=0.20; col=ann_return_arith,report
+TableBlend[design w=0.20;ann_vol],0.16739,0.1673935796,results/D5_context/blends_monthly.csv,rebalance=monthly; window=design; w=0.20; col=ann_vol,report
+TableBlend[design w=0.20;sharpe_rf0],0.43282,0.4328182106,results/D5_context/blends_monthly.csv,rebalance=monthly; window=design; w=0.20; col=sharpe_rf0,report
+TableBlend[design w=0.20;max_drawdown],$-$0.45930,-0.4592952374,results/D5_context/blends_monthly.csv,rebalance=monthly; window=design; w=0.20; col=max_drawdown,report
+TableBlend[design w=0.20;worst_month],$-$0.13570,-0.135701107,results/D5_context/blends_monthly.csv,rebalance=monthly; window=design; w=0.20; col=worst_month,report
+TableBlend[design w=0.20;cvar5_daily],$-$0.02587,-0.0258681723,results/D5_context/blends_monthly.csv,rebalance=monthly; window=design; w=0.20; col=cvar5_daily,report
+TableBlend[design w=0.20;downside_beta_monthly],0.80655,0.8065527833,results/D5_context/blends_monthly.csv,rebalance=monthly; window=design; w=0.20; col=downside_beta_monthly,report
+TableBlend[validation w=0.00;ann_return_arith],0.08339,0.0833904666,results/D5_context/blends_monthly.csv,rebalance=monthly; window=validation; w=0.00; col=ann_return_arith,report
+TableBlend[validation w=0.00;ann_vol],0.12951,0.1295112872,results/D5_context/blends_monthly.csv,rebalance=monthly; window=validation; w=0.00; col=ann_vol,report
+TableBlend[validation w=0.00;sharpe_rf0],0.64389,0.6438857062,results/D5_context/blends_monthly.csv,rebalance=monthly; window=validation; w=0.00; col=sharpe_rf0,report
+TableBlend[validation w=0.00;max_drawdown],$-$0.19349,-0.1934889816,results/D5_context/blends_monthly.csv,rebalance=monthly; window=validation; w=0.00; col=max_drawdown,report
+TableBlend[validation w=0.00;worst_month],$-$0.08805,-0.0880484049,results/D5_context/blends_monthly.csv,rebalance=monthly; window=validation; w=0.00; col=worst_month,report
+TableBlend[validation w=0.00;cvar5_daily],$-$0.02245,-0.022451564,results/D5_context/blends_monthly.csv,rebalance=monthly; window=validation; w=0.00; col=cvar5_daily,report
+TableBlend[validation w=0.00;downside_beta_monthly],1.00000,1.0,results/D5_context/blends_monthly.csv,rebalance=monthly; window=validation; w=0.00; col=downside_beta_monthly,report
+TableBlend[validation w=0.20;ann_return_arith],0.04683,0.0468347982,results/D5_context/blends_monthly.csv,rebalance=monthly; window=validation; w=0.20; col=ann_return_arith,report
+TableBlend[validation w=0.20;ann_vol],0.10418,0.104175659,results/D5_context/blends_monthly.csv,rebalance=monthly; window=validation; w=0.20; col=ann_vol,report
+TableBlend[validation w=0.20;sharpe_rf0],0.44958,0.4495752523,results/D5_context/blends_monthly.csv,rebalance=monthly; window=validation; w=0.20; col=sharpe_rf0,report
+TableBlend[validation w=0.20;max_drawdown],$-$0.15643,-0.1564321511,results/D5_context/blends_monthly.csv,rebalance=monthly; window=validation; w=0.20; col=max_drawdown,report
+TableBlend[validation w=0.20;worst_month],$-$0.07245,-0.0724465814,results/D5_context/blends_monthly.csv,rebalance=monthly; window=validation; w=0.20; col=worst_month,report
+TableBlend[validation w=0.20;cvar5_daily],$-$0.01841,-0.0184092592,results/D5_context/blends_monthly.csv,rebalance=monthly; window=validation; w=0.20; col=cvar5_daily,report
+TableBlend[validation w=0.20;downside_beta_monthly],0.75572,0.7557242782,results/D5_context/blends_monthly.csv,rebalance=monthly; window=validation; w=0.20; col=downside_beta_monthly,report
+TableBlend[heldout w=0.00;ann_return_arith],0.17470,0.1746995546,results/D5_context/blends_monthly.csv,rebalance=monthly; window=heldout; w=0.00; col=ann_return_arith,report
+TableBlend[heldout w=0.00;ann_vol],0.20404,0.2040385754,results/D5_context/blends_monthly.csv,rebalance=monthly; window=heldout; w=0.00; col=ann_vol,report
+TableBlend[heldout w=0.00;sharpe_rf0],0.85621,0.8562084611,results/D5_context/blends_monthly.csv,rebalance=monthly; window=heldout; w=0.00; col=sharpe_rf0,report
+TableBlend[heldout w=0.00;max_drawdown],$-$0.33717,-0.337172438,results/D5_context/blends_monthly.csv,rebalance=monthly; window=heldout; w=0.00; col=max_drawdown,report
+TableBlend[heldout w=0.00;worst_month],$-$0.12487,-0.1248710744,results/D5_context/blends_monthly.csv,rebalance=monthly; window=heldout; w=0.00; col=worst_month,report
+TableBlend[heldout w=0.00;cvar5_daily],$-$0.03097,-0.030971306,results/D5_context/blends_monthly.csv,rebalance=monthly; window=heldout; w=0.00; col=cvar5_daily,report
+TableBlend[heldout w=0.00;downside_beta_monthly],1.00000,1.0,results/D5_context/blends_monthly.csv,rebalance=monthly; window=heldout; w=0.00; col=downside_beta_monthly,report
+TableBlend[heldout w=0.20;ann_return_arith],0.15655,0.1565503721,results/D5_context/blends_monthly.csv,rebalance=monthly; window=heldout; w=0.20; col=ann_return_arith,report
+TableBlend[heldout w=0.20;ann_vol],0.15946,0.1594564455,results/D5_context/blends_monthly.csv,rebalance=monthly; window=heldout; w=0.20; col=ann_vol,report
+TableBlend[heldout w=0.20;sharpe_rf0],0.98178,0.9817751273,results/D5_context/blends_monthly.csv,rebalance=monthly; window=heldout; w=0.20; col=sharpe_rf0,report
+TableBlend[heldout w=0.20;max_drawdown],$-$0.24595,-0.2459542704,results/D5_context/blends_monthly.csv,rebalance=monthly; window=heldout; w=0.20; col=max_drawdown,report
+TableBlend[heldout w=0.20;worst_month],$-$0.07467,-0.0746675689,results/D5_context/blends_monthly.csv,rebalance=monthly; window=heldout; w=0.20; col=worst_month,report
+TableBlend[heldout w=0.20;cvar5_daily],$-$0.02430,-0.0242967367,results/D5_context/blends_monthly.csv,rebalance=monthly; window=heldout; w=0.20; col=cvar5_daily,report
+TableBlend[heldout w=0.20;downside_beta_monthly],0.68747,0.6874675359,results/D5_context/blends_monthly.csv,rebalance=monthly; window=heldout; w=0.20; col=downside_beta_monthly,report
+TableBlend[full w=0.00;ann_return_arith],0.11301,0.1130085006,results/D5_context/blends_monthly.csv,rebalance=monthly; window=full; w=0.00; col=ann_return_arith,report
+TableBlend[full w=0.00;ann_vol],0.20146,0.2014635697,results/D5_context/blends_monthly.csv,rebalance=monthly; window=full; w=0.00; col=ann_vol,report
+TableBlend[full w=0.00;sharpe_rf0],0.56094,0.5609376466,results/D5_context/blends_monthly.csv,rebalance=monthly; window=full; w=0.00; col=sharpe_rf0,report
+TableBlend[full w=0.00;max_drawdown],$-$0.55189,-0.5518944804,results/D5_context/blends_monthly.csv,rebalance=monthly; window=full; w=0.00; col=max_drawdown,report
+TableBlend[full w=0.00;worst_month],$-$0.16519,-0.1651864822,results/D5_context/blends_monthly.csv,rebalance=monthly; window=full; w=0.00; col=worst_month,report
+TableBlend[full w=0.00;cvar5_daily],$-$0.03107,-0.0310740186,results/D5_context/blends_monthly.csv,rebalance=monthly; window=full; w=0.00; col=cvar5_daily,report
+TableBlend[full w=0.00;downside_beta_monthly],1.00000,1.0,results/D5_context/blends_monthly.csv,rebalance=monthly; window=full; w=0.00; col=downside_beta_monthly,report
+TableBlend[full w=0.20;ann_return_arith],0.09635,0.0963510399,results/D5_context/blends_monthly.csv,rebalance=monthly; window=full; w=0.20; col=ann_return_arith,report
+TableBlend[full w=0.20;ann_vol],0.15862,0.1586167463,results/D5_context/blends_monthly.csv,rebalance=monthly; window=full; w=0.20; col=ann_vol,report
+TableBlend[full w=0.20;sharpe_rf0],0.60745,0.6074455701,results/D5_context/blends_monthly.csv,rebalance=monthly; window=full; w=0.20; col=sharpe_rf0,report
+TableBlend[full w=0.20;max_drawdown],$-$0.45930,-0.4592952374,results/D5_context/blends_monthly.csv,rebalance=monthly; window=full; w=0.20; col=max_drawdown,report
+TableBlend[full w=0.20;worst_month],$-$0.13570,-0.135701107,results/D5_context/blends_monthly.csv,rebalance=monthly; window=full; w=0.20; col=worst_month,report
+TableBlend[full w=0.20;cvar5_daily],$-$0.02468,-0.0246766921,results/D5_context/blends_monthly.csv,rebalance=monthly; window=full; w=0.20; col=cvar5_daily,report
+TableBlend[full w=0.20;downside_beta_monthly],0.77130,0.7712983206,results/D5_context/blends_monthly.csv,rebalance=monthly; window=full; w=0.20; col=downside_beta_monthly,report
+TableStress[GFC;first_date],2008-09-02,2008-09-02,results/D5_context/stress_episodes.csv,episode=GFC; col=first_date,report
+TableStress[GFC;last_date],2008-11-28,2008-11-28,results/D5_context/stress_episodes.csv,episode=GFC; col=last_date,report
+TableStress[GFC;p2_ret],$-$0.02341,-0.0234073435,results/D5_context/stress_episodes.csv,episode=GFC; col=p2_ret,report
+TableStress[GFC;spy_ret],$-$0.29644,-0.2964403342,results/D5_context/stress_episodes.csv,episode=GFC; col=spy_ret,report
+TableStress[GFC;blend20_ret],$-$0.24624,-0.2462402868,results/D5_context/stress_episodes.csv,episode=GFC; col=blend20_ret,report
+TableStress[GFC;p2_maxdd],$-$0.07797,-0.077970995,results/D5_context/stress_episodes.csv,episode=GFC; col=p2_maxdd,report
+TableStress[GFC;spy_maxdd],$-$0.41077,-0.4107717707,results/D5_context/stress_episodes.csv,episode=GFC; col=spy_maxdd,report
+TableStress[GFC;blend20_maxdd],$-$0.34141,-0.3414051228,results/D5_context/stress_episodes.csv,episode=GFC; col=blend20_maxdd,report
+TableStress[US downgrade;first_date],2011-08-01,2011-08-01,results/D5_context/stress_episodes.csv,episode=US downgrade; col=first_date,report
+TableStress[US downgrade;last_date],2011-08-31,2011-08-31,results/D5_context/stress_episodes.csv,episode=US downgrade; col=last_date,report
+TableStress[US downgrade;p2_ret],$-$0.00688,-0.0068820709,results/D5_context/stress_episodes.csv,episode=US downgrade; col=p2_ret,report
+TableStress[US downgrade;spy_ret],$-$0.05498,-0.054975794,results/D5_context/stress_episodes.csv,episode=US downgrade; col=spy_ret,report
+TableStress[US downgrade;blend20_ret],$-$0.04536,-0.0453570494,results/D5_context/stress_episodes.csv,episode=US downgrade; col=blend20_ret,report
+TableStress[US downgrade;p2_maxdd],$-$0.02628,-0.0262800334,results/D5_context/stress_episodes.csv,episode=US downgrade; col=p2_maxdd,report
+TableStress[US downgrade;spy_maxdd],$-$0.13199,-0.1319882446,results/D5_context/stress_episodes.csv,episode=US downgrade; col=spy_maxdd,report
+TableStress[US downgrade;blend20_maxdd],$-$0.10798,-0.107977491,results/D5_context/stress_episodes.csv,episode=US downgrade; col=blend20_maxdd,report
+TableStress[China deval;first_date],2015-08-10,2015-08-10,results/D5_context/stress_episodes.csv,episode=China deval; col=first_date,report
+TableStress[China deval;last_date],2015-08-31,2015-08-31,results/D5_context/stress_episodes.csv,episode=China deval; col=last_date,report
+TableStress[China deval;p2_ret],0.00862,0.0086185232,results/D5_context/stress_episodes.csv,episode=China deval; col=p2_ret,report
+TableStress[China deval;spy_ret],$-$0.04943,-0.0494348238,results/D5_context/stress_episodes.csv,episode=China deval; col=spy_ret,report
+TableStress[China deval;blend20_ret],$-$0.03776,-0.0377624831,results/D5_context/stress_episodes.csv,episode=China deval; col=blend20_ret,report
+TableStress[China deval;p2_maxdd],$-$0.01754,-0.0175432109,results/D5_context/stress_episodes.csv,episode=China deval; col=p2_maxdd,report
+TableStress[China deval;spy_maxdd],$-$0.11074,-0.110736584,results/D5_context/stress_episodes.csv,episode=China deval; col=spy_maxdd,report
+TableStress[China deval;blend20_maxdd],$-$0.08878,-0.0887803014,results/D5_context/stress_episodes.csv,episode=China deval; col=blend20_maxdd,report
+TableStress[Volmageddon;first_date],2018-01-29,2018-01-29,results/D5_context/stress_episodes.csv,episode=Volmageddon; col=first_date,report
+TableStress[Volmageddon;last_date],2018-02-28,2018-02-28,results/D5_context/stress_episodes.csv,episode=Volmageddon; col=last_date,report
+TableStress[Volmageddon;p2_ret],$-$0.05425,-0.0542464898,results/D5_context/stress_episodes.csv,episode=Volmageddon; col=p2_ret,report
+TableStress[Volmageddon;spy_ret],$-$0.05210,-0.052096898,results/D5_context/stress_episodes.csv,episode=Volmageddon; col=spy_ret,report
+TableStress[Volmageddon;blend20_ret],$-$0.05264,-0.0526439914,results/D5_context/stress_episodes.csv,episode=Volmageddon; col=blend20_ret,report
+TableStress[Volmageddon;p2_maxdd],$-$0.05774,-0.0577392183,results/D5_context/stress_episodes.csv,episode=Volmageddon; col=p2_maxdd,report
+TableStress[Volmageddon;spy_maxdd],$-$0.10102,-0.1010186875,results/D5_context/stress_episodes.csv,episode=Volmageddon; col=spy_maxdd,report
+TableStress[Volmageddon;blend20_maxdd],$-$0.08800,-0.0880042043,results/D5_context/stress_episodes.csv,episode=Volmageddon; col=blend20_maxdd,report
+TableStress[Q4 2018;first_date],2018-10-01,2018-10-01,results/D5_context/stress_episodes.csv,episode=Q4 2018; col=first_date,report
+TableStress[Q4 2018;last_date],2018-12-24,2018-12-24,results/D5_context/stress_episodes.csv,episode=Q4 2018; col=last_date,report
+TableStress[Q4 2018;p2_ret],$-$0.00473,-0.004726209,results/D5_context/stress_episodes.csv,episode=Q4 2018; col=p2_ret,report
+TableStress[Q4 2018;spy_ret],$-$0.18922,-0.1892249426,results/D5_context/stress_episodes.csv,episode=Q4 2018; col=spy_ret,report
+TableStress[Q4 2018;blend20_ret],$-$0.15329,-0.1532947183,results/D5_context/stress_episodes.csv,episode=Q4 2018; col=blend20_ret,report
+TableStress[Q4 2018;p2_maxdd],$-$0.02384,-0.023837056,results/D5_context/stress_episodes.csv,episode=Q4 2018; col=p2_maxdd,report
+TableStress[Q4 2018;spy_maxdd],$-$0.19203,-0.1920320368,results/D5_context/stress_episodes.csv,episode=Q4 2018; col=spy_maxdd,report
+TableStress[Q4 2018;blend20_maxdd],$-$0.15562,-0.155617579,results/D5_context/stress_episodes.csv,episode=Q4 2018; col=blend20_maxdd,report
+TableStress[COVID;first_date],2020-02-19,2020-02-19,results/D5_context/stress_episodes.csv,episode=COVID; col=first_date,report
+TableStress[COVID;last_date],2020-03-23,2020-03-23,results/D5_context/stress_episodes.csv,episode=COVID; col=last_date,report
+TableStress[COVID;p2_ret],0.16244,0.1624382445,results/D5_context/stress_episodes.csv,episode=COVID; col=p2_ret,report
+TableStress[COVID;spy_ret],$-$0.33400,-0.3340034536,results/D5_context/stress_episodes.csv,episode=COVID; col=spy_ret,report
+TableStress[COVID;blend20_ret],$-$0.24265,-0.2426520183,results/D5_context/stress_episodes.csv,episode=COVID; col=blend20_ret,report
+TableStress[COVID;p2_maxdd],$-$0.02001,-0.020012935,results/D5_context/stress_episodes.csv,episode=COVID; col=p2_maxdd,report
+TableStress[COVID;spy_maxdd],$-$0.33717,-0.337172438,results/D5_context/stress_episodes.csv,episode=COVID; col=spy_maxdd,report
+TableStress[COVID;blend20_maxdd],$-$0.24595,-0.2459542704,results/D5_context/stress_episodes.csv,episode=COVID; col=blend20_maxdd,report
+TableStress[2022 bear;first_date],2022-01-03,2022-01-03,results/D5_context/stress_episodes.csv,episode=2022 bear; col=first_date,report
+TableStress[2022 bear;last_date],2022-10-12,2022-10-12,results/D5_context/stress_episodes.csv,episode=2022 bear; col=last_date,report
+TableStress[2022 bear;p2_ret],0.02501,0.0250067081,results/D5_context/stress_episodes.csv,episode=2022 bear; col=p2_ret,report
+TableStress[2022 bear;spy_ret],$-$0.24059,-0.2405922887,results/D5_context/stress_episodes.csv,episode=2022 bear; col=spy_ret,report
+TableStress[2022 bear;blend20_ret],$-$0.19102,-0.1910154656,results/D5_context/stress_episodes.csv,episode=2022 bear; col=blend20_ret,report
+TableStress[2022 bear;p2_maxdd],$-$0.02235,-0.0223468874,results/D5_context/stress_episodes.csv,episode=2022 bear; col=p2_maxdd,report
+TableStress[2022 bear;spy_maxdd],$-$0.24496,-0.2449639015,results/D5_context/stress_episodes.csv,episode=2022 bear; col=spy_maxdd,report
+TableStress[2022 bear;blend20_maxdd],$-$0.19495,-0.1949505785,results/D5_context/stress_episodes.csv,episode=2022 bear; col=blend20_maxdd,report
+TableConditions[vix vix<15;full share_days],0.318,0.3180643646,results/D5_context/conditions.csv,condition=vix; bucket=vix<15; window=full; col=share_days,report
+TableConditions[vix vix<15;full ann_mean],$-$0.03913,-0.0391256842,results/D5_context/conditions.csv,condition=vix; bucket=vix<15; window=full; col=ann_mean,report
+TableConditions[vix vix<15;full nw_t_5lag],$-$1.97,-1.9738287012,results/D5_context/conditions.csv,condition=vix; bucket=vix<15; window=full; col=nw_t_5lag,report
+TableConditions[vix vix<15;validation ann_mean],$-$0.11389,-0.1138925604,results/D5_context/conditions.csv,condition=vix; bucket=vix<15; window=validation; col=ann_mean,report
+TableConditions[vix vix<15;validation nw_t_5lag],$-$2.89,-2.8917910911,results/D5_context/conditions.csv,condition=vix; bucket=vix<15; window=validation; col=nw_t_5lag,report
+TableConditions[vix vix<15;heldout ann_mean],0.02817,0.0281725649,results/D5_context/conditions.csv,condition=vix; bucket=vix<15; window=heldout; col=ann_mean,report
+TableConditions[vix vix<15;heldout nw_t_5lag],0.89,0.8931841043,results/D5_context/conditions.csv,condition=vix; bucket=vix<15; window=heldout; col=nw_t_5lag,report
+TableConditions[vix vix15-25;full share_days],0.484,0.4841437632,results/D5_context/conditions.csv,condition=vix; bucket=vix15-25; window=full; col=share_days,report
+TableConditions[vix vix15-25;full ann_mean],0.05050,0.0505014514,results/D5_context/conditions.csv,condition=vix; bucket=vix15-25; window=full; col=ann_mean,report
+TableConditions[vix vix15-25;full nw_t_5lag],3.01,3.0130361316,results/D5_context/conditions.csv,condition=vix; bucket=vix15-25; window=full; col=nw_t_5lag,report
+TableConditions[vix vix15-25;validation ann_mean],$-$0.00834,-0.0083396153,results/D5_context/conditions.csv,condition=vix; bucket=vix15-25; window=validation; col=ann_mean,report
+TableConditions[vix vix15-25;validation nw_t_5lag],$-$0.09,-0.0886125724,results/D5_context/conditions.csv,condition=vix; bucket=vix15-25; window=validation; col=nw_t_5lag,report
+TableConditions[vix vix15-25;heldout ann_mean],0.05296,0.0529557309,results/D5_context/conditions.csv,condition=vix; bucket=vix15-25; window=heldout; col=ann_mean,report
+TableConditions[vix vix15-25;heldout nw_t_5lag],2.17,2.1747233507,results/D5_context/conditions.csv,condition=vix; bucket=vix15-25; window=heldout; col=nw_t_5lag,report
+TableConditions[vix vix>25;full share_days],0.198,0.1977918722,results/D5_context/conditions.csv,condition=vix; bucket=vix>25; window=full; col=share_days,report
+TableConditions[vix vix>25;full ann_mean],0.12484,0.1248425357,results/D5_context/conditions.csv,condition=vix; bucket=vix>25; window=full; col=ann_mean,report
+TableConditions[vix vix>25;full nw_t_5lag],2.50,2.5034841138,results/D5_context/conditions.csv,condition=vix; bucket=vix>25; window=full; col=nw_t_5lag,report
+TableConditions[vix vix>25;validation ann_mean],$-$0.44027,-0.4402734034,results/D5_context/conditions.csv,condition=vix; bucket=vix>25; window=validation; col=ann_mean,report
+TableConditions[vix vix>25;validation nw_t_5lag],$-$1.86,-1.8619280343,results/D5_context/conditions.csv,condition=vix; bucket=vix>25; window=validation; col=nw_t_5lag,report
+TableConditions[vix vix>25;heldout ann_mean],0.23149,0.2314851047,results/D5_context/conditions.csv,condition=vix; bucket=vix>25; window=heldout; col=ann_mean,report
+TableConditions[vix vix>25;heldout nw_t_5lag],2.21,2.2068689777,results/D5_context/conditions.csv,condition=vix; bucket=vix>25; window=heldout; col=nw_t_5lag,report
+TableConditions[c2 steep_contango;full share_days],0.644,0.6441155743,results/D5_context/conditions.csv,condition=c2; bucket=steep_contango; window=full; col=share_days,report
+TableConditions[c2 steep_contango;full ann_mean],$-$0.01198,-0.0119813264,results/D5_context/conditions.csv,condition=c2; bucket=steep_contango; window=full; col=ann_mean,report
+TableConditions[c2 steep_contango;full nw_t_5lag],$-$0.83,-0.8266456551,results/D5_context/conditions.csv,condition=c2; bucket=steep_contango; window=full; col=nw_t_5lag,report
+TableConditions[c2 steep_contango;validation ann_mean],$-$0.13462,-0.1346215845,results/D5_context/conditions.csv,condition=c2; bucket=steep_contango; window=validation; col=ann_mean,report
+TableConditions[c2 steep_contango;validation nw_t_5lag],$-$3.15,-3.1502063894,results/D5_context/conditions.csv,condition=c2; bucket=steep_contango; window=validation; col=nw_t_5lag,report
+TableConditions[c2 steep_contango;heldout ann_mean],0.02845,0.028449628,results/D5_context/conditions.csv,condition=c2; bucket=steep_contango; window=heldout; col=ann_mean,report
+TableConditions[c2 steep_contango;heldout nw_t_5lag],1.32,1.3245393907,results/D5_context/conditions.csv,condition=c2; bucket=steep_contango; window=heldout; col=nw_t_5lag,report
+TableConditions[c2 mild_contango;full share_days],0.178,0.177589852,results/D5_context/conditions.csv,condition=c2; bucket=mild_contango; window=full; col=share_days,report
+TableConditions[c2 mild_contango;full ann_mean],0.09177,0.091766316,results/D5_context/conditions.csv,condition=c2; bucket=mild_contango; window=full; col=ann_mean,report
+TableConditions[c2 mild_contango;full nw_t_5lag],2.72,2.7245451589,results/D5_context/conditions.csv,condition=c2; bucket=mild_contango; window=full; col=nw_t_5lag,report
+TableConditions[c2 mild_contango;validation ann_mean],$-$0.06032,-0.0603174242,results/D5_context/conditions.csv,condition=c2; bucket=mild_contango; window=validation; col=ann_mean,report
+TableConditions[c2 mild_contango;validation nw_t_5lag],$-$0.56,-0.5586004049,results/D5_context/conditions.csv,condition=c2; bucket=mild_contango; window=validation; col=nw_t_5lag,report
+TableConditions[c2 mild_contango;heldout ann_mean],0.04488,0.0448796672,results/D5_context/conditions.csv,condition=c2; bucket=mild_contango; window=heldout; col=ann_mean,report
+TableConditions[c2 mild_contango;heldout nw_t_5lag],0.79,0.7862892594,results/D5_context/conditions.csv,condition=c2; bucket=mild_contango; window=heldout; col=nw_t_5lag,report
+TableConditions[c2 backwardation;full share_days],0.178,0.1782945736,results/D5_context/conditions.csv,condition=c2; bucket=backwardation; window=full; col=share_days,report
+TableConditions[c2 backwardation;full ann_mean],0.15771,0.1577103979,results/D5_context/conditions.csv,condition=c2; bucket=backwardation; window=full; col=ann_mean,report
+TableConditions[c2 backwardation;full nw_t_5lag],2.88,2.8826146227,results/D5_context/conditions.csv,condition=c2; bucket=backwardation; window=full; col=nw_t_5lag,report
+TableConditions[c2 backwardation;validation ann_mean],0.02937,0.0293736526,results/D5_context/conditions.csv,condition=c2; bucket=backwardation; window=validation; col=ann_mean,report
+TableConditions[c2 backwardation;validation nw_t_5lag],0.19,0.1860924238,results/D5_context/conditions.csv,condition=c2; bucket=backwardation; window=validation; col=nw_t_5lag,report
+TableConditions[c2 backwardation;heldout ann_mean],0.37138,0.3713837217,results/D5_context/conditions.csv,condition=c2; bucket=backwardation; window=heldout; col=ann_mean,report
+TableConditions[c2 backwardation;heldout nw_t_5lag],2.68,2.6794554447,results/D5_context/conditions.csv,condition=c2; bucket=backwardation; window=heldout; col=nw_t_5lag,report
+TableConditions[vvix below;full share_days],0.346,0.3457834156,results/D5_context/conditions.csv,condition=vvix; bucket=below; window=full; col=share_days,report
+TableConditions[vvix below;full ann_mean],$-$0.02788,-0.02787959,results/D5_context/conditions.csv,condition=vvix; bucket=below; window=full; col=ann_mean,report
+TableConditions[vvix below;full nw_t_5lag],$-$1.52,-1.5193918965,results/D5_context/conditions.csv,condition=vvix; bucket=below; window=full; col=nw_t_5lag,report
+TableConditions[vvix below;validation ann_mean],$-$0.17001,-0.1700102405,results/D5_context/conditions.csv,condition=vvix; bucket=below; window=validation; col=ann_mean,report
+TableConditions[vvix below;validation nw_t_5lag],$-$1.88,-1.8807711265,results/D5_context/conditions.csv,condition=vvix; bucket=below; window=validation; col=nw_t_5lag,report
+TableConditions[vvix below;heldout ann_mean],$-$0.02473,-0.0247317114,results/D5_context/conditions.csv,condition=vvix; bucket=below; window=heldout; col=ann_mean,report
+TableConditions[vvix below;heldout nw_t_5lag],$-$0.92,-0.9209095161,results/D5_context/conditions.csv,condition=vvix; bucket=below; window=heldout; col=nw_t_5lag,report
+TableConditions[vvix above;full share_days],0.625,0.624853183,results/D5_context/conditions.csv,condition=vvix; bucket=above; window=full; col=share_days,report
+TableConditions[vvix above;full ann_mean],0.06695,0.0669544855,results/D5_context/conditions.csv,condition=vvix; bucket=above; window=full; col=ann_mean,report
+TableConditions[vvix above;full nw_t_5lag],3.41,3.4086871682,results/D5_context/conditions.csv,condition=vvix; bucket=above; window=full; col=nw_t_5lag,report
+TableConditions[vvix above;validation ann_mean],$-$0.08152,-0.0815215473,results/D5_context/conditions.csv,condition=vvix; bucket=above; window=validation; col=ann_mean,report
+TableConditions[vvix above;validation nw_t_5lag],$-$1.85,-1.8466016781,results/D5_context/conditions.csv,condition=vvix; bucket=above; window=validation; col=nw_t_5lag,report
+TableConditions[vvix above;heldout ann_mean],0.14037,0.1403747017,results/D5_context/conditions.csv,condition=vvix; bucket=above; window=heldout; col=ann_mean,report
+TableConditions[vvix above;heldout nw_t_5lag],3.59,3.5885392731,results/D5_context/conditions.csv,condition=vvix; bucket=above; window=heldout; col=nw_t_5lag,report

@@ -1,0 +1,7 @@
+command: cd project && $HOME/.venvs/sys-inv/bin/python src/diagnostics/d5_context.py
+interpreter: /Users/lysanzh/.venvs/sys-inv/bin/python
+python: 3.12.14; numpy 2.5.4; pandas 3.0.6
+utc_timestamp: 2026-12-14T06:27:17.627529+00:00
+script_sha256: 8aa69a0076738b74d146b8159218addb16ed27c2a866962cb207f1315727e762
+checks: 49 PASS, 0 FAIL
+label: retrospective, descriptive

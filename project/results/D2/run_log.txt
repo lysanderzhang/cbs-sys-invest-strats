@@ -1,0 +1,48 @@
+run_utc: 2026-12-13T21:53:01+00:00
+mode: heldout; data end 2024-05-31 (rows after it are never parsed)
+python: /Users/lysanzh/.venvs/sys-inv/bin/python (3.12.14); numpy 2.5.4; pandas 3.0.6; scipy 1.18.1
+input: project/project.data.xlsx sheet project.data
+input_sha256: 0dab75317bd5e8554a492f3171dd35bb98f1a6cf2c3cc428d7c2345a099f109e (MATCH)
+config: {"beta_window": 126, "vol_window": 63, "vol_target": 0.1, "cap_f30": 0.25, "cap_gross": 2.0, "band": null, "warmup_returns": 126, "costs_bp": [0.0, 5.0, 10.0], "sample_turnover_ref": 66.8, "tenors": {"f30": 30, "f60": 60, "f90": 90}, "f1_drop_tdte": 2, "tol_zero": 0.0, "rebalance": "weekly", "expiry_skip_tdays": 3}
+pdv_config: {"lags": 252, "horizon": 21, "embargo": 21, "a1_bounds": [0.5, 6.0], "a2_bounds": [1.05, 6.0], "d_bounds": [0.003968253968253968, 0.25], "grid_a1": [0.8, 1.05, 1.2, 1.5, 2.0, 2.5, 3.0, 4.0], "grid_a2": [1.2, 1.5, 2.0, 2.5, 3.0, 4.0], "grid_d": [0.005, 0.01, 0.02, 0.04, 0.08, 0.16], "first_refit_year": 2009, "threshold_p4": 0.0, "threshold_v1": -1.08933, "v3_freeze_refit_year": 2016, "rv_trailing_window": 21}
+bootstrap: {"mean_block": 21.0, "n_resamples": 10000, "seed": 20261213, "ci": 0.95}
+flagship (SPEC H-d): P2
+SPEC.md sha256: f99e36792f27e6fa44fb0f2f0f97cfb285ef4b2f90a79abc51b3f0d32fbd73e8
+rows parsed: 4384 (2007-01-03..2024-05-31); date cells inspected 4384 (stop row inspected: False)
+refit 2009-12-31 (year 2010): n=462 status=2 bounds=alpha2@upper
+refit 2010-12-31 (year 2011): n=714 status=2 bounds=alpha2@upper
+refit 2011-12-30 (year 2012): n=966 status=2 bounds=alpha2@upper
+refit 2012-12-31 (year 2013): n=1216 status=2 bounds=alpha2@upper
+refit 2013-12-31 (year 2014): n=1468 status=2 bounds=alpha2@upper
+refit 2014-12-31 (year 2015): n=1720 status=2 bounds=alpha2@upper
+refit 2015-12-31 (year 2016): n=1972 status=2 bounds=alpha2@upper
+refit 2016-12-30 (year 2017): n=2224 status=2 bounds=none
+refit 2017-12-29 (year 2018): n=2475 status=2 bounds=none
+refit 2018-12-31 (year 2019): n=2727 status=2 bounds=none
+refit 2019-12-31 (year 2020): n=2979 status=2 bounds=none
+refit 2020-12-31 (year 2021): n=3232 status=2 bounds=alpha1@upper
+refit 2021-12-31 (year 2022): n=3484 status=2 bounds=none
+refit 2022-12-30 (year 2023): n=3735 status=2 bounds=none
+refit 2023-12-29 (year 2024): n=3985 status=2 bounds=alpha1@upper
+unit checks: 19/19 passed
+  [PASS] interpreter is the shared course interpreter: /Users/lysanzh/.venvs/sys-inv/bin/python
+  [PASS] inputs cut at 2024-05-31 before parsing: Date column streamed until the first later row (only its Date cell inspected), then exactly the earlier rows parsed (pandas nrows); assert max date <= 2024-05-31: rows parsed 4384, date cells inspected 4384, max date 2024-05-31; S1 rows cut before parsing, max S1 date 2024-05-31
+  [PASS] GL walk-forward refits end at 2023-12-29 (last year-end with a following row): refits 2009-12-31..2023-12-29 (15)
+  [PASS] V3: RVhat after 2017 uses the theta fitted at the last row of 2016 (recomputed independently); 2017 rows equal P4's RVhat: rows checked 1615, max abs diff 0.00e+00
+  [PASS] in-process: P0/P1 from the D1b pipeline (source of P2) equal P0/P1 from the D1c pipeline bit for bit (all variants, returns and weights): pipeline.run vs pipeline_d1c.run_d1c
+  [PASS] bootstrap: mean block length on simulation ~= 21 (n 5000, 200 resamples, censored last block dropped; tolerance 3 standard errors + 1/n contamination): mean 20.9207, se 0.0938, blocks 47602; geometric check: share of length-1 blocks 0.0475 vs p = 0.0476
+  [PASS] bootstrap: indices in [0, n) and blocks wrap around the end (n-1 -> 0 transitions occur): min 0, max 4999, n-1->0 transitions 180
+  [PASS] bootstrap: paired resampling (same index matrix on both legs): a vs a gives zero differences in every resample; a vs b equals a by-hand recomputation with one shared index matrix: a vs a CI sharpe [0.0, 0.0], mdd [0.0, 0.0]; a vs b by-hand 2.5% match True
+  [PASS] bootstrap: deterministic with the fixed seed (same seed -> identical indices; other seed differs): seed 20261213
+  [PASS] bootstrap: Sharpe and max-drawdown helpers equal metrics.stats definitions (rf 0, sqrt 252, NAV 1 before the first return): mdd -0.193726918572 vs -0.193726918572; sharpe -0.441116076773 vs -0.441116076773
+  [PASS] H-b labels: exactly P1 base vs P0 base matched-vol to P1, and P2 base vs P1 base, are 'primary'; every other comparison (delay, costs, P4, V1-V4, SPY, S1, DT4) is 'secondary': primary rows ['P1 base vs P0 base matched-vol (x0.80456)', 'P2 base vs P1 base']; secondary rows 78
+  [PASS] H-c bootstrap CIs present for every comparison (Sharpe diff and MDD diff), lo <= hi; seed, mean block, resamples recorded on every row: 80 comparisons; seed 20261213, mean block 21.0, resamples 10000
+  [PASS] matched-vol: P0 x c has P1's realized vol in the window (base and delay): heldout base: c 0.80456, vol 0.08577386 vs P1 0.08577386; heldout delay1: c 0.77829, vol 0.08543094 vs P1 0.08543094
+  [PASS] per-leg attribution: f30 + SPY + f90 contributions sum to the summed daily return: max abs residual 1.44e-15 over 112 rows
+  [PASS] hand-check slice: portfolio return = w . r on held weights (P1, P2; base, delay): 20 rows, max abs diff 0.0e+00
+  [PASS] H-f: D = (S_P1 base - S_P1 delay) - (S_P2 base - S_P2 delay); verdict follows the fixed rule; arithmetic-return companion carries no verdict; one index matrix for all four series: heldout: D -0.40160 CI [-0.72248, -0.07340] -> not supported
+  [PASS] bootstrap hand slice: resample 0, first 30 positions written with dates and P1/P2 returns: new blocks in first 30 positions: 2
+  [PASS] flagship section reports the H-d portfolio: flagship P2
+  [PASS] input workbook unchanged by the run: sha256 after run 0dab75317bd5e8554a492f3171dd35bb98f1a6cf2c3cc428d7c2345a099f109e
+runtime_seconds: 22.4
+outputs: NOTES.md, annual_returns.csv, bootstrap_hand_slice.csv, comparisons.csv, config.json, daily_long_heldout.csv, daily_paired_heldout.csv, episode_feb2018.csv, episode_feb_mar2020.csv, flagship.csv, hand_check_slice.csv, hf_pitch_test.csv, leg_attribution_annual.csv, metrics.csv, refit_log.csv, run_log.txt, turnover_costs.csv, unit_checks.csv, windows_warmup.csv

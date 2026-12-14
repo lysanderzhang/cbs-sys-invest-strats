@@ -1,0 +1,2 @@
+window,spec_range_return_rows,first_return_date,last_return_date,n_return_days,first_base_decision_date,first_delay_decision_date,note
+heldout,2019-01-01..2024-05-31,2019-01-02,2024-05-31,1363,2018-12-31,2018-12-28,warm-up ended 2007-07-05 (126 return days); positions and trailing estimators carried in

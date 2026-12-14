@@ -1,0 +1,34 @@
+date,xl_row,field,value,held_by_sample,action
+2007-01-03,2,f30w_ret,NA,False,treated as missing; not used by sample (no position held)
+2022-10-04,3969,f30w_ret,NA,False,treated as missing; not used by sample (no position held)
+2023-03-20,4083,f30w_ret,NA,False,treated as missing; not used by sample (no position held)
+2009-07-17,641,f30w_ret,0.0,True,"exact zero kept as reported (f30 level chg +0.00426, F1 chg -0.01158, F2 chg +0.00173); suspicious if F1/F2 moved; contrib to sample = w_f30*0"
+2010-04-15,828,f30w_ret,0.0,True,"exact zero kept as reported (f30 level chg +0.00493, F1 chg +0.00000, F2 chg +0.00000); suspicious if F1/F2 moved; contrib to sample = w_f30*0"
+2010-09-14,933,f30w_ret,0.0,True,"exact zero kept as reported (f30 level chg +0.00642, F1 chg +0.00000, F2 chg +0.00000); suspicious if F1/F2 moved; contrib to sample = w_f30*0"
+2013-03-19,1564,f30w_ret,0.0,True,"exact zero kept as reported (f30 level chg +0.00158, F1 chg +0.08029, F2 chg +0.00000); suspicious if F1/F2 moved; contrib to sample = w_f30*0"
+2013-08-29,1678,f30w_ret,0.0,True,"exact zero kept as reported (f30 level chg +0.00122, F1 chg +0.00000, F2 chg +0.00000); suspicious if F1/F2 moved; contrib to sample = w_f30*0"
+2013-09-13,1688,f30w_ret,0.0,True,"exact zero kept as reported (f30 level chg +0.00228, F1 chg +0.00000, F2 chg +0.00000); suspicious if F1/F2 moved; contrib to sample = w_f30*0"
+2013-10-22,1715,f30w_ret,0.0,False,"exact zero kept as reported (f30 level chg +0.00232, F1 chg +0.00000, F2 chg +0.00323); suspicious if F1/F2 moved; contrib to sample = w_f30*0"
+2013-12-20,1757,f30w_ret,0.0,False,"exact zero kept as reported (f30 level chg -0.00171, F1 chg +0.00000, F2 chg -0.00962); suspicious if F1/F2 moved; contrib to sample = w_f30*0"
+2015-05-04,2099,f30w_ret,0.0,True,"exact zero kept as reported (f30 level chg +0.01067, F1 chg +0.00000, F2 chg +0.00000); suspicious if F1/F2 moved; contrib to sample = w_f30*0"
+2015-07-21,2153,f30w_ret,0.0,False,"exact zero kept as reported (f30 level chg +0.00251, F1 chg -0.01198, F2 chg +0.00000); suspicious if F1/F2 moved; contrib to sample = w_f30*0"
+2016-04-19,2341,f30w_ret,0.0,False,"exact zero kept as reported (f30 level chg +0.00319, F1 chg -0.04159, F2 chg +0.00000); suspicious if F1/F2 moved; contrib to sample = w_f30*0"
+2017-02-08,2545,f30w_ret,0.0,True,"exact zero kept as reported (f30 level chg +0.00297, F1 chg +0.00000, F2 chg +0.00000); suspicious if F1/F2 moved; contrib to sample = w_f30*0"
+2017-03-07,2563,f30w_ret,0.0,True,"exact zero kept as reported (f30 level chg +0.00488, F1 chg -0.00394, F2 chg +0.00347); suspicious if F1/F2 moved; contrib to sample = w_f30*0"
+2017-04-18,2592,f30w_ret,0.0,False,"exact zero kept as reported (f30 level chg +0.00040, F1 chg -0.02322, F2 chg +0.00000); suspicious if F1/F2 moved; contrib to sample = w_f30*0"
+2017-05-09,2607,f30w_ret,0.0,False,"exact zero kept as reported (f30 level chg +0.00249, F1 chg +0.00000, F2 chg +0.00000); suspicious if F1/F2 moved; contrib to sample = w_f30*0"
+2017-09-19,2699,f30w_ret,0.0,True,"exact zero kept as reported (f30 level chg +0.00244, F1 chg +0.01405, F2 chg +0.00000); suspicious if F1/F2 moved; contrib to sample = w_f30*0"
+2017-11-08,2735,f30w_ret,0.0,True,"exact zero kept as reported (f30 level chg +0.00340, F1 chg +0.00000, F2 chg +0.00000); suspicious if F1/F2 moved; contrib to sample = w_f30*0"
+2017-12-19,2763,f30w_ret,0.0,True,"exact zero kept as reported (f30 level chg +0.00284, F1 chg +0.02025, F2 chg +0.00000); suspicious if F1/F2 moved; contrib to sample = w_f30*0"
+2017-12-27,2768,f30w_ret,0.0,True,"exact zero kept as reported (f30 level chg +0.00308, F1 chg +0.00000, F2 chg +0.00000); suspicious if F1/F2 moved; contrib to sample = w_f30*0"
+2018-02-13,2800,f30w_ret,0.0,True,"exact zero kept as reported (f30 level chg -0.01133, F1 chg -0.02323, F2 chg +0.00000); suspicious if F1/F2 moved; contrib to sample = w_f30*0"
+2018-07-24,2911,f30w_ret,0.0,True,"exact zero kept as reported (f30 level chg +0.00228, F1 chg +0.00000, F2 chg -0.00333); suspicious if F1/F2 moved; contrib to sample = w_f30*0"
+2018-10-19,2973,f30w_ret,0.0,True,"exact zero kept as reported (f30 level chg -0.00318, F1 chg +0.00000, F2 chg +0.00553); suspicious if F1/F2 moved; contrib to sample = w_f30*0"
+2019-04-17,3096,f30w_ret,0.0,True,"exact zero kept as reported (f30 level chg +0.00831, F1 chg -0.06879, F2 chg +0.00000); suspicious if F1/F2 moved; contrib to sample = w_f30*0"
+2019-06-18,3138,f30w_ret,0.0,True,"exact zero kept as reported (f30 level chg +0.00043, F1 chg -0.01309, F2 chg +0.00000); suspicious if F1/F2 moved; contrib to sample = w_f30*0"
+2019-12-23,3269,f30w_ret,0.0,True,"exact zero kept as reported (f30 level chg +0.01413, F1 chg +0.00000, F2 chg +0.00913); suspicious if F1/F2 moved; contrib to sample = w_f30*0"
+2020-06-17,3390,f30w_ret,0.0,False,"exact zero kept as reported (f30 level chg -0.00088, F1 chg +0.01027, F2 chg +0.00000); suspicious if F1/F2 moved; contrib to sample = w_f30*0"
+2018-02-05,2794,f30w_ret,0.996309618,True,extreme but genuine (Feb-2018 volatility spike); kept
+2012-10-31,1470,Date,5-day gap,True,"market closure (Hurricane Sandy 29-30 Oct 2012); return spans gap, kept"
+2008-01-03..2024-05-31,,SPY_alloc/f30_alloc,1263 blank ('') rows after first allocation; 252 rows before,False,no position next interval; port_ret = 0 (workbook sample_ret blank)
+2020-02-28,,allocations,"max gross 4.02185, w_spy range [-2.11721,3.22958], w_f30 range [-0.53908,0.79903]",True,leverage >1 noted; residual/financing cash at 0%

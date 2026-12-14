@@ -1,0 +1,5 @@
+window,n_return_days,n_invested_days,share_days_wf30_at_cap,share_invested_days_wf30_at_cap,share_days_gross_at_cap,min_abs_wf30,n_refresh_entry_decisions,n_derived,share_refresh_f30_cap_binds_derived,share_refresh_gross_cap_exceeded_derived,share_refresh_gross_is_binding_constraint_derived,share_refresh_engine_wf30_at_cap,share_refresh_engine_gross_at_cap,label
+heldout,1363,1363,0.9501100513573001,0.9501100513573001,0.0,0.1877774518,218,208,0.9471153846153846,0.28365384615384615,0.0,0.9495412844036697,0.0,"retrospective, descriptive"
+heldout 2019_2021,757,757,0.9101717305151915,0.9101717305151915,0.0,0.1877774518,120,110,0.9,0.09090909090909091,0.0,0.9083333333333333,0.0,"retrospective, descriptive"
+heldout 2022-01_2024-05,606,606,1.0,1.0,0.0,0.25,98,98,1.0,0.5,0.0,1.0,0.0,"retrospective, descriptive"
+heldout only_2020,253,253,0.7312252964426877,0.7312252964426877,0.0,0.1877774518,40,40,0.725,0.05,0.0,0.725,0.0,"retrospective, descriptive"

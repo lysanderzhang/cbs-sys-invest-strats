@@ -1,0 +1,10 @@
+check,pass,detail,label
+complete D2 refresh windows,True,208 of 218,"retrospective, descriptive"
+"derived sigma reproduces engine |w_f30| (heldout, eligible refresh decisions)",True,max abs diff 3.18e-11; uncapped decisions n=11 max 3.18e-11,"retrospective, descriptive"
+archived target applied on refresh dates,True,"218 refreshes, 1297 of 1363 daily targets at cap","retrospective, descriptive"
+"P2 held-out metrics reproduce metrics.csv (ann_ret, vol, Sharpe) to 5e-9 (8-dp storage floor; actual max about 3e-9)",True,"diffs 1.06e-09, -7.36e-10, 3.28e-09 (metrics.csv stored at 8 dp, so 5e-9 rounding is the floor)","retrospective, descriptive"
+long-file ret equals paired P2_base_ret (1e-12),True,max 0.00e+00,"retrospective, descriptive"
+daily leg residual within per-row rounding bound,True,"max residual 5.60879e-11, max fraction of bound 0.603933","retrospective, descriptive"
+share of days at cap = share via independent count,True,0.950110,"retrospective, descriptive"
+leg contributions by year reconcile with leg_attribution_annual.csv (1e-9),True,max abs diff 7.48e-11,"retrospective, descriptive"
+2019-2021 leg total reconciles with annual file,True,2.65e-11,"retrospective, descriptive"

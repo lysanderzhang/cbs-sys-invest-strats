@@ -1,0 +1,24 @@
+check,window,portfolio,value,detail,pass
+sum_by_state_equals_total,design,P1,0,total=0.4509406086,True
+sum_by_bucket_equals_total,design,P1,0,total=0.4509406086,True
+sum_by_vixnode_equals_total,design,P1,0,total=0.4509406086,True
+sum_by_state_equals_total,design,P2,0,total=0.3424292530,True
+sum_by_bucket_equals_total,design,P2,-5.551115123e-17,total=0.3424292530,True
+sum_by_vixnode_equals_total,design,P2,0,total=0.3424292530,True
+sum_by_state_equals_total,validation,P1,0,total=-0.1402132997,True
+sum_by_bucket_equals_total,validation,P1,0,total=-0.1402132997,True
+sum_by_vixnode_equals_total,validation,P1,0,total=-0.1402132997,True
+sum_by_state_equals_total,validation,P2,-2.775557562e-17,total=-0.1960784292,True
+sum_by_bucket_equals_total,validation,P2,-2.775557562e-17,total=-0.1960784292,True
+sum_by_vixnode_equals_total,validation,P2,0,total=-0.1960784292,True
+sum_by_state_equals_total,"held-out (post-run, descriptive)",P1,5.551115123e-17,total=0.0092793244,True
+sum_by_bucket_equals_total,"held-out (post-run, descriptive)",P1,3.469446952e-17,total=0.0092793244,True
+sum_by_vixnode_equals_total,"held-out (post-run, descriptive)",P1,3.989863995e-17,total=0.0092793244,True
+sum_by_state_equals_total,"held-out (post-run, descriptive)",P2,0,total=0.4735885807,True
+sum_by_bucket_equals_total,"held-out (post-run, descriptive)",P2,0,total=0.4735885807,True
+sum_by_vixnode_equals_total,"held-out (post-run, descriptive)",P2,0,total=0.4735885807,True
+derived_gate_vs_gate_open_at_decision_heldout,held-out,P1,1,n=1363,True
+derived_closed_iff_P1_w_f30_zero,design,P1,1,n=2391; mismatches=0 (gate closed & w!=0: 0; open & w==0: 0),True
+derived_closed_iff_P1_w_f30_zero,validation,P1,1,n=503; mismatches=0 (gate closed & w!=0: 0; open & w==0: 0),True
+P1_P2_same_rows,all,,0,,True
+tsmom_na_rows,all,P1,126,rows with <252 workbook rows history,True

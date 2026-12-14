@@ -1,0 +1,3 @@
+leg,n_rows,flagged,flag_na,flag_zero,zero_basket_moved,reconstructed,kept,vixnode_days,identity_rows_checked,identity_max_abs_err,identity_share_within_1e-6,vixnode_rows_checked,vixnode_share_within_1e-6
+f30,3021,23,1,22,2,2,21,267,2735,3.623188402e-08,1,263,1
+f90,3021,42,1,41,0,0,42,0,2979,4.666400058e-08,1,0,

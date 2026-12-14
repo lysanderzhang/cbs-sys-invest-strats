@@ -1,0 +1,23 @@
+run_start_utc: 2026-12-14T04:57:00+00:00
+command: $HOME/.venvs/sys-inv/bin/python project/src/robustness/sensitivity.py
+python: /Users/lysanzh/.venvs/sys-inv/bin/python (3.12.14); numpy 2.5.4; pandas 3.0.6
+input: project/project.data.xlsx sheet project.data; sha256 0dab75317bd5e8554a492f3171dd35bb98f1a6cf2c3cc428d7c2345a099f109e (MATCH)
+data truncated at 2018-12-31: 3021 rows 2007-01-03..2018-12-31; max date asserted <= 2018-12-31
+baseline: changed config fields []; schedule weekly: 482 refresh, 144 skipped; first return row 127 (2007-07-06)
+beta_h_window=63: changed config fields ['beta_window']; schedule weekly: 482 refresh, 144 skipped; first return row 127 (2007-07-06)
+beta_h_window=252: changed config fields ['beta_window', 'warmup_returns']; schedule weekly: 482 refresh, 144 skipped; first return row 253 (2008-01-04)
+sigma_window=21: changed config fields ['vol_window']; schedule weekly: 482 refresh, 144 skipped; first return row 127 (2007-07-06)
+sigma_window=126: changed config fields ['vol_window']; schedule weekly: 482 refresh, 144 skipped; first return row 127 (2007-07-06)
+cap_f30=0.15: changed config fields ['cap_f30']; schedule weekly: 482 refresh, 144 skipped; first return row 127 (2007-07-06)
+cap_f30=0.35: changed config fields ['cap_f30']; schedule weekly: 482 refresh, 144 skipped; first return row 127 (2007-07-06)
+vol_target=0.08: changed config fields ['vol_target']; schedule weekly: 482 refresh, 144 skipped; first return row 127 (2007-07-06)
+vol_target=0.12: changed config fields ['vol_target']; schedule weekly: 482 refresh, 144 skipped; first return row 127 (2007-07-06)
+refresh=daily: changed config fields []; schedule daily: 2589 refresh, 432 skipped; first return row 127 (2007-07-06)
+refresh=biweekly: changed config fields []; schedule biweekly: 230 refresh, 70 skipped; first return row 127 (2007-07-06)
+in-memory pipeline.run P2/base/recon vs script baseline max abs diff: {'ret': 0.0, 'H': 0.0, 'to_dad': 0.0}
+baseline reproduction gate: PASS
+common first return row 253 (2008-01-04)
+common dates design: 2008-01-04..2016-12-30, n=2265 (identical across 11 variants)
+common dates validation: 2017-01-03..2018-12-31, n=503 (identical across 11 variants)
+table rows: 22 (11 per window)
+run_end_utc: 2026-12-14T04:57:02+00:00

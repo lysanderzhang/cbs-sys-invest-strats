@@ -1,0 +1,110 @@
+{
+  "config": {
+    "beta_window": 126,
+    "vol_window": 63,
+    "vol_target": 0.1,
+    "cap_f30": 0.25,
+    "cap_gross": 2.0,
+    "band": null,
+    "warmup_returns": 126,
+    "costs_bp": [
+      0.0,
+      5.0,
+      10.0
+    ],
+    "sample_turnover_ref": 66.8,
+    "tenors": {
+      "f30": 30,
+      "f60": 60,
+      "f90": 90
+    },
+    "f1_drop_tdte": 2,
+    "tol_zero": 0.0,
+    "rebalance": "weekly",
+    "expiry_skip_tdays": 3
+  },
+  "pdv_config": {
+    "lags": 252,
+    "horizon": 21,
+    "embargo": 21,
+    "a1_bounds": [
+      0.5,
+      6.0
+    ],
+    "a2_bounds": [
+      1.05,
+      6.0
+    ],
+    "d_bounds": [
+      0.003968253968253968,
+      0.25
+    ],
+    "grid_a1": [
+      0.8,
+      1.05,
+      1.2,
+      1.5,
+      2.0,
+      2.5,
+      3.0,
+      4.0
+    ],
+    "grid_a2": [
+      1.2,
+      1.5,
+      2.0,
+      2.5,
+      3.0,
+      4.0
+    ],
+    "grid_d": [
+      0.005,
+      0.01,
+      0.02,
+      0.04,
+      0.08,
+      0.16
+    ],
+    "first_refit_year": 2009,
+    "threshold_p4": 0.0,
+    "threshold_v1": -1.08933,
+    "v3_freeze_refit_year": 2016,
+    "rv_trailing_window": 21
+  },
+  "windows_return_rows": {
+    "design_common": [
+      "2010-01-05",
+      "2016-12-30"
+    ],
+    "validation": [
+      "2017-01-01",
+      "2018-12-31"
+    ]
+  },
+  "signal_windows": {
+    "design_common": [
+      "2010-01-04",
+      "2016-12-30"
+    ],
+    "validation": [
+      "2017-01-01",
+      "2018-12-31"
+    ]
+  },
+  "data_end": "2018-12-31",
+  "input": "project/project.data.xlsx",
+  "sheet": "project.data",
+  "input_sha256": "0dab75317bd5e8554a492f3171dd35bb98f1a6cf2c3cc428d7c2345a099f109e",
+  "command": "$HOME/.venvs/sys-inv/bin/python project/src/strategy/run_d1c.py",
+  "spec": "SPEC.md 'R2 approved (2026-12-13, user)'; research/R2_memo.md sections 1-5; Amendment D1b engine",
+  "portfolios": [
+    "P0",
+    "P1",
+    "P4",
+    "V1",
+    "V2",
+    "V3",
+    "V4"
+  ],
+  "turnover_basis": "synthetic-leg turnover proxy (excludes basket rolls)"
+}

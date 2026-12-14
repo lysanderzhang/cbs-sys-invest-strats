@@ -1,0 +1,470 @@
+% FINCB9339 investor pitch. Build assets with src/report/build_pitch_assets.py,
+% then compile this file from its own directory with Tectonic.
+\documentclass[aspectratio=169,11pt]{beamer}
+\geometry{papersize={192mm,108mm}}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,booktabs,tabularx,array,colortbl,graphicx,microtype}
+\usefonttheme{serif}
+
+\definecolor{ink}{HTML}{142340}
+\definecolor{accent}{HTML}{234F9D}
+\definecolor{muted}{HTML}{465774}
+\setbeamertemplate{navigation symbols}{}
+\setbeamercolor{normal text}{fg=ink,bg=white}
+\setbeamercolor{frametitle}{fg=ink,bg=white}
+\setbeamercolor{structure}{fg=accent}
+\setbeamerfont{frametitle}{size=\Large,series=\bfseries}
+\setbeamersize{text margin left=0.95cm,text margin right=0.95cm}
+\setbeamertemplate{itemize item}{\raisebox{0.2ex}{\scalebox{0.72}{$\blacksquare$}}}
+\setbeamertemplate{frametitle}{%
+  \vskip0.30cm
+  {\scriptsize\bfseries\color{accent}\insertsectionhead\par}\vskip0.06cm
+  \usebeamerfont{frametitle}\usebeamercolor[fg]{frametitle}\insertframetitle\par
+  \vskip0.14cm{\color{accent!25}\hrule height 0.4pt}\vskip0.10cm}
+\setbeamertemplate{footline}{%
+  \hbox to \paperwidth{\hskip0.95cm{\scriptsize\color{muted}Hanyu Zhang\enspace$\cdot$\enspace Historical simulation}%
+  \hfill{\scriptsize\color{muted}\insertframenumber\enspace/\enspace\inserttotalframenumber}\hskip0.95cm}\vskip0.27cm}
+\newcommand{\noteline}[1]{\par\vfill{\footnotesize\color{muted}#1\par}\vskip0.09cm}
+\newcommand{\rref}[1]{\hyperlink{pitch-sources}{\textsuperscript{\color{accent}[#1]}}}
+\newcommand{\proxy}{synthetic-leg turnover proxy (excludes basket rolls)}
+\newcommand{\kpi}[2]{\begin{minipage}[t]{0.30\linewidth}\raggedright
+  {\color{accent}\resizebox{!}{0.53cm}{\Large\bfseries #1}\par}\vspace{3pt}
+  {\small\color{muted}#2\par}\end{minipage}}
+\newcommand{\kpis}[2]{\begin{minipage}[t]{0.225\linewidth}\raggedright
+  {\color{accent}\resizebox{!}{0.43cm}{\Large\bfseries #1}\par}\vspace{2pt}
+  {\footnotesize\color{muted}#2\par}\end{minipage}}
+\renewcommand{\arraystretch}{1.25}
+\newcommand{\tightrows}{\renewcommand{\arraystretch}{1.12}}% references slide
+\makeatletter\newcommand{\tabinput}[1]{\@@input #1 }\makeatother
+\input{generated/macros.tex}
+\hypersetup{pdftitle={VIX Futures Calendar-Spread Carry},pdfauthor={Hanyu Zhang}}
+
+\newcommand{\subhead}[1]{\par{\bfseries\color{accent}#1\par}\smallskip}
+\begin{document}
+
+\begingroup
+\begin{frame}[plain,t]
+\vspace{0.92cm}
+{\small\bfseries\color{accent} VOLATILITY STRATEGY RESEARCH\par}
+\vspace{0.19cm}
+{\resizebox{0.99\linewidth}{!}{\Large\bfseries VIX Futures Calendar-Spread Carry}\par}
+\vspace{0.13cm}
+{\large An equity-hedged volatility spread for institutional alternatives portfolios\par}
+\vspace{0.86cm}{\color{accent!40!ink}\hrule}\vspace{0.53cm}
+\noindent\kpi{\CoverReturn}{Annualized arithmetic return}%
+\hfill\kpi{\PxHoPtwoSh}{Sharpe ratio}%
+\hfill\kpi{\CoverDrawdown}{Maximum drawdown}\par
+\vspace{0.35cm}
+{\small Held-out backtest, \HoStart{} to \HoEnd{}\quad\textbar\quad Base timing, before costs\rref{1}\par}
+\vfill
+{\small Hanyu Zhang\enspace$\cdot$\enspace Columbia University\enspace$\cdot$\enspace December 2026}
+\vskip0.75cm
+\end{frame}
+\endgroup
+
+\section{INVESTMENT CASE}
+\begin{frame}[c]{Diversification potential and a concentrated return history}
+\noindent\kpis{\PxHoPtwoBeta}{Beta to SPY\\(correlation \PxHoPtwoCorr)}%
+\hfill\kpis{+\PxAnPtwoTwentytwo}{Return in 2022\\(SPY \PxAnSpyTwentytwo)}%
+\hfill\kpis{\PxExShock}{Sharpe excluding 2020}%
+\hfill\kpis{\PxRecent}{Sharpe from January 2022 through May 2024}\par
+\vspace{0.42cm}{\color{accent!25}\hrule height 0.4pt}\vspace{0.30cm}
+\begin{columns}[T,onlytextwidth]
+\begin{column}{0.47\textwidth}
+\subhead{Portfolio application}
+\small The spread (P2) seeks a return source beyond equity direction. Sell 30-day VIX futures exposure, buy the 90-day exposure and hedge residual equity sensitivity with SPY.
+\par\medskip
+Consider a modest allocation alongside equities, where low average co-movement could improve diversification.\rref{1,3}
+\end{column}
+\begin{column}{0.47\textwidth}
+\subhead{What investors must tolerate}
+\small The short end can surge faster than the hedge. The strategy returned \PxVaPtwoRet{} annually in 2017--2018 validation and suffered a \PxVaPtwoMdd{} drawdown.\rref{2}
+\par\medskip
+Removing 2020 leaves a positive result, but the subsequent slowdown raises the hurdle for committing capital.\rref{5}
+\end{column}
+\end{columns}
+\noteline{Out-of-sample period \HoStart{} to \HoEnd, before costs.\rref{1,5}}
+\end{frame}
+
+\begin{frame}[c]{A 20\% sleeve cut equity drawdowns in every period}
+\small
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{Sharpe} & \multicolumn{2}{c}{Max. drawdown} & \multicolumn{2}{c}{Worst month} & \multicolumn{2}{c}{Daily CVaR 5\%}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(l){8-9}
+Period & SPY & 80/20 & SPY & 80/20 & SPY & 80/20 & SPY & 80/20\\
+\midrule
+\tabinput{generated/tab_blend.tex}
+\bottomrule
+\end{tabular*}
+\vspace{0.30cm}
+\begin{columns}[T,onlytextwidth]
+\begin{column}{0.48\textwidth}
+\subhead{Shallower losses, higher Sharpe}
+Out-of-sample, the sleeve raised Sharpe by \PxBsHoD{} (95\% interval [\PxBsHoLo, \PxBsHoHi]). P2 lost less than SPY in \StNLess{} of \StN{} equity sell-offs, and the blend's drawdown was shallower in all \StNShallow.
+\end{column}
+\begin{column}{0.48\textwidth}
+\subhead{What it cost}
+In 2017--2018 the sleeve still cut drawdown but lowered Sharpe from \PxBlVaZeroSh{} to \PxBlVaTwentySh, as the spread lost money while equities rose. Every period gave up some return.
+\end{column}
+\end{columns}
+\noteline{80\% SPY and 20\% P2, rebalanced monthly, before costs. Retrospective analysis of periods already used in testing.\rref{7}}
+\end{frame}
+
+\begin{frame}[c]{When the spread earned and when it bled}
+\begin{columns}[T,onlytextwidth]
+\begin{column}{0.52\textwidth}
+\includegraphics[width=\linewidth]{figures/fig_conditions.pdf}
+\end{column}
+\begin{column}{0.45\textwidth}
+\small
+\subhead{Earned in stressed markets}
+VIX above \CutVixHi: \PxCdFuVixHiMean{} a year since 2007. Inverted curve: \PxCdFuSlBackMean. In the February--March 2020 sell-off the long f90 leg gained \PxMcCovidFb{} points against \PxMcCovidFa{} on the short.
+\par\medskip
+\subhead{Bled in calm markets}
+VIX below \CutVixLo: \PxCdFuVixLoMean{} a year. In 2017 the short contributed \PxMcSeventeenFa{} points and the rolling-down hedge \PxMcSeventeenFb. In February 2018 a spike from a calm start: short \PxMcFebFa{} points, hedge \PxMcFebFb.
+\end{column}
+\end{columns}
+\noteline{Market state at the prior close. Associations in one history, not a timing rule; the strategy's rules are unchanged.\rref{7}}
+\end{frame}
+
+\begin{frame}[c]{A falling VIX can leave the short future flat}
+\begin{columns}[T,onlytextwidth]
+\begin{column}{0.46\linewidth}
+\subhead{What the futures price already reflects}
+For a fixed expiry, the basis is $B=F-\mathrm{VIX}$. The short's gain in points is
+\[
+  -\Delta F=-\Delta\mathrm{VIX}-\Delta B.
+\]
+A drop in spot can be offset by a wider basis. A narrowing premium can pay even with spot unchanged.
+\par
+\end{column}
+\begin{column}{0.49\linewidth}
+\textbf{Illustrative moves in index points}\par\medskip
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Case & Spot & Basis & Short gain\\
+\midrule
+Expected decline & $-4$ & $+4$ & $0$\\
+Premium narrows & $0$ & $-2$ & $+2$\\
+Shock & $+8$ & $-3$ & $-5$\\
+\bottomrule
+\end{tabular*}
+\medskip\par\small In design, the VIX z-score predicted a five-day spot decline. Its incremental contribution to P2 after controlling for the curve was weak ($t={}$\PxRthPtwoTz).
+\end{column}
+\end{columns}
+\noteline{Hypothetical fixed-contract changes illustrate the intuition. The strategy trades rolling futures exposures and SPY.\rref{3,6}}
+\end{frame}
+
+\begin{frame}[c]{Should the strategy exit or carry a hedge?}
+\begin{tabularx}{\linewidth}{@{}lXX@{}}
+\toprule
+Portfolio & Response to volatility risk & Main vulnerability\\
+\midrule
+P0 / Base & Short f30 with an equity hedge. & Futures can reprice independently of SPY.\\[5pt]
+P1 / Inversion & Exit when f30 exceeds f60. Re-enter when the gate opens. & A fast reversal can leave the strategy flat during the recovery.\\[5pt]
+\textbf{P2 / Spread} & Hold a long f90 hedge and offset residual equity beta. & A front-end shock can outrun the back leg.\\[5pt]
+P4 / Forecast & Use a volatility forecast to determine when to exit. & The forecast may react too late to a sudden shock.\\
+\bottomrule
+\end{tabularx}
+\noteline{The first comparison isolates the gate at matched volatility. The second compares P2 and P1 as complete portfolios.\rref{2,3}}
+\end{frame}
+
+\section{PORTFOLIO CONSTRUCTION}
+\begin{frame}[c]{Three legs, two hedges}
+\begin{columns}[T,onlytextwidth]
+\begin{column}{0.56\textwidth}
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\toprule
+Leg & Portfolio role \\
+\midrule
+\textbf{Short f30} & Seeks compensation for bearing abrupt increases in near-term volatility. \\[3pt]
+\textbf{Long f90} & Can cushion a broad volatility shock but loses when deferred futures decline. \\[3pt]
+\textbf{SPY hedge} & Offsets the residual estimated equity beta of the futures spread. \\
+\bottomrule
+\end{tabularx}
+\end{column}
+\begin{column}{0.39\textwidth}
+\subhead{Economic rationale}
+\small Investors may pay more for near-term protection than for protection farther out. For positive expected net carry, the expected front premium must exceed the combined drag from both hedges and trading costs.
+\par\smallskip
+Hedge ratios target lower risk. They cannot establish that a premium survives.
+\par
+\end{column}
+\end{columns}
+\medskip
+\centering
+$\underbrace{-k_t r^{30}}_{\text{front short}}\quad+\quad
+\underbrace{k_t h_t r^{90}}_{\text{back hedge}}\quad-\quad
+\underbrace{k_t\beta_t r^{\rm SPY}}_{\text{equity adjustment}}
+\quad=\quad R_{\rm portfolio}$
+\noteline{f30 and f90 are constant-maturity futures exposures. P\&L uses daily constant-maturity futures returns.\rref{3,4}}
+\end{frame}
+
+\begin{frame}[c]{The front-leg cap usually sets exposure}
+\noindent\kpis{\PxCapDays}{Invested days at the front cap}%
+\hfill\kpis{\PxCapResets}{Actual refreshes at the front cap}%
+\hfill\kpis{\PxVolTarget}{Nominal annual volatility target}%
+\hfill\kpis{\PxHoPtwoVol}{Held-out realized annual volatility}\par
+\vspace{0.31cm}{\color{accent!25}\hrule height 0.4pt}\vspace{0.29cm}
+\begin{columns}[T,onlytextwidth]
+\begin{column}{0.47\textwidth}
+\subhead{Size the spread}
+\small Use \BetaWin{} trading days to estimate the f90 hedge ratio and residual SPY beta. Scale all legs together using \VolWin{} days of estimated risk.
+\par\medskip
+Cap the front short at \PxCapFthirty{} of NAV and gross exposure at \CapGross{} times NAV. Higher estimated risk can reduce the short below its cap.
+\end{column}
+\begin{column}{0.47\textwidth}
+\subhead{Reset at the weekly close}
+\small Enter after \WarmUp{} return days. Reset all legs at the week's final close unless it falls 1 to \ExpirySkip{} trading days before front expiry.
+\par\medskip
+Carry the same NAV weights between resets. Dollar amounts move with NAV. Each close's weights earn the next session's returns.
+\end{column}
+\end{columns}
+\noteline{Out-of-sample counts treat invested days and executed resets separately. Gross exposure never reached its limit.\rref{3,5}}
+\end{frame}
+
+\begin{frame}[c]{A front-end shock can overwhelm both hedges}
+\textbf{Illustrative weekly reset}\quad $h=2$, $\beta=1/5$, annualized unit volatility $=50\%$.\par
+\medskip
+The risk target gives a scale of $20\%$. Gross exposure is $64\%$ of NAV, within both limits.
+\par\bigskip
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Position & NAV weight & Next-day return & Contribution\\
+\midrule
+Short f30 & $-20\%$ & $+8\%$ & $-160$ bp\\
+Long f90 & $+40\%$ & $+3\%$ & $+120$ bp\\
+Short SPY & $-4\%$ & $-2\%$ & $+8$ bp\\
+\midrule
+\multicolumn{3}{@{}l}{\textbf{Total portfolio return before costs}} & $\mathbf{-32}$ \textbf{bp}\\
+\bottomrule
+\end{tabular*}
+\medskip\par
+At these weights, each additional percentage point of f90 return adds 40 bp to the portfolio.
+\noteline{Hypothetical inputs, before costs. Each contribution equals the signed weight times the next session's return.\rref{3}}
+\end{frame}
+
+\section{HELD-OUT PERFORMANCE}
+\begin{frame}[c]{The spread led on Sharpe while SPY earned more}
+\small
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+Series & Ann. return & Ann. vol. & Sharpe & Max. DD & Days invested & Turnover/yr \\
+\midrule
+\tabinput{generated/tab_main.tex}
+\bottomrule
+\end{tabular*}
+\vspace{0.30cm}
+\begin{columns}[T,onlytextwidth]
+\begin{column}{0.48\textwidth}
+\textbf{Versus the benchmark strategy.} P2's Sharpe advantage was \PxVsSoneD{} with a 95\% interval of [\PxVsSoneLo, \PxVsSoneHi].
+\end{column}
+\begin{column}{0.48\textwidth}
+\textbf{Versus SPY.} SPY earned more. The Sharpe difference of \PxVsSpyD{} has a 95\% interval of [\PxVsSpyLo, \PxVsSpyHi].
+\end{column}
+\end{columns}
+\noteline{\HoDays{} common held-out sessions, zero cost. Turnover is annual NAV multiples.\rref{1,2}}
+\end{frame}
+
+\begin{frame}[c]{The spread had a shallower held-out drawdown}
+\centering
+\includegraphics[width=\textwidth,height=0.70\textheight,keepaspectratio]{figures/fig_nav_dd.pdf}
+\noteline{Held-out cumulative NAV and peak-to-trough drawdown, base timing, zero cost. Each series starts at NAV 1.\rref{1}}
+\end{frame}
+
+\begin{frame}[c]{The spread beat the inversion-gated short}
+\begin{columns}[T,onlytextwidth]
+\begin{column}{0.58\textwidth}
+\includegraphics[width=\linewidth]{figures/fig_forest.pdf}
+\end{column}
+\begin{column}{0.39\textwidth}
+\small
+\textbf{Primary 1}\par
+Inversion gate vs ungated P0 at matched volatility: Sharpe difference \PxHbOneD, 95\% CI [\PxHbOneLo, \PxHbOneHi]. The interval spans zero, so the gate is not supported.\par
+\vspace{6pt}
+\textbf{Primary 2}\par
+Calendar spread vs inversion gate: Sharpe difference \PxHbTwoD, 95\% CI [\PxHbTwoLo, \PxHbTwoHi]. The interval excludes zero.
+\end{column}
+\end{columns}
+\noteline{Paired stationary bootstrap. P0 is rescaled ex post for the first test. The separate delay test was pre-specified.\rref{2,3}}
+\end{frame}
+
+\begin{frame}[c]{Deferred futures gains outweighed front losses in 2020}
+\centering
+\includegraphics[width=\textwidth,height=0.67\textheight,keepaspectratio]{figures/fig_annual_legs.pdf}
+\par
+\small In 2020, f30 contributed \PxLegFaTwenty{} points and f90 contributed \PxLegFbTwenty{} points. The portfolio earned \PxAnPtwoTwenty.
+\noteline{Left panel compounds returns. Right panel sums daily contributions in percentage points. 2024 ends in May.\rref{1}}
+\end{frame}
+
+\begin{frame}[c]{After 2021 the long hedge absorbed most front-leg gains}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+& \multicolumn{3}{c}{Annual contribution (percentage points)} & \multicolumn{2}{c}{Portfolio}\\
+\cmidrule(lr){2-4}\cmidrule(l){5-6}
+Period & Short f30 & Long f90 & SPY hedge & Ann. return & Sharpe\\
+\midrule
+\tabinput{generated/tab_attribution.tex}
+\bottomrule
+\end{tabular*}
+\par\vspace{0.33cm}
+\begin{columns}[T,onlytextwidth]
+\begin{column}{0.47\textwidth}
+\subhead{How much came from 2020?}
+The year supplied \PxShockShare{} of summed held-out returns. Excluding it leaves a Sharpe of \PxExShock{} before costs.
+\end{column}
+\begin{column}{0.48\textwidth}
+\subhead{What changed after 2021?}
+Against 2019 and 2021 alone, the short earned less while the long hedge cost about the same. The source of that change remains uncertain.
+\end{column}
+\end{columns}
+\noteline{Annualized daily means, before costs. Leg losses represent trading P\&L. Rounding can affect totals.\rref{5}}
+\end{frame}
+
+\section{RISK AND IMPLEMENTATION}
+\begin{frame}[c]{Validation was weak and the delay hypothesis failed}
+\begin{columns}[T,onlytextwidth]
+\begin{column}{0.48\textwidth}
+\subhead{2017--2018 validation}
+\small P2 returned \PxVaPtwoRet{} annually with a \PxVaPtwoMdd{} drawdown. All \PxVariants{} sensitivity configurations lost money here, with Sharpe ratios from \PxWorst{} to \PxBest.\rref{5}
+\par
+\end{column}
+\begin{column}{0.48\textwidth}
+\subhead{Held-out delay test}
+\small P2 Sharpe fell from \PxHoPtwoSh{} to \PxHoPtwoDSh{} with a one-session delay. P1 Sharpe rose from \PxHoPoneSh{} to \PxHoPoneDSh. The relative delay hypothesis was not supported.
+\par
+\end{column}
+\end{columns}
+\medskip
+\small \textbf{Pre-specified test.} P1's Sharpe decline minus P2's was \PxHfD{} with a 95\% interval of [\PxHfLo, \PxHfHi].
+\par\bigskip
+\textbf{Why the delay helped P1}\quad When the curve briefly inverted, P1 exited after the spike and missed the next day's reversal. A delayed exit kept the short in place during that recovery. The effect was concentrated in a few one-day closures.\rref{3}
+\noteline{This test compares the change in Sharpe under delay. P2's Sharpe was still higher under both timing conventions.\rref{2}}
+\end{frame}
+
+\begin{frame}[c]{February 2018 and March 2020, side by side}
+\centering
+\includegraphics[width=\textwidth,height=0.56\textheight,keepaspectratio]{figures/fig_episodes.pdf}
+\par\raggedright\small
+\begin{columns}[T,onlytextwidth]
+\begin{column}{0.48\textwidth}
+\textbf{February 2018 (validation).} P2 returned \PxEpFebPtwoB{} on 5 February. P1 had exited at the previous close. Delayed P1 returned \PxEpFebPoneD{} that day.
+\end{column}
+\begin{column}{0.48\textwidth}
+\textbf{March 2020 (held-out).} P2's gain fell from \PxEpMarPtwoPeak{} on 20 March to \PxEpMarPtwoTrough{} on 24 March, its largest held-out drawdown.
+\end{column}
+\end{columns}
+\noteline{Cumulative returns within each episode, base timing unless marked. The long f90 leg carried P2 through 2020.\rref{1,2}}
+\end{frame}
+
+\begin{frame}[c]{Trading costs extend beyond weekly rebalancing}
+\begin{columns}[T,onlytextwidth]
+\begin{column}{0.53\textwidth}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+P2 held-out & Ann. return & Sharpe & Max. DD \\
+\midrule
+\tabinput{generated/tab_summary.tex}
+\bottomrule
+\end{tabular*}
+\end{column}
+\begin{column}{0.43\textwidth}
+\small
+\begin{itemize}\setlength{\itemsep}{5pt}
+\item Annual turnover was \PxHoPtwoTurnD{} times NAV for P2, \PxHoPoneTurnD{} for P1, and \PxHoSoneTurnD{} for S1.
+\item Net rows charge per unit of measured turnover.
+\item Replicating f30 and f90 requires daily changes in listed contracts. Net overlapping orders, then measure actual rolls, slippage and margin.
+\end{itemize}
+\end{column}
+\end{columns}
+\noteline{Net figures use the \proxy. Cost rates are scenarios.\rref{1,3}}
+\end{frame}
+
+\begin{frame}[c]{Expiry concentration varied across windows}
+\begin{columns}[T,onlytextwidth]
+\begin{column}{0.56\textwidth}
+\includegraphics[width=\linewidth]{figures/fig_expiry.pdf}
+\end{column}
+\begin{column}{0.40\textwidth}
+\small The expiry session and the two preceding trading days contributed \PxXHoPtwoZSum{} percentage points out of \PxXHoPtwoTotal{} summed points in the holdout.
+\par\medskip
+That equals \textbf{\PxXHoPtwoZShare{} of the total}. The same bucket contributed \PxXDePtwoZSum{} points in design and \PxXVaPtwoZSum{} in validation.
+\end{column}
+\end{columns}
+\noteline{Sums by decision date. The chart uses decimal returns. Timing alone cannot establish a roll premium.\rref{5}}
+\end{frame}
+
+\begin{frame}[c]{The ask: a staged pilot mandate}
+\begin{columns}[T,onlytextwidth]
+\begin{column}{0.47\textwidth}
+\subhead{Stage 1 \enspace Request a \$1m pilot}
+\small Allocate to an equity-hedged volatility spread within the alternatives portfolio. Before trading, confirm that listed contract sizes and SPY orders can replicate the intended weights.
+\par\medskip
+Agree a loss budget, margin and liquidity limits, and a process for escalating breaches. Monitor gross exposure, tenor concentration and hedge drift each day.
+\end{column}
+\begin{column}{0.47\textwidth}
+\subhead{Stage 2 \enspace Consider \$10m}
+\small Require independent review of three conditions before expanding.
+\begin{itemize}\setlength{\itemsep}{3pt}
+\item Live positions reconcile to both baskets. Slippage, rolls and rebalancing leave satisfactory net performance.
+\item Unchanged rules hold up on genuinely new observations.
+\item Liquidity, capacity, margin headroom and operational controls support the larger allocation.
+\end{itemize}
+\end{column}
+\end{columns}
+\end{frame}
+
+\section{APPENDIX}
+\begin{frame}[c]{The cap limits what parameter stability can tell us}
+\begin{columns}[T,onlytextwidth]
+\begin{column}{0.47\textwidth}
+\subhead{Test design}
+\small Design ran through 2016 and validation covered 2017--2018. Weekly resets replaced the original trading band before P2 was selected and tested once in 2019--May 2024.
+\par\medskip
+The two primary comparisons and the relative delay test were specified in advance. Paired bootstrap intervals use \BootN{} resamples and \BootBlock{}-day mean blocks.\rref{2,3}
+\end{column}
+\begin{column}{0.47\textwidth}
+\subhead{One change at a time}
+\small All \PxVariants{} configurations had positive design Sharpe and negative validation Sharpe. The baseline short sat at its cap every invested day in both windows.
+\par\medskip
+Changing the risk window or raising the target left positions unchanged. Lowering the target had a small effect in design. A higher front cap deepened drawdowns in both samples.\rref{5}
+\end{column}
+\end{columns}
+\noteline{Sensitivity check using common dates from January 2008 through December 2018 only. The strategy rules stayed fixed.\rref{5}}
+\end{frame}
+
+
+\begin{frame}[c]{Benchmark and signal diagnostics}
+\small
+\begin{itemize}\setlength{\itemsep}{5pt}
+\item \textbf{Benchmark strategy.} Lagged P\&L reproduces the reference series. Among invested rows, the f30 allocation signs track the spot-to-futures basis. The allocation tests found no detectable look-ahead. The flat-day rule remains only partly explained.\rref{6}
+\item \textbf{Alternative stress gate.} The volatility-forecast gate (P4) did not improve held-out Sharpe over ungated P0 (\PxHoPfourSh{} against \PxHoPzeroSh). Details are in the technical report.\rref{2,3}
+\item \textbf{Mean reversion.} A rolling VIX z-score predicted five-day spot normalization in design ($t={}$\PxRthVixT). Adding it to curve controls raised fitted $R^2$ for P2 by only \PxRthPtwoDr{} ($t={}$\PxRthPtwoTz).\rref{6}
+\end{itemize}
+\noteline{These supplementary analyses are descriptive. The portfolio does not trade a VIX z-score signal.}
+\end{frame}
+
+\section{REFERENCES}
+\begin{frame}[c]{References and data sources}
+\hypertarget{pitch-sources}{}
+\small
+\tightrows
+\begin{tabularx}{\textwidth}{@{}lX@{}}
+\toprule
+Ref. & Source and coverage \\
+\midrule
+\textbf{[1]} & Market data workbook (SPY, VIX, VVIX and VIX futures, 2007 to May 2024) and verified out-of-sample backtest. Performance, benchmarks, NAV and drawdown, annual and per-leg attribution, turnover and modeled costs. \\[2pt]
+\textbf{[2]} & Verified pre-holdout and held-out experiments. Validation results, matched-volatility and calendar-spread comparisons, paired intervals, relative delay test, and February 2018 and March 2020 episodes. \\[2pt]
+\textbf{[3]} & Hanyu Zhang, \emph{VIX Futures Calendar-Spread Carry}, technical report, including the reproduction appendix. Rules, assumptions, disclosures and economic rationale. \\[2pt]
+\textbf{[4]} & Data documentation. Market-return conventions for constant-maturity VIX futures exposures and the benchmark strategy. \\[2pt]
+\textbf{[5]} & Robustness diagnostics. Design and validation parameter sensitivity, held-out exposure limits, subperiod attribution, concentration and expiry buckets. \\[2pt]
+\textbf{[6]} & Supplementary research. The technical report and accompanying research notes cover the benchmark strategy's allocations and the VIX mean-reversion regression. \\[2pt]
+\textbf{[7]} & Portfolio context. SPY blends, stress episodes, market states and leg decompositions, 2007 to May 2024, independently reviewed. \\
+\bottomrule
+\end{tabularx}
+\noteline{The technical report's reproduction appendix contains the file map and the number-to-source index.}
+\end{frame}
+\end{document}

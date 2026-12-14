@@ -1,0 +1,4 @@
+window,spec_range,first_return_date,last_return_date,n_return_days,warm_up
+design,2007-01-01..2016-12-31,2007-07-06,2016-12-30,2391,decisions start 2007-07-05 after 126 return days (2007-01-04..2007-07-05); rows before 2007-07-06 have no position
+validation,2017-01-01..2018-12-31,2017-01-03,2018-12-31,503,none inside window: trailing estimators use pre-window data; positions/band state carried in
+design_common_S1,2008-01-04..2016-12-31,2008-01-04,2016-12-30,2265,none inside window: trailing estimators use pre-window data; positions/band state carried in

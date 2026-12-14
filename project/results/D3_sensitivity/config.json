@@ -1,0 +1,154 @@
+{
+  "command": "$HOME/.venvs/sys-inv/bin/python project/src/robustness/sensitivity.py",
+  "input_sha256": "0dab75317bd5e8554a492f3171dd35bb98f1a6cf2c3cc428d7c2345a099f109e",
+  "data_end": "2018-12-31",
+  "windows": {
+    "design": [
+      "2007-01-01",
+      "2016-12-31"
+    ],
+    "validation": [
+      "2017-01-01",
+      "2018-12-31"
+    ]
+  },
+  "base_config": {
+    "beta_window": 126,
+    "vol_window": 63,
+    "vol_target": 0.1,
+    "cap_f30": 0.25,
+    "cap_gross": 2.0,
+    "band": null,
+    "warmup_returns": 126,
+    "costs_bp": [
+      0.0,
+      5.0,
+      10.0
+    ],
+    "sample_turnover_ref": 66.8,
+    "tenors": {
+      "f30": 30,
+      "f60": 60,
+      "f90": 90
+    },
+    "f1_drop_tdte": 2,
+    "tol_zero": 0.0,
+    "rebalance": "weekly",
+    "expiry_skip_tdays": 3
+  },
+  "common_first_return_row": 253,
+  "biweekly_anchor_row": 126,
+  "variants": {
+    "baseline": {
+      "parameter": "baseline",
+      "value": "base",
+      "config_overrides": {},
+      "schedule": "weekly",
+      "changed_fields": []
+    },
+    "beta_h_window=63": {
+      "parameter": "beta_h_window",
+      "value": 63,
+      "config_overrides": {
+        "beta_window": 63
+      },
+      "schedule": "weekly",
+      "changed_fields": [
+        "beta_window"
+      ]
+    },
+    "beta_h_window=252": {
+      "parameter": "beta_h_window",
+      "value": 252,
+      "config_overrides": {
+        "beta_window": 252,
+        "warmup_returns": 252
+      },
+      "schedule": "weekly",
+      "changed_fields": [
+        "beta_window",
+        "warmup_returns"
+      ]
+    },
+    "sigma_window=21": {
+      "parameter": "sigma_window",
+      "value": 21,
+      "config_overrides": {
+        "vol_window": 21
+      },
+      "schedule": "weekly",
+      "changed_fields": [
+        "vol_window"
+      ]
+    },
+    "sigma_window=126": {
+      "parameter": "sigma_window",
+      "value": 126,
+      "config_overrides": {
+        "vol_window": 126
+      },
+      "schedule": "weekly",
+      "changed_fields": [
+        "vol_window"
+      ]
+    },
+    "cap_f30=0.15": {
+      "parameter": "cap_f30",
+      "value": 0.15,
+      "config_overrides": {
+        "cap_f30": 0.15
+      },
+      "schedule": "weekly",
+      "changed_fields": [
+        "cap_f30"
+      ]
+    },
+    "cap_f30=0.35": {
+      "parameter": "cap_f30",
+      "value": 0.35,
+      "config_overrides": {
+        "cap_f30": 0.35
+      },
+      "schedule": "weekly",
+      "changed_fields": [
+        "cap_f30"
+      ]
+    },
+    "vol_target=0.08": {
+      "parameter": "vol_target",
+      "value": 0.08,
+      "config_overrides": {
+        "vol_target": 0.08
+      },
+      "schedule": "weekly",
+      "changed_fields": [
+        "vol_target"
+      ]
+    },
+    "vol_target=0.12": {
+      "parameter": "vol_target",
+      "value": 0.12,
+      "config_overrides": {
+        "vol_target": 0.12
+      },
+      "schedule": "weekly",
+      "changed_fields": [
+        "vol_target"
+      ]
+    },
+    "refresh=daily": {
+      "parameter": "refresh",
+      "value": "daily",
+      "config_overrides": {},
+      "schedule": "daily",
+      "changed_fields": []
+    },
+    "refresh=biweekly": {
+      "parameter": "refresh",
+      "value": "biweekly",
+      "config_overrides": {},
+      "schedule": "biweekly",
+      "changed_fields": []
+    }
+  }
+}
